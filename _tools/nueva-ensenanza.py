@@ -419,7 +419,7 @@ tots = {'ensenanza': tot_main}
 for c, ci in CATS.items():
     lst = bycat(c)
     if not lst: continue
-    tots[c] = write_list(lst, f'ensenanzas/{ci["slug"]}', 1, ci['label'], (f'Enseñanzas · {ci["label"]}' if c != 'discipulado' else 'Discipulado de Servidores'), ci['lead'],
+    tots[c] = write_list(lst, f'ensenanzas/{ci["slug"]}', 1, ci['label'], (f'Enseñanzas · {ci["label"]}' if c != 'discipulado' else 'Discipulado'), ci['lead'],
         ([('Enseñanzas', E_URL, lambda e: '../' * (e) + ('' if e == 0 else '')), (ci['label'], E_URL + ci['slug'] + '/', None)] if c != 'discipulado' else [(ci['label'], E_URL + ci['slug'] + '/', None)]), lambda e, root: '',
         f'{ci["label"]}: resúmenes y videos | Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
 

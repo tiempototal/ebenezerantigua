@@ -115,7 +115,7 @@ n,id,titulo,detalle,tipo,predicador,estado,slug,commit
 114,8-WWKGi-WEc,Chalepos,"Pastor Rodrigo Ordoñez | Sunday, April 19, 2026 | Year of Delight",enseñanza,Pastor Rodrigo Ordoñez,hecha,chalepos,eabd578
 115,lHhkIyIXgfw,Discipleship of Servants,"Sunday, April 19, 2026 | Year of Delight",discipulado,,hecha,discipulado-de-servidores-la-unidad-y-el-aceite-de-dios,eabd578
 116,SIL6UXqCF1c,Delights Forever,"Elderly José Carlos Méndez | Friday, April 17, 2026 | Year of Delight",enseñanza,Elderly José Carlos Méndez,hecha,delicias-para-siempre,eabd578
-117,EB2ZTUAn_Xc,Saliendo de la Cueva II,Profeta Hugo García | Martes 14 de abril de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,pendiente,,
+117,EB2ZTUAn_Xc,Saliendo de la Cueva II,Profeta Hugo García | Martes 14 de abril de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,hecha,saliendo-de-la-cueva-ii,3c8a26e
 118,NlZYN9zTge8,Emerging from the Cave II,"Prophet Hugo García | Tuesday, April 14, 2026 | Year of Delight",enseñanza,Prophet Hugo García,pendiente,,
 119,m_UtzZOFxp4,Emerging from the Cave,"Prophet Hugo Garcia | Sunday, April 12, 2026 | Year of Delight",enseñanza,Prophet Hugo Garcia,pendiente,,
 120,LxVaoemNJe0,Discipleship of Servants,"Sunday, April 12, 2026 | Year of Delight",discipulado,,pendiente,,
@@ -123,10 +123,10 @@ n,id,titulo,detalle,tipo,predicador,estado,slug,commit
 122,Rzl498ze79Q,Finding the Way Out of Your Problems,"Prophet Hugo García | Tuesday, April 7, 2026",enseñanza,Prophet Hugo García,pendiente,,
 123,eiUXgL_OYWw,The Cup of Blessing,"Pastor Rodrigo Ordóñez | Sunday, April 5, 2026 | Year of Delight",enseñanza,Pastor Rodrigo Ordóñez,pendiente,,
 124,SaiMVG4nZCY,Striving IV,"Prophet Hugo Garcia | Saturday, March 28, 2026 | Year of Delight",enseñanza,Prophet Hugo Garcia,pendiente,,
-125,hTZrFhU6cYo,Las Casas de Bendición III,Profeta Hugo Garcia | Viernes 27 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo Garcia,pendiente,,
-126,RBgzB2QItuE,Las Casas de Bendición II,Profeta Hugo García | Martes 24 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,pendiente,,
-127,gZReZeMxhJ0,Dios sabe todo de mí,Pastora Débora de García | Sábado 21 de marzo de 2026 | Año del Deleite,enseñanza,Pastora Débora de García,pendiente,,
-128,7cxop6_Evas,Las Casas de Bendición,Profeta Hugo García | Viernes 20 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,pendiente,,
+125,hTZrFhU6cYo,Las Casas de Bendición III,Profeta Hugo Garcia | Viernes 27 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo Garcia,hecha,las-casas-de-bendicion-iii,3c8a26e
+126,RBgzB2QItuE,Las Casas de Bendición II,Profeta Hugo García | Martes 24 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,hecha,las-casas-de-bendicion-ii,3c8a26e
+127,gZReZeMxhJ0,Dios sabe todo de mí,Pastora Débora de García | Sábado 21 de marzo de 2026 | Año del Deleite,enseñanza,Pastora Débora de García,hecha,dios-sabe-todo-de-mi,3c8a26e
+128,7cxop6_Evas,Las Casas de Bendición,Profeta Hugo García | Viernes 20 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,hecha,las-casas-de-bendicion,3c8a26e
 129,mMbwIqhVGfQ,Operación Jeremías,Pastor Rodrigo Ordóñez | Martes 17 de marzo de 2026 | Año del Deleite,enseñanza,Pastor Rodrigo Ordóñez,pendiente,,
 130,6-XrcwlbPP4,Esforzar III,Profeta Hugo García | Domingo 15 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,pendiente,,
 131,R_5IZXPBGYM,Esforzar II,Profeta Hugo García | Viernes 13 de marzo de 2026 | Año del Deleite,enseñanza,Profeta Hugo García,pendiente,,

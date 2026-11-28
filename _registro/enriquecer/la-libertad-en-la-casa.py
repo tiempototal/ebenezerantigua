@@ -8,5 +8,5 @@ enrich('la-libertad-en-la-casa', 'A',
   dict(t=3855, txt='Nuestra familia necesita estar cubierta por la sangre de Cristo. La gente que ha saboreado la cobertura no se sale de ella, porque sabe que es necesaria y que es delicioso estar cubierto por Cristo.')],
  ['Cuando tu familia llega a la casa del Señor, ¿qué se percibe: un aroma de paz o el cansancio de una pelea que empezó en casa? ¿Qué paso darías esta semana para que tu hogar sea guiado por el Espíritu y no por muchas voces distintas?',
   'El predicador pregunta cómo va a desatar a otro quien está atado: ¿qué atadura, ya sea el temor, la ira o un error que se repite, sientes que pasa de ti a tus hijos, y qué le pedirías hoy al Señor que desate primero en ti?',
-  '¿Tienes un devocional o un altar familiar en tu casa, y un momento para conversar con tu cónyuge y con tus hijos sin gritos? ¿Cuándo vas a empezar, aunque sea de forma sencilla?'],
+  '¿Tienes un tiempo de oración y lectura de la Palabra en familia en tu casa, y un momento para conversar con tu cónyuge y con tus hijos sin gritos? ¿Cuándo vas a empezar, aunque sea de forma sencilla?'],
  inicio=868)

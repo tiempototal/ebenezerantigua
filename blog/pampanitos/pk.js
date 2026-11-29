@@ -15,6 +15,4 @@ else{w.classList.remove('tr');void w.offsetWidth;w.classList.add('tr');var s=w.q
 // versículo: esconder palabras
 $('.pk-verse').forEach(function(v){var sp=$('.pk-vw span',v),b=$('.pk-btn',v)[0],h=false;if(!b)return;
 b.addEventListener('click',function(){h=!h;sp.forEach(function(s,i){s.classList.toggle('hid',h&&i%2===1)});b.textContent=h?'Muéstralas otra vez':'Escóndelas y repite'})});
-// vasito: girar la carita
-$('.pk-cupb').forEach(function(b){var f=['😊','😄','🥰','😁'],k=0,e=$('text',b)[0];b.addEventListener('click',function(){b.classList.remove('spin');void b.offsetWidth;b.classList.add('spin');k=(k+1)%f.length;setTimeout(function(){if(e)e.textContent=f[k]},280)})});
 })();

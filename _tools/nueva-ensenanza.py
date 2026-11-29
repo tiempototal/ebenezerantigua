@@ -458,11 +458,12 @@ for c, ci in CATS.items():
 # ---------- /blog/: tarjeta de acceso a «Clases y mensajes» (se actualiza el conteo en cada corrida) ----------
 if bycat('blog') or bycat('pampanitos'):
     bp = rd('blog/index.html'); nb = len(bycat('blog')); npk = len(bycat('pampanitos'))
-    bcard = (f'<section id="mensajes"><h2>Clases en video</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
-             f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a>'
-             + (f'<a class="rc" href="../blog/pampanitos/"><small>Niños</small><b>Pampanitos: clases bíblicas animadas para niños</b><span>{npk} publicada{"s" if npk != 1 else ""}: animación, juegos, versículo para memorizar y manualidad en cada clase.</span></a>' if npk else '') + '</div></section>')
-    if 'id="mensajes"' in bp: bp = re.sub(r'<section id="mensajes">.*?</section>', lambda m: bcard, bp, count=1, flags=re.S)
-    else: bp = bp.replace('<div class="w art idx"><section id="paginas">', '<div class="w art idx">' + bcard + '<section id="paginas">', 1)
+    bcard = (f'<section id="mensajes"><h2>Doctrina Básica</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
+             f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a></div></section>') if nb else ''
+    kcard = (f'<section id="ninos"><h2>Niños</h2><div class="rg"><a class="rc" href="../blog/pampanitos/"><small>Pampanitos</small><b>Pampanitos: clases bíblicas animadas para niños</b>'
+             f'<span>{npk} publicada{"s" if npk != 1 else ""}: animación, historias, juegos y versículo para memorizar en cada clase.</span></a></div></section>') if npk else ''
+    bp = re.sub(r'<section id="(?:mensajes|ninos)">.*?</section>', '', bp, flags=re.S)
+    bp = bp.replace('<div class="w art idx"><section id="paginas">', '<div class="w art idx">' + bcard + kcard + '<section id="paginas">', 1)
     wr('blog/index.html', bp)
 
 # ---------- índice de búsqueda (todas las categorías; sin fechas) ----------

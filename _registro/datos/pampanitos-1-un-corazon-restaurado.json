@@ -8,9 +8,9 @@
  "card_tag": "Pampanitos",
  "dur": 1897,
  "cat": "pampanitos",
- "desc": "Clase bíblica para niños «Un corazón restaurado» con Pampanito: animación, la historia de David, juego de palabras que ayudan, versículo para memorizar (Oseas 2:14) y manualidad. Pampanitos Kids, Iglesia Cristiana Ebenezer Antigua.",
- "keywords": "Pampanitos Kids, clase bíblica para niños, un corazón restaurado, escuela dominical, David y Saúl, perdonar, Oseas 2:14, manualidad cristiana para niños, Ebenezer Antigua, Antigua Guatemala",
- "lead": "Clase bíblica animada para niños: Dios cuida y restaura nuestro corazón, la historia de David, palabras que dan vida y una manualidad.",
+ "desc": "Clase bíblica para niños «Un corazón restaurado» con Pampanito: animación, la historia de David y Saúl, la historia de Carlitos, juego de palabras que ayudan y versículo para memorizar (Oseas 2:14). Pampanitos Kids, Iglesia Cristiana Ebenezer Antigua.",
+ "keywords": "Pampanitos Kids, clase bíblica para niños, un corazón restaurado, escuela dominical, David y Saúl, perdonar, Oseas 2:14, historia bíblica para niños, Ebenezer Antigua, Antigua Guatemala",
+ "lead": "Clase bíblica animada para niños: Dios cuida y restaura nuestro corazón, la historia de David, la historia de Carlitos y palabras que dan vida.",
  "items": [],
  "chips": [
   "1 Samuel 18",
@@ -90,6 +90,7 @@
  "kids": {
   "h1": "Un corazón restaurado",
   "sub": "Una clase bíblica para niños, con Pampanito",
+  "intro": "¡Hola, amiguito! Soy Pampanito. Hoy te cuento cómo Dios arregla un corazón que está triste o lastimado. Conocerás a David, que esquivó una lanza, y a Carlitos, que se sintió solo. También aprenderás a hablar bonito y a perdonar. ¡Dale play y vamos juntos!",
   "saltos": [
    [
     "La clase",
@@ -102,12 +103,19 @@
    [
     "La historia de Carlitos",
     765
-   ],
-   [
-    "Manualidad",
-    1382
    ]
   ],
+  "textos": {
+   "aprender_i": "Esto vamos a descubrir hoy:",
+   "aprender_c": "Un corazón restaurado es un corazón que Dios cuida y arregla. ¡Vamos a ver cómo!",
+   "pasos_i": "Mira esta plantita. Toca los números y verás cómo crece.",
+   "pasos_c": "Así también Dios cuida nuestro corazón y nos hace crecer, aunque pasemos días tristes.",
+   "momentos_i": "Toca cada tarjeta y lee lo que dijo la maestra.",
+   "citas_i": "Pampanito te regala tres frases para recordar.",
+   "versiculo_i": "Aprendamos juntos este versículo. Léelo en voz alta y luego escóndelo.",
+   "versiculo_c": "¡Muy bien! Dios habla a tu corazón.",
+   "preguntas_i": "Papás: lean estas preguntas con sus niños y conversen un ratito. No hay respuestas malas."
+  },
   "aprender": [
    [
     "🌱",
@@ -130,7 +138,7 @@
   "pasos": [
    [
     "Una semillita",
-    "A veces pasamos por heridas y tristezas."
+    "Todos pasamos por heridas y tristezas."
    ],
    [
     "Dios cuida y hace crecer",
@@ -145,29 +153,35 @@
    {
     "tipo": "tira",
     "id": "david",
-    "titulo": "David, el pastor de ovejas",
+    "titulo": "David y la lanza",
     "ref": "1 Samuel 18",
     "kicker": "La historia",
     "t": 321,
     "t_txt": "Escucha esta parte",
+    "intro": "Esta historia está en la Biblia. Mira lo que le pasó a David.",
     "paneles": [
      [
-      "🎵",
-      "David tocaba el arpa."
+      "😵",
+      "Un espíritu malo vino sobre el rey Saúl y se puso como loco."
      ],
      [
-      "✨",
-      "Saúl tiró una lanza, pero David la esquivó dos veces."
+      "🎵",
+      "David tocaba el arpa, como todos los días."
+     ],
+     [
+      "🗡️",
+      "Saúl le tiró su lanza para clavarlo en la pared, pero David la esquivó. ¡Dos veces!"
      ],
      [
       "🐑",
-      "David era un pastor de ovejas ungido por el Señor."
+      "David era un pastor de ovejas, ungido por el Señor."
      ],
      [
       "🌟",
       "Dios tenía un propósito para su vida."
      ]
-    ]
+    ],
+    "cierre": "David pasó cosas difíciles, pero Dios lo cuidó y tenía un plan para él."
    },
    {
     "tipo": "tira",
@@ -177,6 +191,7 @@
     "kicker": "¿Sabías que…?",
     "t": 451,
     "t_txt": "Escucha el ejemplo",
+    "intro": "A veces algo duele y, sin embargo, nos ayuda. ¿Cómo será?",
     "paneles": [
      [
       "🏥",
@@ -194,14 +209,16 @@
       "🌈",
       "El Señor nos da alivio."
      ]
-    ]
+    ],
+    "cierre": "Cuando algo nos duele, Dios no se va: Él nos da alivio."
    },
    {
     "tipo": "juego",
     "id": "juega",
     "titulo": "Palabras que ayudan",
     "kicker": "A jugar",
-    "intro": "Toca las palabras que ayudan a restaurar un corazón.",
+    "instruccion": "Toca las palabras que ayudan a restaurar un corazón.",
+    "intro": "La maestra dijo que debemos pedirle a Dios una boca apacible y una lengua agradable. Vamos a practicar.",
     "palabras": [
      [
       "Gracias",
@@ -229,7 +246,8 @@
       0,
       "Mejor di: «quédate conmigo»"
      ]
-    ]
+    ],
+    "cierre": "Las palabras bonitas hacen bien. Con ellas ayudamos a restaurar el corazón de alguien."
    },
    {
     "tipo": "tira",
@@ -239,75 +257,57 @@
     "kicker": "El video cuenta",
     "t": 765,
     "t_txt": "Mira la historia",
+    "intro": "Ahora conoce a Carlitos. Su historia sale en el video.",
     "paneles": [
      [
-      "🌤️",
-      "Carlitos se sintió solo y dejado afuera."
+      "🏜️",
+      "Carlitos soñó que estaba triste y solo en un desierto."
      ],
      [
-      "🌱",
+      "😢",
+      "Sus amigos se fueron a jugar y él se sintió solo y dejado afuera."
+     ],
+     [
+      "😠",
       "Guardó tristeza y enojo por muchos meses."
      ],
      [
-      "🌼",
-      "El Señor le habló al corazón: «Sí te aprecia»."
+      "💬",
+      "Dios le habló a su corazón: «Sí te aprecia»."
      ],
      [
       "🤗",
       "La familia habló, pidió disculpas y Carlitos se sintió amado."
      ]
-    ]
-   },
-   {
-    "tipo": "manualidad",
-    "id": "manualidad",
-    "titulo": "Haz tu manualidad",
-    "kicker": "Vasitos de caritas",
-    "t": 1382,
-    "t2": 1795,
-    "materiales": [
-     [
-      "🥤",
-      "2 vasos desechables"
-     ],
-     [
-      "✏️",
-      "lápiz"
-     ],
-     [
-      "✂️",
-      "tijera"
-     ],
-     [
-      "🧴",
-      "goma"
-     ],
-     [
-      "🟦",
-      "papel china azul"
-     ],
-     [
-      "🟪",
-      "papel china morado"
-     ],
-     [
-      "📄",
-      "hoja blanca"
-     ]
     ],
-    "pasos": [
-     "Marca y recorta círculos para las caritas.",
-     "Dibuja una carita triste y otra contenta.",
-     "Haz el peinado de niña o de niño.",
-     "Arma la ropita con papel china.",
-     "Escribe el título «Un corazón restaurado» y el versículo.",
-     "Pega todo en el vaso y gira la carita."
-    ]
+    "cierre": "Cuando guardamos enojo, nos pesa. Dios nos ayuda a perdonar y a sentirnos amados otra vez."
    }
   ],
   "versiculo": {
    "ref": "Oseas 2:14",
    "texto": "Y hablaré a su corazón."
+  },
+  "cierre": {
+   "titulo": "Lo que aprendimos hoy",
+   "lineas": [
+    [
+     "🌱",
+     "Dios cuida y arregla nuestro corazón."
+    ],
+    [
+     "🎵",
+     "David pasó cosas difíciles, pero Dios tenía un plan."
+    ],
+    [
+     "🍇",
+     "Las palabras bonitas ayudan a otros."
+    ],
+    [
+     "🤝",
+     "Con la ayuda de Dios podemos perdonar."
+    ]
+   ],
+   "despedida": "¡Gracias por jugar conmigo! Nos vemos en la próxima clase."
   }
  }
 }

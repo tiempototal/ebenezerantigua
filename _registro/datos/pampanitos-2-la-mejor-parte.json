@@ -88,9 +88,10 @@
  ],
  "inicio": 179,
  "kids": {
+  "escena": "casa",
   "h1": "La mejor parte",
   "sub": "Una clase bíblica para niños, con Pampanito",
-  "intro": "¡Hola, amiguito! Soy Pampanito. Hoy te cuento la historia de María y de Marta, cuando Jesús llegó a su casa. Descubrirás cuál fue la mejor parte y cómo tú también puedes escogerla. Al final conocerás al sabelotodo. ¡Y cuando termines, sigue explorando el sitio: hay más clases para ti!",
+  "intro": "¡Hola, amiguito! Soy Pampanito. Mira esta casa: Jesús llegó de visita. María se sentó a escucharlo y Marta siguió con sus quehaceres. Hoy descubrirás cuál fue la mejor parte y cómo tú también puedes escogerla. Al final conocerás al sabelotodo.",
   "saltos": [
    [
     "La clase",
@@ -112,8 +113,6 @@
    "pasos_c": "Así crece nuestro corazón cuando escuchamos a Jesús, lo servimos y lo dejamos entrar.",
    "momentos_i": "Lee lo que dijo la maestra. Cada tarjeta tiene su minuto en el video.",
    "citas_i": "Pampanito te regala tres frases para recordar.",
-   "versiculo_i": "Aprendamos juntos este versículo. Léelo en voz alta y luego escóndelo.",
-   "versiculo_c": "¡Muy bien! María escogió la mejor parte.",
    "preguntas_i": "Papás: lean estas preguntas con sus niños y conversen un ratito. No hay respuestas malas."
   },
   "aprender": [
@@ -269,8 +268,7 @@
      "💛",
      "La mejor parte es Jesús en nuestro corazón."
     ]
-   ],
-   "despedida": "¡Gracias por aprender conmigo! Nos vemos en la próxima clase."
+   ]
   }
  }
 }

@@ -88,9 +88,10 @@
  ],
  "inicio": 179,
  "kids": {
+  "escena": "corazon",
   "h1": "Un corazón restaurado",
   "sub": "Una clase bíblica para niños, con Pampanito",
-  "intro": "¡Hola, amiguito! Soy Pampanito. Hoy te cuento cómo Dios arregla un corazón que está triste o lastimado. Conocerás a David, que esquivó una lanza, y a Carlitos, que se sintió solo. También aprenderás a hablar bonito y a perdonar. ¡Y cuando termines, sigue explorando el sitio: hay más clases para ti!",
+  "intro": "¡Hola, amiguito! Soy Pampanito. Mira este corazón: está lastimado, pero Dios lo va arreglando. Hoy te cuento cómo Dios restaura un corazón triste. Conocerás a David, que esquivó una lanza, y a Carlitos, que se sintió solo. También aprenderás a hablar bonito y a perdonar.",
   "saltos": [
    [
     "La clase",
@@ -112,8 +113,6 @@
    "pasos_c": "Así también Dios cuida nuestro corazón y nos hace crecer, aunque pasemos días tristes.",
    "momentos_i": "Toca cada tarjeta y lee lo que dijo la maestra.",
    "citas_i": "Pampanito te regala tres frases para recordar.",
-   "versiculo_i": "Aprendamos juntos este versículo. Léelo en voz alta y luego escóndelo.",
-   "versiculo_c": "¡Muy bien! Dios habla a tu corazón.",
    "preguntas_i": "Papás: lean estas preguntas con sus niños y conversen un ratito. No hay respuestas malas."
   },
   "aprender": [
@@ -269,8 +268,7 @@
      "🤝",
      "Con la ayuda de Dios podemos perdonar."
     ]
-   ],
-   "despedida": "¡Gracias por aprender conmigo! Nos vemos en la próxima clase."
+   ]
   }
  }
 }

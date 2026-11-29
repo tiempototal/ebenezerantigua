@@ -8,6 +8,8 @@ Spec JSON: slug,title,id,date(AAAA-MM-DD),speaker("Profeta Hugo García"),speake
 Campos extra: cat ("ensenanza" por defecto | "discipulado" | "otro"). Registro en _registro/paginas.json.
 Es idempotente (reconstruye listas desde el registro). El contenido de cada spec sale SOLO de Ask de YouTube (ver protocolo)."""
 import json, re, sys, math, html, datetime, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pampanitos as PKM
 R = '.'
 def rd(p): return open(os.path.join(R, p), encoding='utf-8').read()
 def wr(p, s):
@@ -38,9 +40,11 @@ PAGE_P = 18                     # tarjetas por página en la página de cada pre
 TODAY = os.environ.get('HOY', '2026-11-23')
 CATS = {'discipulado': dict(label='Discipulados', slug='discipulados', one='Discipulado', lead='Mensajes de los discipulados de Ebenezer Antigua: video, resumen y versículos citados.'),
         'otro': dict(label='Otros mensajes', slug='otros', one='Mensaje', lead='Otros mensajes compartidos en Ebenezer Antigua: video, resumen y versículos citados.'),
-        'blog': dict(label='Doctrina Básica', slug='doctrina-basica', one='Blog', lead='Clases de Doctrina Básica de Ebenezer Antigua en video, en orden, con resumen, palabras textuales y versículos citados.')}
-def art_dir(c): return 'blog' if c == 'blog' else 'ensenanzas'                    # carpeta donde vive cada artículo
-def list_dir(c): return 'blog/doctrina-basica' if c == 'blog' else f'ensenanzas/{CATS[c]["slug"]}'  # carpeta de su listado
+        'blog': dict(label='Doctrina Básica', slug='doctrina-basica', one='Blog', lead='Clases de Doctrina Básica de Ebenezer Antigua en video, en orden, con resumen, palabras textuales y versículos citados.'),
+        'pampanitos': dict(label='Pampanitos', slug='pampanitos', one='Pampanitos', lead='Pampanitos Kids: clases bíblicas animadas para niños, con video, juegos, versículo para memorizar y manualidad.')}
+BLOGS = ('blog', 'pampanitos')   # categorías que viven bajo /blog/
+def art_dir(c): return 'blog' if c in BLOGS else 'ensenanzas'                    # carpeta donde vive cada artículo
+def list_dir(c): return f'blog/{CATS[c]["slug"]}' if c in BLOGS else f'ensenanzas/{CATS[c]["slug"]}'  # carpeta de su listado
 BLOG_URL = 'https://ebenezerantigua.com/blog/'
 PHOTOS = {'hugo-garcia': ('hugo-azul.jpg', '50% 20%'), 'debora-de-garcia': ('debora-hd.jpg', '50% 12%'), 'rodrigo-ordonez': ('rodrigo-hd.jpg', '50% 20%'),
           'jose-carlos-mendez': ('mendez-hd.jpg', '50% 15%'), 'estuardo-soto': ('cruz-hd.jpg', '30% 12%'), 'gustavo-hernandez': ('gustavo-hd.jpg', '48% 22%')}
@@ -198,6 +202,7 @@ def build_page(s):
     old_t = 'La Luz — Pastor Rodrigo Ordóñez'
     old_d = 'Resumen y artículo de la enseñanza «La Luz» del Pastor Rodrigo Ordóñez: ser luz en medio de la oscuridad de los tiempos finales. Ebenezer Antigua.'
     full = s['title'] if (cat == 'blog' and s['speaker'] == 'Ebenezer Antigua') else f'{s["title"]} — {s["speaker"]}'
+    if cat == 'pampanitos': full = s['title'] + ', clase bíblica para niños'
     t = t.replace(old_t, full).replace(old_d, s['desc']).replace('9Gu2oq3Za-E', s['id']).replace('ensenanzas/la-luz/', f'{art_dir(cat)}/{s["slug"]}/')
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     j = json.loads(m.group(1))
@@ -220,6 +225,9 @@ def build_page(s):
             h = s['dur']; e.update(uploadDate=s['date'], duration=f'PT{h//3600}H{h%3600//60}M{h%60}S', description=s['desc'])
             if mom: e['hasPart'] = [{'@type': 'Clip', 'name': m_.get('titulo') or f'Momento {i+1}', 'startOffset': int(m_['t']), 'endOffset': int(m_['e']), 'url': f'https://www.youtube.com/watch?v={s["id"]}&t={int(m_["t"])}s'} for i, m_ in enumerate(mom)]
     t = t.replace(m.group(1), json.dumps(j, ensure_ascii=False))
+    if cat == 'pampanitos':
+        k0 = T.index('<aside class="cta">'); k1 = T.index('<nav class="pn"')
+        return PKM.render(s, t, dict(mmss=mmss, reg=reg, SEEK_JS=SEEK_JS, cta=T[k0:k1]))
     pre = t[:t.index('<main>')].replace('</head>', V2_CSS + '</head>', 1); post = t[t.index('<footer'):]
     words = sum(len(plain(x).split()) for x in s['items'] + [p for _, ps in s['sections'] for p in ps] + s['closing'] + [v[1] for v in s['verses']] + [m_['txt'] for m_ in mom])
     mins = max(3, math.ceil(words / 200))
@@ -414,13 +422,13 @@ def write_list(items, dirp, ext, h1, eyebrow, lead, crumbs, extra, title, desc):
 
 def main_extra(e, root):
     out = ''
-    cats = [(c, bycat(c)) for c in CATS if bycat(c) and c not in ('discipulado', 'blog')]  # Discipulados tiene su enlace propio en el footer
+    cats = [(c, bycat(c)) for c in CATS if bycat(c) and c not in ('discipulado',) + BLOGS]  # Discipulados tiene su enlace propio en el footer
     if cats:
         out += '<section class="cats"><h2>Más contenido</h2><div class="eg">' + ''.join(
             f'<a class="ec" href="{root}ensenanzas/{CATS[c]["slug"]}/"><small>Categoría</small><b>{CATS[c]["label"]}</b><span class="ew">{len(l)} publicado{"s" if len(l)!=1 else ""}</span><span class="ex">{CATS[c]["lead"]}</span></a>' for c, l in cats) + '</div></section>'
     out += '<section class="byp"><h2>Por predicador</h2><ul>'
-    for name, sp in sorted(speakers.items(), key=lambda kv: -sum(1 for p in reg.values() if p['speaker'] == kv[0] and p['cat'] != 'blog')):
-        k = sum(1 for p in reg.values() if p['speaker'] == name and p['cat'] != 'blog')
+    for name, sp in sorted(speakers.items(), key=lambda kv: -sum(1 for p in reg.values() if p['speaker'] == kv[0] and p['cat'] not in BLOGS)):
+        k = sum(1 for p in reg.values() if p['speaker'] == name and p['cat'] not in BLOGS)
         if k: out += f'<li><a href="{root}predicadores/{sp["slug"]}/">{name}</a> <small>{k} publicada{"s" if k!=1 else ""}</small></li>'
     return out + '</ul></section>'
 
@@ -438,22 +446,28 @@ for c, ci in CATS.items():
         tots[c] = write_list(lst, list_dir(c), 1, ci['label'], 'Blog', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'doctrina-basica/', None)], lambda e, root: '',
             'Doctrina Básica: clases en video con resumen y versículos | Blog Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
         continue
+    if c == 'pampanitos':
+        lst = sorted(lst, key=lambda p: (p.get('parte', 0), p['date']))
+        tots[c] = write_list(lst, list_dir(c), 1, 'Pampanitos', 'Blog · Niños', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'pampanitos/', None)], lambda e, root: '',
+            'Pampanitos Kids: clases bíblicas animadas para niños | Blog Ebenezer Antigua', f'{ci["lead"]} Iglesia Cristiana Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
+        continue
     tots[c] = write_list(lst, f'ensenanzas/{ci["slug"]}', 1, ci['label'], (f'Enseñanzas · {ci["label"]}' if c != 'discipulado' else 'Discipulado'), ci['lead'],
         ([('Enseñanzas', E_URL, lambda e: '../' * (e) + ('' if e == 0 else '')), (ci['label'], E_URL + ci['slug'] + '/', None)] if c != 'discipulado' else [(ci['label'], E_URL + ci['slug'] + '/', None)]), lambda e, root: '',
         f'{ci["label"]}: resúmenes y videos | Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
 
 # ---------- /blog/: tarjeta de acceso a «Clases y mensajes» (se actualiza el conteo en cada corrida) ----------
-if bycat('blog'):
-    bp = rd('blog/index.html'); nb = len(bycat('blog'))
-    bcard = (f'<section id="mensajes"><h2>Doctrina Básica</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
-             f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a></div></section>')
+if bycat('blog') or bycat('pampanitos'):
+    bp = rd('blog/index.html'); nb = len(bycat('blog')); npk = len(bycat('pampanitos'))
+    bcard = (f'<section id="mensajes"><h2>Clases en video</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
+             f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a>'
+             + (f'<a class="rc" href="../blog/pampanitos/"><small>Niños</small><b>Pampanitos: clases bíblicas animadas para niños</b><span>{npk} publicada{"s" if npk != 1 else ""}: animación, juegos, versículo para memorizar y manualidad en cada clase.</span></a>' if npk else '') + '</div></section>')
     if 'id="mensajes"' in bp: bp = re.sub(r'<section id="mensajes">.*?</section>', lambda m: bcard, bp, count=1, flags=re.S)
     else: bp = bp.replace('<div class="w art idx"><section id="paginas">', '<div class="w art idx">' + bcard + '<section id="paginas">', 1)
     wr('blog/index.html', bp)
 
 # ---------- índice de búsqueda (todas las categorías; sin fechas) ----------
 def _abs(t): return t if t.startswith('http') else '/' + t
-wr('ensenanzas/buscar.json', json.dumps([dict(s=p['slug'], t=p['title'], p=p['speaker'], g=p['card_tag'], e=p['ex'], i=_abs(p['thumb'])) for p in sorted(reg.values(), key=lambda p: (p['date'], p['slug']), reverse=True) if p['cat'] != 'blog'], ensure_ascii=False, separators=(',', ':')))
+wr('ensenanzas/buscar.json', json.dumps([dict(s=p['slug'], t=p['title'], p=p['speaker'], g=p['card_tag'], e=p['ex'], i=_abs(p['thumb'])) for p in sorted(reg.values(), key=lambda p: (p['date'], p['slug']), reverse=True) if p['cat'] not in BLOGS], ensure_ascii=False, separators=(',', ':')))
 
 # ---------- sitemaps ----------
 sm = rd('sitemap.xml'); vs = rd('video-sitemap.xml')
@@ -466,7 +480,7 @@ for s in specs.values():
     if f'<loc>{u}</loc>' not in vs:
         vs = vs.replace('</urlset>', f'<url><loc>{u}</loc><video:video><video:thumbnail_loc>https://i.ytimg.com/vi/{s["id"]}/hqdefault.jpg</video:thumbnail_loc><video:title>{esc(s["title"])} — {esc(s["speaker"])}</video:title><video:description>{esc(s["desc"])}</video:description><video:player_loc>https://www.youtube.com/embed/{s["id"]}</video:player_loc><video:duration>{s["dur"]}</video:duration><video:publication_date>{s["date"]}T12:00:00-06:00</video:publication_date><video:family_friendly>yes</video:family_friendly><video:requires_subscription>no</video:requires_subscription><video:uploader info="https://www.youtube.com/@ebenezerantigua">Ebenezer Antigua</video:uploader></video:video></url>\n</urlset>')
 for c, tcount in tots.items():
-    base = E_URL if c == 'ensenanza' else ('https://ebenezerantigua.com/' + list_dir(c) + '/' if c == 'blog' else E_URL + CATS[c]['slug'] + '/')
+    base = E_URL if c == 'ensenanza' else ('https://ebenezerantigua.com/' + list_dir(c) + '/' if c in BLOGS else E_URL + CATS[c]['slug'] + '/')
     if c != 'ensenanza': add_sm(base, '0.6')
     for n in range(2, tcount + 1): add_sm(base + f'pagina/{n}/', '0.5')
 for sp in speakers.values(): add_sm(f'https://ebenezerantigua.com/predicadores/{sp["slug"]}/', '0.7')
@@ -474,7 +488,7 @@ if os.environ.get('SITEMAP') == '1': wr('sitemap.xml', sm); wr('video-sitemap.xm
 
 # ---------- /predicadores/ y cada predicador ----------
 def sub_eg(h, cards_html): return re.sub(r'(<div class="eg">).*?(</div>)', lambda m: m.group(1) + cards_html + m.group(2), h, count=1, flags=re.S)
-def mine(n): return sorted([p for p in reg.values() if p['speaker'] == n and p['cat'] != 'blog'], key=lambda p: (p['date'], p['slug']), reverse=True)
+def mine(n): return sorted([p for p in reg.values() if p['speaker'] == n and p['cat'] not in BLOGS], key=lambda p: (p['date'], p['slug']), reverse=True)
 orden_sp = sorted([n for n in speakers if mine(n)], key=lambda n: mine(n)[0]['date'], reverse=True)
 pc = ''
 def _ini(nom): 

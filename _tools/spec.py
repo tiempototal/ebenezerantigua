@@ -11,7 +11,7 @@ def _slug(t):
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
 def mk(slug, title, id, date, speaker, tag, dur, lead, items, sections, verses, closing, cat='ensenanza', card_tag=None, speaker_slug=None, serie=None, parte=0, serie_total=0, kind=None):
-    kind = kind or {'ensenanza': 'la enseñanza', 'discipulado': 'el discipulado', 'otro': 'el mensaje', 'blog': 'el mensaje'}[cat]
+    kind = kind or {'ensenanza': 'la enseñanza', 'discipulado': 'el discipulado', 'otro': 'el mensaje', 'blog': 'el mensaje', 'pampanitos': 'la clase'}[cat]
     first = re.split(r'(?<=[.!?])\s', lead)[0]
     desc = f'Resumen de {kind} «{title}» ({speaker}): {first[:130].rstrip(" .,;:")}. Ebenezer Antigua.'
     s = dict(slug=slug, title=title, id=id, date=date, speaker=speaker, tag=tag, card_tag=card_tag or tag, dur=dur, cat=cat, desc=desc,
@@ -26,4 +26,11 @@ def enrich(slug, patron, momentos, citas, reflexion, inicio=None):
     p = f'_registro/datos/{slug}.json'; s = json.load(open(p, encoding='utf-8'))
     s.update(patron=patron, momentos=momentos, citas=citas, reflexion=reflexion)
     if inicio: s['inicio'] = int(inicio)  # segundo donde empieza la prédica (salta alabanza/oración); el embed usa &start=
+    json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+def kids(slug, desc=None, keywords=None, **data):
+    """Pampanitos: añade el contenido animado `kids` (ver _tools/pampanitos.py) y, si se da, desc/keywords propios."""
+    p = f'_registro/datos/{slug}.json'; s = json.load(open(p, encoding='utf-8')); s['kids'] = data
+    if desc: s['desc'] = desc
+    if keywords: s['keywords'] = keywords
     json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

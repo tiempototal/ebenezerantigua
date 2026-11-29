@@ -1,0 +1,276 @@
+{
+ "slug": "pampanitos-2-la-mejor-parte",
+ "title": "Pampanitos 2: La mejor parte",
+ "id": "Qu-PeLQz8GI",
+ "date": "2020-06-28",
+ "speaker": "Hna. Amilza Pérez",
+ "tag": "Pampanitos",
+ "card_tag": "Pampanitos",
+ "dur": 2167,
+ "cat": "pampanitos",
+ "desc": "Clase bíblica para niños «La mejor parte» con Pampanito: animación, la historia de María y Marta, tres maneras de escoger la mejor parte, la historia del sabelotodo y versículo para memorizar (Lucas 10:42). Pampanitos Kids, Iglesia Cristiana Ebenezer Antigua.",
+ "keywords": "Pampanitos Kids, clase bíblica para niños, la mejor parte, María y Marta, escuela dominical, Lucas 10:42, historia bíblica para niños, escuchar a Jesús, Ebenezer Antigua, Antigua Guatemala",
+ "lead": "Clase bíblica animada para niños: María escogió la mejor parte, escuchar a Jesús. Su Palabra, servir al Señor y ser creación de Dios.",
+ "items": [],
+ "chips": [
+  "Lucas 10:42",
+  "Números 18:30",
+  "Josué 24:15",
+  "Efesios 1",
+  "Filipenses 1:6"
+ ],
+ "sections": [],
+ "verses": [
+  [
+   "Lucas 10:42",
+   "María escogió la mejor parte"
+  ],
+  [
+   "Números 18:30",
+   "Lo mejor para el Señor"
+  ],
+  [
+   "Josué 24:15",
+   "Yo y mi casa serviremos al Señor"
+  ],
+  [
+   "Efesios 1",
+   "Elegidos desde antes de la creación"
+  ],
+  [
+   "Filipenses 1:6",
+   "Dios completa su buena obra"
+  ]
+ ],
+ "closing": [],
+ "serie": "Pampanitos Kids",
+ "parte": 2,
+ "serie_total": 43,
+ "patron": "A",
+ "momentos": [
+  {
+   "t": 240,
+   "e": 290,
+   "titulo": "El tema y el versículo",
+   "txt": "El tema del día de hoy lo he titulado «La mejor parte». Nuestro versículo para memorizar lo encontramos en Lucas 10:42 […] María ha escogido la mejor parte, la cual no le será quitada."
+  },
+  {
+   "t": 508,
+   "e": 560,
+   "titulo": "El Señor no nos deja solos",
+   "txt": "Sabemos que no nos ha dejado solos, porque nos está trayendo alimento; este alimento viene de lo alto, por medio de la revelación de su Palabra y por medio del Espíritu Santo."
+  },
+  {
+   "t": 806,
+   "e": 850,
+   "titulo": "Elegidos desde antes",
+   "txt": "Nos eligió en Cristo antes de crear el mundo […] santos e irreprochables ante sus ojos. Nos podemos dar cuenta de que es mucho antes de la creación; ya nos había elegido."
+  }
+ ],
+ "citas": [
+  {
+   "t": 340,
+   "txt": "Podemos llegar a tomar esa mejor parte por medio de su Palabra."
+  },
+  {
+   "t": 618,
+   "txt": "Yo y mi casa serviremos al Señor."
+  },
+  {
+   "t": 1456,
+   "txt": "La mejor parte es que Jesús habite en nuestros corazones, porque gracias a eso tenemos vida eterna."
+  }
+ ],
+ "reflexion": [
+  "María dejó lo que estaba haciendo para escuchar a Jesús. ¿Qué puedes dejar de hacer un ratito para escuchar a Dios hoy?",
+  "¿Qué día y a qué hora de la semana podemos leer la Biblia juntos en casa?",
+  "¿Cómo podemos servir al Señor en nuestra familia esta semana?"
+ ],
+ "inicio": 179,
+ "kids": {
+  "h1": "La mejor parte",
+  "sub": "Una clase bíblica para niños, con Pampanito",
+  "intro": "¡Hola, amiguito! Soy Pampanito. Hoy te cuento la historia de María y de Marta, cuando Jesús llegó a su casa. Descubrirás cuál fue la mejor parte y cómo tú también puedes escogerla. Al final conocerás al sabelotodo. ¡Y cuando termines, sigue explorando el sitio: hay más clases para ti!",
+  "saltos": [
+   [
+    "La clase",
+    184
+   ],
+   [
+    "María y Marta",
+    395
+   ],
+   [
+    "La historia del sabelotodo",
+    1174
+   ]
+  ],
+  "textos": {
+   "aprender_i": "Esto vamos a descubrir hoy:",
+   "aprender_c": "La mejor parte es Jesús. ¡Vamos a ver cómo escogerla!",
+   "pasos_i": "Mira esta plantita. Toca los números y verás cómo crece.",
+   "pasos_c": "Así crece nuestro corazón cuando escuchamos a Jesús, lo servimos y lo dejamos entrar.",
+   "momentos_i": "Lee lo que dijo la maestra. Cada tarjeta tiene su minuto en el video.",
+   "citas_i": "Pampanito te regala tres frases para recordar.",
+   "versiculo_i": "Aprendamos juntos este versículo. Léelo en voz alta y luego escóndelo.",
+   "versiculo_c": "¡Muy bien! María escogió la mejor parte.",
+   "preguntas_i": "Papás: lean estas preguntas con sus niños y conversen un ratito. No hay respuestas malas."
+  },
+  "aprender": [
+   [
+    "🏠",
+    "Jesús visita la casa de Marta y María"
+   ],
+   [
+    "👂",
+    "María escogió escuchar a Jesús"
+   ],
+   [
+    "📖",
+    "Su Palabra, servir y ser creación de Dios"
+   ],
+   [
+    "💛",
+    "La mejor parte es Jesús en el corazón"
+   ]
+  ],
+  "pasos_titulo": "Cómo escoger la mejor parte",
+  "pasos": [
+   [
+    "Escuchar",
+    "María se sentó a los pies de Jesús."
+   ],
+   [
+    "Servir",
+    "Yo y mi casa serviremos al Señor."
+   ],
+   [
+    "Jesús en el corazón",
+    "La mejor parte es que Jesús habite en nuestro corazón."
+   ]
+  ],
+  "bloques": [
+   {
+    "tipo": "tira",
+    "id": "maria-y-marta",
+    "titulo": "María y Marta",
+    "ref": "Lucas 10:42",
+    "kicker": "La historia",
+    "t": 395,
+    "t_txt": "Escucha esta parte",
+    "intro": "Esta historia está en la Biblia. Mira lo que pasó cuando Jesús visitó una casa.",
+    "paneles": [
+     [
+      "🏠",
+      "Un día el Señor Jesús visitó la casa de Marta y María."
+     ],
+     [
+      "🧹",
+      "Marta seguía ocupada con sus quehaceres y, de mala gana, no dejaba de trabajar."
+     ],
+     [
+      "💛",
+      "María dejó lo que estaba haciendo y se sentó a los pies de Jesús."
+     ],
+     [
+      "👂",
+      "María se puso a escuchar lo que el Señor traía a su casa."
+     ],
+     [
+      "🌟",
+      "María escogió la mejor parte."
+     ]
+    ],
+    "cierre": "Cuando Jesús llega, lo mejor es escucharlo. María lo escogió."
+   },
+   {
+    "tipo": "tira",
+    "id": "como-escoger",
+    "titulo": "Cómo tomar la mejor parte",
+    "ref": "",
+    "kicker": "Tres puntos de la clase",
+    "t": 348,
+    "t_txt": "Escucha los tres puntos",
+    "intro": "La maestra nos enseñó cómo podemos escoger la mejor parte.",
+    "paneles": [
+     [
+      "📖",
+      "Primero, su Palabra: leerla y escucharla también en casa (Números 18:30)."
+     ],
+     [
+      "🏡",
+      "Segundo, servir al Señor: «yo y mi casa serviremos al Señor»."
+     ],
+     [
+      "🌍",
+      "Tercero, tú y la creación de Dios: Él nos eligió en Cristo desde antes de crear el mundo."
+     ],
+     [
+      "🌱",
+      "Dios empezó una buena obra en nosotros y la va a continuar (Filipenses 1:6)."
+     ]
+    ],
+    "cierre": "Escuchar, servir y confiar en que Dios nos eligió: así escogemos la mejor parte."
+   },
+   {
+    "tipo": "tira",
+    "id": "sabelotodo",
+    "titulo": "La historia del sabelotodo",
+    "ref": "",
+    "kicker": "El video cuenta",
+    "t": 1174,
+    "t_txt": "Mira la historia",
+    "intro": "Después de la clase, el video cuenta la historia de un sabelotodo.",
+    "paneles": [
+     [
+      "🤓",
+      "El sabelotodo creía saberlo todo y quería contestar todas las preguntas."
+     ],
+     [
+      "👩‍🏫",
+      "Llegó una amiga maestra, de cuando estudiaban juntos."
+     ],
+     [
+      "💬",
+      "Ella le contó que conocer a Dios cambió su vida, y le habló de Carlitos, que está cerca de la Palabra, y de Pancho, que adora al Señor cuando está solo."
+     ],
+     [
+      "📖",
+      "Le dijo que la mejor parte es que Jesús habite en nuestro corazón, porque así tenemos vida eterna."
+     ],
+     [
+      "🔬",
+      "Él contestó: «sigo prefiriendo la ciencia». Ella lo invitó a abrir su corazón, pero él dijo que lo estaban esperando y se fue."
+     ]
+    ],
+    "cierre": "A veces alguien no quiere escuchar todavía. Tú sí puedes escoger la mejor parte hoy."
+   }
+  ],
+  "versiculo": {
+   "ref": "Lucas 10:42",
+   "texto": "María ha escogido la mejor parte, la cual no le será quitada."
+  },
+  "cierre": {
+   "titulo": "Lo que aprendimos hoy",
+   "lineas": [
+    [
+     "👂",
+     "María dejó lo que hacía para escuchar a Jesús."
+    ],
+    [
+     "📖",
+     "Su Palabra nos ayuda a escoger la mejor parte."
+    ],
+    [
+     "🏡",
+     "Yo y mi casa serviremos al Señor."
+    ],
+    [
+     "💛",
+     "La mejor parte es Jesús en nuestro corazón."
+    ]
+   ],
+   "despedida": "¡Gracias por aprender conmigo! Nos vemos en la próxima clase."
+  }
+ }
+}

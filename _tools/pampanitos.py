@@ -1,6 +1,6 @@
 """Plantilla PAMPANITOS (clases para niños): una animación, no un artículo. Sin párrafos.
 Estándar de la serie (ver doc VIDEOS, «ESTANDAR PAMPANITOS»): escena animada en caricatura simple desde el primer instante
-(solo CSS), siempre positiva; los temas difíciles quedan solo en el texto. Estilos y juegos compartidos: blog/pampanitos/pk.css y pk.js.
+(solo CSS). Todo el texto siempre visible (nada colapsado, sin juegos). Estilos e interacciones compartidos: blog/pampanitos/pk.css y pk.js.
 La llama nueva-ensenanza.py: render(s, t, G) devuelve la página completa. `kids` (en el JSON de la clase) define el contenido."""
 import re, json, html
 
@@ -98,6 +98,13 @@ def en(txt): return f'<p class="pk-lt pk-end">{esc(txt)}</p>' if txt else ''
 def sec(id_, title, kicker, inner, intro='', end=''):
     return (f'<section id="{id_}" class="pk-s pk-r"><div class="pk-h">{pampanito()}<div><small>{esc(kicker)}</small><h2>{esc(title)}</h2></div></div>{lt(intro)}{inner}{en(end)}</section>')
 
+
+def pnav(prv, nxt, cls):
+    def one(q, lab, arrow, right):
+        if not q: return f'<span class="pk-na off{" r" if right else ""}" aria-disabled="true"><i aria-hidden="true">{arrow}</i><span><small>{lab}</small></span></span>'
+        return f'<a class="pk-na{" r" if right else ""}" href="../{q["slug"]}/" rel="{"next" if right else "prev"}" title="{qa(q["title"])}"><i aria-hidden="true">{arrow}</i><span><small>{lab}</small><b>{esc(q["title"].split(": ", 1)[-1])}</b></span></a>'
+    return f'<nav class="pk-pn {cls}" aria-label="Clases de Pampanitos">{one(prv, "Anterior", "‹", False)}{one(nxt, "Siguiente", "›", True)}</nav>'
+
 def render(s, t, G):
     K = s['kids']; mmss = G['mmss']; reg = G['reg']; T = K.get('textos', {})
     yt = lambda tt: f'https://www.youtube.com/watch?v={s["id"]}&t={int(tt)}s'
@@ -111,17 +118,16 @@ def render(s, t, G):
         if e.get('@type') == 'Article':
             e.update(audience={'@type': 'Audience', 'audienceType': 'Niños'}, isFamilyFriendly=True, educationalUse='Clase bíblica para niños', learningResourceType='Clase en video con actividades', articleSection='Pampanitos')
         if e.get('@type') == 'VideoObject': e['isFamilyFriendly'] = True
-    pre = pre.replace(m.group(1), json.dumps(j, ensure_ascii=False)).replace('</head>', '<link rel="stylesheet" href="../pampanitos/pk.css?v=6"></head>', 1)
+    pre = pre.replace(m.group(1), json.dumps(j, ensure_ascii=False)).replace('</head>', '<link rel="stylesheet" href="../pampanitos/pk.css?v=7"></head>', 1)
+    prv = max([q for q in mem if q.get('parte', 0) < parte], key=lambda q: q['parte'], default=None); nxt = min([q for q in mem if q.get('parte', 0) > parte], key=lambda q: q['parte'], default=None)
     # ---- hero: escena + título + intro con botón + video (en escritorio: dos columnas sobre la escena) ----
     words = ''.join(f'<span style="--i:{i}">{esc(w)}</span> ' for i, w in enumerate(K['h1'].split()))
-    first_game = next((b['id'] for b in K.get('bloques', []) if b['tipo'] == 'juego'), 'hoy-aprendemos')
-    t0 = K['saltos'][0][1]
     jumps = ''.join(f'<li><a href="{yt(x[1])}" data-t="{int(x[1])}" target="_blank" rel="noopener"><b>{mmss(x[1])}</b> {esc(x[0])}</a></li>' for x in K['saltos'])
     ini = f'&start={int(s["inicio"])}' if s.get('inicio') else ''
-    hero = (f'<main class="pk"><script>document.documentElement.className+=" pk-js"</script><section class="pk-hero"><div class="pk-bc"><div class="pk-w"><nav class="bc" aria-label="Migas de pan"><a href="../../">Inicio</a><a href="../../blog/">Blog</a><a href="../../blog/pampanitos/">Pampanitos</a><span>{esc(K["h1"])}</span></nav></div></div>'
+    hero = (f'<main class="pk"><script>document.documentElement.className+=" pk-js"</script><section class="pk-hero"><div class="pk-bc"><div class="pk-w"><nav class="bc" aria-label="Migas de pan"><a href="../../">Inicio</a><a href="../../blog/">Blog</a><a href="../../blog/pampanitos/">Pampanitos</a><span>{esc(K["h1"])}</span></nav>{pnav(prv, nxt, "pk-pt")}</div></div>'
             f'<div class="pk-sc">{scene()}{scene_d()}</div><div class="pk-hg pk-w"><div class="pk-ht"><span class="pk-eb">{esc(serie)} · Clase {parte} de {tot}</span><h1>{words}</h1><p class="pk-sub">{esc(K["sub"])}</p>'
-            f'<ul class="pk-chips"><li>{esc(s["speaker"])}</li><li>{max(1, round(s["dur"]/60))} min</li><li class="pk-m">Iglesia Cristiana Ebenezer Antigua</li><li><a href="#{first_game}">🎮 A jugar</a></li></ul></div>'
-            f'<div class="pk-intro pk-card"><p>{esc(K["intro"])}</p><a class="pk-play" href="{yt(t0)}" data-t="{int(t0)}" target="_blank" rel="noopener"><i aria-hidden="true">▶</i>Escucha a Pampanito</a></div>'
+            f'<p class="pk-meta">{esc(s["speaker"])} · {max(1, round(s["dur"]/60))} min · Iglesia Cristiana Ebenezer Antigua</p></div>'
+            f'<div class="pk-intro pk-card"><div class="pk-say-row">{pampanito()}<button class="pk-play" type="button" hidden aria-pressed="false"><i aria-hidden="true">▶</i><span>Escucha a Pampanito</span></button></div><p class="pk-itx" lang="es-419">{esc(K["intro"])}</p></div>'
             f'<div class="pk-vslot"><div class="pk-video" id="video"><iframe src="https://www.youtube-nocookie.com/embed/{s["id"]}?enablejsapi=1&origin=https://ebenezerantigua.com{ini}" title="{qa(s["title"])}" allow="accelerometer; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div></div></section><div class="pk-w">')
     SEEK = G['SEEK_JS']
     b_jump = f'<section class="pk-s pk-r"><ul class="pk-jump" aria-label="Saltar a una parte del video">{jumps}</ul></section>'
@@ -139,17 +145,12 @@ def render(s, t, G):
             more = f'<p class="pk-more">{link(b["t"], "▶ " + esc(b["t_txt"]) + " (minuto " + mmss(b["t"]) + ")")}</p>' if b.get('t') else ''
             ttl = esc(b['titulo']) + (f' <span class="pk-ref">{esc(b["ref"])}</span>' if b.get('ref') else '')
             extra += (f'<section id="{b["id"]}" class="pk-s pk-r"><div class="pk-h">{pampanito()}<div><small>{esc(b["kicker"])}</small><h2>{ttl}</h2></div></div>{lt(b.get("intro"))}<ul class="pk-strip">{li}</ul>{more}{en(b.get("cierre"))}</section>')
-        elif b['tipo'] == 'juego':
-            ws = ''.join(f'<li><button type="button" class="pk-wd" data-ok="{1 if w[1] else 0}">{esc(w[0])}' + (f'<small hidden>{esc(w[2])}</small>' if len(w) > 2 else '') + '</button></li>' for w in b['palabras'])
-            nok = sum(1 for w in b['palabras'] if w[1])
-            vine = '<div class="pk-vine" aria-live="polite">' + '<i>🍇</i>' * nok + '<em></em></div>'
-            extra += sec(b['id'], b['titulo'], b['kicker'], f'<div class="pk-game pk-card"><p class="pk-gi">{esc(b["instruccion"])}</p><ul class="pk-words">{ws}</ul>{vine}</div>', b.get('intro'), b.get('cierre'))
     # ---- palabra por palabra ----
     emo = ['🎵', '🍇', '🌼', '🌟']
     mo = ''
     for i, m_ in enumerate(s.get('momentos') or []):
-        mo += (f'<details class="pk-card"><summary><span class="em" aria-hidden="true">{emo[i % 4]}</span><span><b>{esc(m_["titulo"])}</b><small>Minuto {mmss(m_["t"])}</small></span><i aria-hidden="true">+</i></summary>'
-               f'<blockquote>«{esc(m_["txt"])}»<br>{link(m_["t"], "▶ Escúchalo en el minuto " + mmss(m_["t"]))}</blockquote></details>')
+        mo += (f'<div class="pk-card pk-mo"><div class="pk-mh"><span class="em" aria-hidden="true">{emo[i % 4]}</span><span><b>{esc(m_["titulo"])}</b><small>Minuto {mmss(m_["t"])}</small></span></div>'
+               f'<blockquote>«{esc(m_["txt"])}»<br>{link(m_["t"], "▶ Escúchalo en el minuto " + mmss(m_["t"]))}</blockquote></div>')
     b_mom = sec('palabra-por-palabra', 'Palabra por palabra', 'Lo que se dijo en la clase', f'<div class="pk-mom">{mo}</div>', T.get('momentos_i'), T.get('momentos_c')) if mo else ''
     # ---- citas (globos de Pampanito) ----
     says = ''.join(f'<div class="pk-say pk-r" style="--i:{i}">{pampanito()}<p class="pk-bub">“{esc(c["txt"])}”<a href="{yt(c["t"])}" data-t="{int(c["t"])}" target="_blank" rel="noopener">▶ minuto {mmss(c["t"])}</a></p></div>' for i, c in enumerate(s.get('citas') or []))
@@ -174,13 +175,7 @@ def render(s, t, G):
     hubs = ('<li><a href="../pampanitos/">Todas las clases de Pampanitos</a></li><li><a href="../../horarios-de-culto-antigua-guatemala/">Horarios de culto</a></li>'
             '<li><a href="../../iglesia-cristiana-antigua-guatemala/">Visita la Iglesia Cristiana Ebenezer Antigua</a></li><li><a href="../../cultos-en-vivo/">Cultos en vivo</a></li>')
     b_ser = sec('el-racimo', 'Tu racimo de clases', f'Clase {parte} de {tot}', f'<div class="pk-ser pk-card"><ul class="pk-grapes" aria-label="Clases publicadas de Pampanitos">{gr}</ul><ul class="pk-links">{others}{hubs}</ul></div>')
-    prv = max([q for q in mem if q.get('parte', 0) < parte], key=lambda q: q['parte'], default=None); nxt = min([q for q in mem if q.get('parte', 0) > parte], key=lambda q: q['parte'], default=None)
-    pn = ''
-    if prv or nxt:
-        pn = '<nav class="pn" aria-label="Más clases de Pampanitos">'
-        if prv: pn += f'<a href="../{prv["slug"]}/"><small>← Anterior</small><b>{esc(prv["title"])}</b></a>'
-        if nxt: pn += f'<a class="r" href="../{nxt["slug"]}/"><small>Siguiente →</small><b>{esc(nxt["title"])}</b></a>'
-        pn += '</nav>'
+    pn = pnav(prv, nxt, 'pk-pb')
     body = hero + b_jump + b_learn + b_steps + extra + b_mom + b_cit + b_ver + b_q + b_cie + b_ser
-    end = '</div><div class="w art">' + G['cta'] + pn + '</div></main>\n' + SEEK + '<script src="../pampanitos/pk.js?v=4" defer></script>\n'
+    end = '</div><div class="w art">' + G['cta'] + pn + '</div></main>\n' + SEEK + '<script src="../pampanitos/pk.js?v=5" defer></script>\n'
     return pre + body + end + post

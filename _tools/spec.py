@@ -10,14 +10,15 @@ import json, re, unicodedata
 def _slug(t):
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
     return re.sub(r'[^a-z0-9]+', '-', t).strip('-')
-def mk(slug, title, id, date, speaker, tag, dur, lead, items, sections, verses, closing, cat='ensenanza', card_tag=None, speaker_slug=None):
-    kind = {'ensenanza': 'la enseñanza', 'discipulado': 'el discipulado', 'otro': 'el mensaje'}[cat]
+def mk(slug, title, id, date, speaker, tag, dur, lead, items, sections, verses, closing, cat='ensenanza', card_tag=None, speaker_slug=None, serie=None, parte=0, serie_total=0, kind=None):
+    kind = kind or {'ensenanza': 'la enseñanza', 'discipulado': 'el discipulado', 'otro': 'el mensaje', 'blog': 'el mensaje'}[cat]
     first = re.split(r'(?<=[.!?])\s', lead)[0]
     desc = f'Resumen de {kind} «{title}» ({speaker}): {first[:130].rstrip(" .,;:")}. Ebenezer Antigua.'
     s = dict(slug=slug, title=title, id=id, date=date, speaker=speaker, tag=tag, card_tag=card_tag or tag, dur=dur, cat=cat, desc=desc,
              keywords=', '.join([title, tag, speaker] + [v[0] for v in verses[:3]]), lead=lead,
              items=[re.sub(r'^([^:]{2,90}):', r'<b>\1:</b>', x, count=1) for x in items], chips=[v[0] for v in verses], sections=sections, verses=verses, closing=closing)
     if speaker_slug: s['speaker_slug'] = speaker_slug
+    if serie: s.update(serie=serie, parte=parte, serie_total=serie_total)  # solo cat 'blog': curso/serie con número de clase
     json.dump(s, open(f'_registro/datos/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 def enrich(slug, patron, momentos, citas, reflexion, inicio=None):

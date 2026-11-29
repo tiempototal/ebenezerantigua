@@ -1,0 +1,11 @@
+import sys; sys.path.insert(0, '_tools'); from spec import enrich
+enrich('discipulado-de-servidores-la-unidad-y-el-servicio', 'A',
+ [dict(t=254, e=300, titulo='El resultado de los quince salmos', txt='«Alabadle, siervos del Señor, los que estáis en la casa del Señor, en los atrios de la casa de nuestro Dios». Pero como estábamos viendo, quince salmos antes se usaron para hablar de la preparación de los que se fueron arrebatados; entonces es como que el salmo 135 fuera el resultado de los quince anteriores. […] Entonces, si lo aplicamos de esa manera, lo que se entiende es que los que están alabando el nombre del Señor son los siervos que ya están allá.'),
+  dict(t=1282, e=1340, titulo='El espíritu que rompe la unidad', txt='Entonces dice: «Amados, no creáis a todo espíritu, sino probad los espíritus para ver si son de Dios, porque muchos falsos profetas han salido al mundo». Ahora le voy a leer este mismo verso, pero en otra versión. Miren lo que dice: «En esto conoced el espíritu de Dios: todo espíritu que confiesa a Jesús como Cristo venido en carne es de Dios». Verso 3: «Y todo espíritu que rompe la unidad de Jesús no es de Dios. Este es el espíritu del anticristo, el cual habéis oído que viene y ahora ya está en el mundo». Mire qué interesante cómo lo dice esa versión.'),
+  dict(t=3008, e=3062, titulo='Para no romper la unidad', txt='Lo que él dice es que montó a su mujer y a sus hijos, y nos vamos. Ni siquiera dice que se montó Moisés. […] Razones para no ir había varias, hermano, y todas, en su individualismo, seguramente tenían razón, pero para no romper la unidad nos toca ceder a todos.')],
+ [dict(t=2124, txt='Recuérdese: unidad en el 133, servicio en el 134, en la casa del Padre en el 135.'),
+  dict(t=3073, txt='Nos toca aceptar incomodidades, hermano.'),
+  dict(t=3263, txt='Tenemos un problema. Necesitamos la unidad. Tenemos que quererla todos.')],
+ ['La unidad lleva al servicio y el servicio a la casa del Señor: ¿en qué parte de ese camino sientes hoy que te has detenido?',
+  'Probar los espíritus y unirse al rebaño en lugar de aislarse: ¿hay alguna persona o consejo del que te has separado, y qué paso puedes dar esta semana para acercarte?',
+  'Moisés cedió su comodidad por no romper la unidad: ¿a qué comodidad o razón propia estás dispuesto a renunciar para mantener la unidad con tus hermanos?'])

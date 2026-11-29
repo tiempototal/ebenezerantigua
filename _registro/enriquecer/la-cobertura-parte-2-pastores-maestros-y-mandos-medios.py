@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'la-cobertura-parte-2-pastores-maestros-y-mandos-medios'
-mk(S, 'La cobertura (parte 2): pastores, maestros, la mano de Dios y los mandos medios', 'TuNTDGkju-Y', '2021-05-08', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1601,
+mk(S, 'Clase 9 de Doctrina Básica: La cobertura (parte 2): pastores, maestros, la mano de Dios y los mandos medios', 'TuNTDGkju-Y', '2021-05-08', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1601,
  'En la novena clase de Doctrina Básica 2021 se termina el tema de la cobertura: el ministerio pastoral y el magistral, los cinco ministerios como la mano de Dios, la humildad para reconocerlos y los mandos medios: obrero, anciano y diácono.',
  ['El pastor: simbolizado por la cigüeña, tiene ovejas, da su vida por ellas, usa el cayado para traerlas y la vara para corregir.',
   'Cuentas de las almas: el pastor dará cuentas de las almas entregadas, y los que no se congregan se quedan sin quien dé cuentas de ellos.',

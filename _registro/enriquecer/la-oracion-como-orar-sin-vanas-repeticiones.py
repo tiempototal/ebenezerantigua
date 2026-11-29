@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'la-oracion-como-orar-sin-vanas-repeticiones'
-mk(S, 'La oración: cómo orar con entendimiento y sin vanas repeticiones', 'lrgjy8j0iYE', '2021-04-17', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1283,
+mk(S, 'Clase 4 de Doctrina Básica: La oración: cómo orar con entendimiento y sin vanas repeticiones', 'lrgjy8j0iYE', '2021-04-17', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1283,
  'En la cuarta clase de Doctrina Básica 2021 se explica que la oración santifica, que lo importante es la postura interior y no la física, que no se debe orar con vanas repeticiones y que el modelo de oración de Mateo 6 nos compromete a un estilo de vida.',
  ['La oración santifica: según 1 Timoteo 4:5, por la Palabra de Dios y por la oración es santificado; los momentos de oración son momentos de santidad.',
   'Postura interior: importa menos estar sentado, de pie o arrodillado que la postura espiritual con la que uno se acerca al Señor.',

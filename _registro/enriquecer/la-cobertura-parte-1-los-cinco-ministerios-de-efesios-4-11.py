@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'la-cobertura-parte-1-los-cinco-ministerios-de-efesios-4-11'
-mk(S, 'La cobertura (parte 1): los cinco ministerios de Efesios 4:11 y sus señales', 'Mnk3laPTSjA', '2021-05-01', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1794,
+mk(S, 'Clase 8 de Doctrina Básica: La cobertura (parte 1): los cinco ministerios de Efesios 4:11 y sus señales', 'Mnk3laPTSjA', '2021-05-01', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1794,
  'En la octava clase de Doctrina Básica 2021 se explica la cobertura a partir de los cinco ministerios de Efesios 4:11: el orden de Dios en la iglesia (taxis), la función de apóstoles, profetas y evangelistas, y las señales para reconocer un ministerio genuino.',
  ['Doctrina bíblica: el maestro aclara que el tema de la cobertura se toma de la Biblia y relaciona la cobertura con los dones del Hijo, los ministerios.',
   'Orden de Dios: 1 Corintios 14:40 habla de taxis, una sucesión fija de rangos; no se refiere solo al orden de la alabanza.',

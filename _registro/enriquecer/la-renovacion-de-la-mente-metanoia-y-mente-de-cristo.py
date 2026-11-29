@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'la-renovacion-de-la-mente-metanoia-y-mente-de-cristo'
-mk(S, 'La renovación de la mente: de la metanoia a tener la mente de Cristo', '4Z-4ikpGXO8', '2021-04-24', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1218,
+mk(S, 'Clase 5 de Doctrina Básica: La renovación de la mente: de la metanoia a tener la mente de Cristo', '4Z-4ikpGXO8', '2021-04-24', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1218,
  'En la quinta clase de Doctrina Básica 2021 se explica Romanos 12:2: qué es renovar la mente, la diferencia entre arrepentimiento y conversión, ejemplos de mentes no renovadas y renovadas en la Biblia, y cuatro maneras de renovar los pensamientos.',
  ['Romanos 12:2: no adaptarse a este mundo, sino transformarse por la renovación de la mente para experimentar la voluntad de Dios.',
   'Renovar: significa llevar algo a su estado original, es decir, tener la mente de Cristo.',

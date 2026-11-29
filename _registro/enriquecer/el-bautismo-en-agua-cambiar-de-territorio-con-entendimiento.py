@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'el-bautismo-en-agua-cambiar-de-territorio-con-entendimiento'
-mk(S, 'El bautismo en agua: cambiar de territorio y bautizarse con entendimiento', 'dDj7_3EMfGU', '2021-04-24', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1409,
+mk(S, 'Clase 6 de Doctrina Básica: El bautismo en agua: cambiar de territorio y bautizarse con entendimiento', 'dDj7_3EMfGU', '2021-04-24', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1409,
  'En la sexta clase de Doctrina Básica 2021 se explica el bautismo en agua: una ordenanza que Jesús instituyó, que se hace creyendo y con entendimiento, que lava, sepulta al hombre viejo, limpia la conciencia y nos cambia del territorio del enemigo al de Cristo.',
  ['Con entendimiento: lo espiritual debe hacerse con entendimiento y fe, no por un acto religioso ni porque alguien lo pida.',
   'Un bautismo en siete facetas: el maestro nombra el bautismo en agua entre varios aspectos de un único bautismo, y se centra en el de agua.',

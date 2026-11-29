@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'jesus-es-dios-holocausto-de-cristo'
-mk(S, 'Jesús es Dios: su sacrificio, el holocausto de Cristo y la salvación', 'zGzR0-GKF4k', '2021-04-10', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1182,
+mk(S, 'Clase 2 de Doctrina Básica: Jesús es Dios: su sacrificio, el holocausto de Cristo y la salvación', 'zGzR0-GKF4k', '2021-04-10', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1182,
  'En la segunda clase de Doctrina Básica 2021, «Jesús es Dios», se muestra que Jesús es el camino de salvación, que su vida estaba escrita de antemano en el Antiguo Testamento y que su sacrificio fue un holocausto, y se explica cómo saber si uno es salvo.',
  ['Camino de salvación: aunque muchos creían que Jesús era un profeta o un buen hombre, él es el camino de salvación (Juan 14:6; Hechos 4:12).',
   'Profetizado: el plan de Dios en Jesús estaba escrito en el Antiguo Testamento y predestinado desde antes de la fundación del mundo.',

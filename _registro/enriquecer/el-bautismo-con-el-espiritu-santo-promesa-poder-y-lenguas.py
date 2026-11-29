@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'el-bautismo-con-el-espiritu-santo-promesa-poder-y-lenguas'
-mk(S, 'El bautismo con el Espíritu Santo: promesa, poder y lenguas', 'Nxe4yp6-21o', '2021-05-01', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1184,
+mk(S, 'Clase 7 de Doctrina Básica: El bautismo con el Espíritu Santo: promesa, poder y lenguas', 'Nxe4yp6-21o', '2021-05-01', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1184,
  'En la séptima clase de Doctrina Básica 2021 se explica el bautismo con el Espíritu Santo: qué es, la promesa del Padre, la manifestación con lenguas, sus beneficios, la investidura de poder, el requisito para recibirlo y cómo anhelarlo.',
  ['La promesa del Padre: el bautismo con el Espíritu Santo, también llamado llenura y don del Espíritu Santo, es estar inmerso en él (Joel 2:28).',
   'El parto gemelar: el Espíritu de Cristo y el Espíritu Santo habitan en nosotros como gemelos; Jesucristo realiza la obra redentora y el Espíritu Santo la regeneradora.',

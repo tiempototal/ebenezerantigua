@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'el-velo-y-la-autoridad-espiritual-cadena-de-autoridad'
-mk(S, 'El velo y la autoridad espiritual: la cadena de autoridad delegada por Dios', 'p8Qj-9muxyM', '2021-05-08', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1241,
+mk(S, 'Clase 10 de Doctrina Básica: El velo y la autoridad espiritual: la cadena de autoridad delegada por Dios', 'p8Qj-9muxyM', '2021-05-08', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1241,
  'En la décima clase de Doctrina Básica 2021 se explica el velo y la autoridad espiritual a partir de 1 Corintios 11: la cadena de autoridad, la sujeción voluntaria, el mal uso de la autoridad y el velo como señal de autoridad.',
  ['Una instrucción apostólica: según la clase, 1 Corintios 11 es una enseñanza bíblica que no influye en la salvación pero sí en la sujeción y la bendición.',
   'Cadena de autoridad: Dios es la cabeza de Cristo, Cristo del varón y el varón de la mujer (1 Corintios 11:3).',

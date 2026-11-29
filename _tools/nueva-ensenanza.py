@@ -38,9 +38,9 @@ PAGE_P = 18                     # tarjetas por página en la página de cada pre
 TODAY = os.environ.get('HOY', '2026-11-23')
 CATS = {'discipulado': dict(label='Discipulados', slug='discipulados', one='Discipulado', lead='Mensajes de los discipulados de Ebenezer Antigua: video, resumen y versículos citados.'),
         'otro': dict(label='Otros mensajes', slug='otros', one='Mensaje', lead='Otros mensajes compartidos en Ebenezer Antigua: video, resumen y versículos citados.'),
-        'blog': dict(label='Clases y mensajes', slug='mensajes', one='Blog', lead='Clases y mensajes de Ebenezer Antigua en video, con resumen, palabras textuales y versículos citados.')}
+        'blog': dict(label='Doctrina Básica', slug='doctrina-basica', one='Blog', lead='Clases de Doctrina Básica de Ebenezer Antigua en video, en orden, con resumen, palabras textuales y versículos citados.')}
 def art_dir(c): return 'blog' if c == 'blog' else 'ensenanzas'                    # carpeta donde vive cada artículo
-def list_dir(c): return 'blog/mensajes' if c == 'blog' else f'ensenanzas/{CATS[c]["slug"]}'  # carpeta de su listado
+def list_dir(c): return 'blog/doctrina-basica' if c == 'blog' else f'ensenanzas/{CATS[c]["slug"]}'  # carpeta de su listado
 BLOG_URL = 'https://ebenezerantigua.com/blog/'
 PHOTOS = {'hugo-garcia': ('hugo-azul.jpg', '50% 20%'), 'debora-de-garcia': ('debora-hd.jpg', '50% 12%'), 'rodrigo-ordonez': ('rodrigo-hd.jpg', '50% 20%'),
           'jose-carlos-mendez': ('mendez-hd.jpg', '50% 15%'), 'estuardo-soto': ('cruz-hd.jpg', '30% 12%'), 'gustavo-hernandez': ('gustavo-hd.jpg', '48% 22%')}
@@ -131,14 +131,14 @@ def ctx_html(p):
         mem = sorted([q for q in reg.values() if q['cat'] == 'blog' and q.get('serie') == p['serie']], key=lambda q: (q.get('parte', 0), q['date']))
         tot = max([p.get('serie_total', 0)] + [q.get('parte', 0) for q in mem])
         lis = ''.join((f'<li class="now"><b>Clase {q.get("parte", 0)}</b> · {esc(cut(q["ex"], 120))} <em>(estás aquí)</em></li>' if q['slug'] == p['slug'] else
-                       f'<li><a href="../../blog/{q["slug"]}/"><b>Clase {q.get("parte", 0)}</b> · {esc(q["title"])}</a><span>{esc(cut(q["ex"], 120))}</span></li>') for q in mem)
+                       f'<li><a href="../../blog/{q["slug"]}/"><b>Clase {q.get("parte", 0)}</b> · {esc(re.sub(r'^Clase \d+ de Doctrina Básica: ', '', q["title"]))}</a><span>{esc(cut(q["ex"], 120))}</span></li>') for q in mem)
         out += f'<div class="cx-s"><small>El curso</small><p>Esta clase es la <b>número {p.get("parte", 0)}{f" de {tot}" if tot else ""}</b> de «{esc(p["serie"])}».</p><ul>{lis}</ul></div>'
     ser = series_of(p)
     if ser:
         mem, n, tot, nombre = ser
         head = f'Esta enseñanza es la <b>parte {n} de {tot}</b> de la serie «{esc(nombre)}».' if tot >= n else f'Esta enseñanza forma parte de la serie «{esc(nombre)}».'
         lis = ''.join((f'<li class="now"><b>Parte {split_title(q["title"])[1] or 1}</b> · {esc(cut(q["ex"], 120))} <em>(estás aquí)</em></li>' if q['slug'] == p['slug'] else
-                       f'<li><a href="../../ensenanzas/{q["slug"]}/"><b>Parte {split_title(q["title"])[1] or 1}</b> · {esc(q["title"])}</a><span>{esc(cut(q["ex"], 120))}</span></li>') for q in mem)
+                       f'<li><a href="../../ensenanzas/{q["slug"]}/"><b>Parte {split_title(q["title"])[1] or 1}</b> · {esc(re.sub(r'^Clase \d+ de Doctrina Básica: ', '', q["title"]))}</a><span>{esc(cut(q["ex"], 120))}</span></li>') for q in mem)
         out += f'<div class="cx-s"><small>La serie</small><p>{head}</p><ul>{lis}</ul></div>'
     sp = speakers.get(p['speaker'])
     if sp:
@@ -197,7 +197,7 @@ def build_page(s):
     if cat == 'blog': PT = {k: v.replace('de la prédica', 'de la clase').replace('del predicador', 'del maestro').replace('desde el púlpito', 'en la clase').replace('de lo que se dijo', 'de lo que se dijo en la clase') for k, v in PT.items()}
     old_t = 'La Luz — Pastor Rodrigo Ordóñez'
     old_d = 'Resumen y artículo de la enseñanza «La Luz» del Pastor Rodrigo Ordóñez: ser luz en medio de la oscuridad de los tiempos finales. Ebenezer Antigua.'
-    full = f'{s["title"]} — {s["speaker"]}'
+    full = s['title'] if (cat == 'blog' and s['speaker'] == 'Ebenezer Antigua') else f'{s["title"]} — {s["speaker"]}'
     t = t.replace(old_t, full).replace(old_d, s['desc']).replace('9Gu2oq3Za-E', s['id']).replace('ensenanzas/la-luz/', f'{art_dir(cat)}/{s["slug"]}/')
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     j = json.loads(m.group(1))
@@ -435,8 +435,8 @@ for c, ci in CATS.items():
     lst = bycat(c)
     if not lst: continue
     if c == 'blog':
-        tots[c] = write_list(lst, list_dir(c), 1, ci['label'], 'Blog', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'mensajes/', None)], lambda e, root: '',
-            'Clases y mensajes en video: resumen y versículos | Blog Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
+        tots[c] = write_list(lst, list_dir(c), 1, ci['label'], 'Blog', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'doctrina-basica/', None)], lambda e, root: '',
+            'Doctrina Básica: clases en video con resumen y versículos | Blog Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
         continue
     tots[c] = write_list(lst, f'ensenanzas/{ci["slug"]}', 1, ci['label'], (f'Enseñanzas · {ci["label"]}' if c != 'discipulado' else 'Discipulado'), ci['lead'],
         ([('Enseñanzas', E_URL, lambda e: '../' * (e) + ('' if e == 0 else '')), (ci['label'], E_URL + ci['slug'] + '/', None)] if c != 'discipulado' else [(ci['label'], E_URL + ci['slug'] + '/', None)]), lambda e, root: '',
@@ -445,7 +445,7 @@ for c, ci in CATS.items():
 # ---------- /blog/: tarjeta de acceso a «Clases y mensajes» (se actualiza el conteo en cada corrida) ----------
 if bycat('blog'):
     bp = rd('blog/index.html'); nb = len(bycat('blog'))
-    bcard = (f'<section id="mensajes"><h2>Clases y mensajes en video</h2><div class="rg"><a class="rc" href="../blog/mensajes/"><small>Video</small><b>Clases y mensajes de Ebenezer Antigua</b>'
+    bcard = (f'<section id="mensajes"><h2>Doctrina Básica</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
              f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a></div></section>')
     if 'id="mensajes"' in bp: bp = re.sub(r'<section id="mensajes">.*?</section>', lambda m: bcard, bp, count=1, flags=re.S)
     else: bp = bp.replace('<div class="w art idx"><section id="paginas">', '<div class="w art idx">' + bcard + '<section id="paginas">', 1)

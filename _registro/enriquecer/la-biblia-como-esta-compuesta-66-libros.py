@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'la-biblia-como-esta-compuesta-66-libros'
-mk(S, 'La Biblia: cómo está compuesta y por qué tiene 66 libros', 'IITUwBzNR7w', '2021-04-10', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1460,
+mk(S, 'Clase 1 de Doctrina Básica: La Biblia: cómo está compuesta y por qué tiene 66 libros', 'IITUwBzNR7w', '2021-04-10', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1460,
  'En la primera clase de Doctrina Básica 2021 se explica cómo está compuesta la Biblia: sus dos testamentos, sus secciones y los 66 libros que la forman, y por qué es importante conocerla como el manual de vida del cristiano.',
  ['Manual de vida: la Biblia es el manual de vida del cristiano; la escribieron más de 40 hombres en unos 1600 años, pero fue inspirada por Dios.',
   'Un todo: Antiguo y Nuevo Testamento se complementan y se toman completos; lo que parece una contradicción necesita otra explicación, revelada por el Espíritu Santo.',

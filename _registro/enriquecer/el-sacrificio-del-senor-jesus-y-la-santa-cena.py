@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, '_tools'); from spec import mk, enrich
 S = 'el-sacrificio-del-senor-jesus-y-la-santa-cena'
-mk(S, 'El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena', 'c8Ilbuo90lk', '2021-04-17', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1633,
+mk(S, 'Clase 3 de Doctrina Básica: El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena', 'c8Ilbuo90lk', '2021-04-17', 'Ebenezer Antigua', 'Doctrina Básica 2021', 1633,
  'En la tercera clase de Doctrina Básica 2021 se compara el sacrificio del cordero en el Antiguo Testamento con el único sacrificio de Jesucristo, y se explica cómo la Santa Cena nos hace recordarlo, con el pan y el vino, y quién puede participar.',
  ['En sombras: el sacrificio del Señor Jesús se puede ver en el Antiguo y en el Nuevo Testamento; en el Antiguo, por medio de sombras.',
   'El cordero en el atrio: el sumo sacerdote ofrecía un cordero puro, sin mancha, para el perdón de los pecados del pueblo.',

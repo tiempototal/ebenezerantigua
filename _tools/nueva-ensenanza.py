@@ -253,7 +253,10 @@ def build_page(s):
         if i == 0:
             return f'<section id="momentos" class="mom"><div class="mom-h"><span class="sum-k">Palabra por palabra</span><h2>{PT["mh"]}</h2><p class="mom-i">{PT["mi"]}</p></div>{fig}</section>'
         return f'<section id="momento-{i+1}" class="mom mom-n"><span class="mom-k">Palabra por palabra</span>{fig}</section>'
-    def pq(c, v=''): return f'<aside class="pq {v}"><p>“{esc(c["txt"])}”</p><footer>— {esc(s["speaker"])} · <a href="{yt(c["t"])}" data-t="{int(c["t"])}" target="_blank" rel="noopener">minuto {mmss(c["t"])}</a></footer></aside>'
+    HM = '<span style="display:inline-block;margin:0 0 .5rem;font:600 .68rem/1 inherit;letter-spacing:.16em;text-transform:uppercase;color:#a07a2c">Con buen humor</span>'
+    def pq(c, v=''):
+        hm = (v == 'hm' or c.get('humor')); v = 'b' if v == 'hm' else v
+        return f'<aside class="pq {v}">{HM if hm else ""}<p>“{esc(c["txt"])}”</p><footer>— {esc(s["speaker"])} · <a href="{yt(c["t"])}" data-t="{int(c["t"])}" target="_blank" rel="noopener">minuto {mmss(c["t"])}</a></footer></aside>'
     def b_sum():
         chips = s['chips']; shown = chips[:6]
         sumv = '<div class="sum-v"><small>Pasajes citados</small>' + ''.join(f'<a href="#versiculos">{esc(c)}</a>' for c in shown) + (f'<a class="mas" href="#versiculos">+{len(chips)-6} más</a>' if len(chips) > 6 else '') + '</div>'
@@ -277,6 +280,9 @@ def build_page(s):
         if pt == 'C' and i == 0 and ns > 1: i = 1
         while i in place and i < ns - 1: i += 1
         place.setdefault(i, []).append((c, 'b' if k % 2 == 0 else 'c'))
+    for k, c in enumerate(s.get('humor') or []):  # bloque aparte, opcional (no cuenta como cita)
+        i = min(max(ns - 1, 0), max(0, round(ns * (0.4 + 0.25 * k))))
+        place.setdefault(i, []).append((c, 'hm'))
     secs = []
     for i, (n, ps) in enumerate(s['sections']):
         h_ = (f'<section id="{slugify(n)}"><h2>{esc(n)}</h2>' + ''.join((p if p.lstrip().startswith('<') else f'<p>{p}</p>') for p in ps) + '</section>'

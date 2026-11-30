@@ -1240,6 +1240,34 @@
   "serie_total": 0
  },
  {
+  "slug": "hijo-muy-amado",
+  "title": "Hijo Muy Amado",
+  "speaker": "Pastora Débora de García",
+  "date": "2026-03-07",
+  "cat": "ensenanza",
+  "card_tag": "Hijos amados",
+  "thumb": "https://i.ytimg.com/vi/rcWT5_FszwM/mqdefault.jpg",
+  "ex": "La Pastora Débora de García toma la historia de Israel, que salió de Egipto y llegó a las puertas de Canaán, y el reporte de los doce espías de…",
+  "id": "rcWT5_FszwM",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
+  "slug": "esforzar",
+  "title": "Esforzar",
+  "speaker": "Profeta Hugo García",
+  "date": "2026-03-06",
+  "cat": "ensenanza",
+  "card_tag": "Esfuerzo",
+  "thumb": "https://i.ytimg.com/vi/1B4vBRfYem0/mqdefault.jpg",
+  "ex": "El Profeta Hugo García llama a esforzarse, a ser valientes y a no acobardarse, a partir de 1 Crónicas 22:13 («entonces prosperarás»). Con Mateo 11:12…",
+  "id": "1B4vBRfYem0",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
   "slug": "discipulado-de-servidores-carencias-de-paternidad",
   "title": "Discipulado de Servidores: carencias de paternidad y maternidad",
   "speaker": "Ebenezer Antigua",

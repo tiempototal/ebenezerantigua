@@ -8,7 +8,7 @@
  "card_tag": "Redención",
  "dur": 5904,
  "cat": "ensenanza",
- "desc": "Resumen de la enseñanza «La Cruz» (Profeta Hugo García): El Profeta Hugo García enfatiza la importancia central de la crucifixión de Jesucristo para la redención y la transformación del c. Ebenezer Antigua.",
+ "desc": "El Profeta Hugo García enfatiza la importancia central de la crucifixión de Jesucristo para la redención y la transformación del creyente, y ministra la Santa Cena. Prédica con video, resumen y versículos (Gálatas 3:13, Génesis 40:19, Deuteronomio 21:22). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
  "keywords": "La Cruz, Redención, Profeta Hugo García, Gálatas 3:13, Génesis 40:19, Deuteronomio 21:22",
  "lead": "El Profeta Hugo García enfatiza la importancia central de la crucifixión de Jesucristo para la redención y la transformación del creyente, y ministra la Santa Cena.",
  "items": [
@@ -155,5 +155,7 @@
   "¿A qué familiar o amigo te ha puesto el Señor en el corazón para hablarle de la cruz esta semana, aunque te digan que estás loco?",
   "Si los decretos contra ti fueron clavados en la cruz, ¿qué acusación o culpa sigues cargando que ya fue quitada de en medio?"
  ],
- "inicio": 475
+ "inicio": 475,
+ "seo_title": "La Cruz: prédica, resumen y versículos — Profeta Hugo García",
+ "h2_resumen": "Resumen de la prédica «La Cruz»"
 }

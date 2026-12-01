@@ -203,6 +203,7 @@ def build_page(s):
     old_d = 'Resumen y artículo de la enseñanza «La Luz» del Pastor Rodrigo Ordóñez: ser luz en medio de la oscuridad de los tiempos finales. Ebenezer Antigua.'
     full = s['title'] if (cat == 'blog' and s['speaker'] == 'Ebenezer Antigua') else f'{s["title"]} — {s["speaker"]}'
     if cat == 'pampanitos': full = s['title'] + ', clase bíblica para niños'
+    if s.get('seo_title') and cat in ('ensenanza', 'discipulado', 'otro'): full = s['seo_title']   # título SEO (el H1 sigue siendo s['title'])
     t = t.replace(old_t, full).replace(old_d, s['desc']).replace('9Gu2oq3Za-E', s['id']).replace('ensenanzas/la-luz/', f'{art_dir(cat)}/{s["slug"]}/')
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     j = json.loads(m.group(1))
@@ -261,7 +262,7 @@ def build_page(s):
         chips = s['chips']; shown = chips[:6]
         sumv = '<div class="sum-v"><small>Pasajes citados</small>' + ''.join(f'<a href="#versiculos">{esc(c)}</a>' for c in shown) + (f'<a class="mas" href="#versiculos">+{len(chips)-6} más</a>' if len(chips) > 6 else '') + '</div>'
         lis = ''.join(f'<li style="--i:{i}"><span class="n">{i+1:02d}</span><p>{x}</p></li>' for i, x in enumerate(s['items']))
-        return f'<section id="en-resumen" class="sum"><div class="sum-h"><span class="sum-k">Lectura rápida</span><h2>En resumen</h2><div class="sum-m"><span>{len(s["items"])} ideas clave</span><span>{mins} min de lectura</span><span>{len(chips)} pasajes citados</span></div></div><ol class="sum-l">{lis}</ol>{sumv}</section>'
+        return f'<section id="en-resumen" class="sum"><div class="sum-h"><span class="sum-k">Lectura rápida</span><h2>{esc(s.get("h2_resumen") or "En resumen")}</h2><div class="sum-m"><span>{len(s["items"])} ideas clave</span><span>{mins} min de lectura</span><span>{len(chips)} pasajes citados</span></div></div><ol class="sum-l">{lis}</ol>{sumv}</section>'
     ns = len(s['sections']); place = {}; placeM = {}
     cit_top = cit_end = None; mids = []
     if cit:

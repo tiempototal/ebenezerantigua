@@ -8,7 +8,7 @@
  "tag": "El Engaño",
  "card_tag": "El Engaño",
  "dur": 5247,
- "desc": "Resumen de la enseñanza «El Engaño» del Profeta Hugo García: vivir en la verdad como Natanael, la raíz del engaño y la misericordia para volver a empezar. Ebenezer Antigua.",
+ "desc": "El Profeta Hugo García aborda el tema «El Engaño» y cómo afecta la vida cristiana, con Natanael como ejemplo de un verdadero israelita en quien no hay engaño. Prédica con video, resumen y versículos (Juan 1:43-46, Job 31:4, Salmo 7:14). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
  "keywords": "engaño, Natanael, Juan 1:43-46, Jeremías 17:9, Hebreos 3:13, Hugo García",
  "lead": "El Profeta Hugo García aborda el tema «El Engaño» y cómo afecta la vida cristiana, con Natanael como ejemplo de un verdadero israelita en quien no hay engaño.",
  "items": [
@@ -135,5 +135,8 @@
   "¿En qué cosas pequeñas de tu día hay una diferencia entre lo que dices ser y lo que haces?",
   "Si el Espíritu Santo te señalara hoy un engaño en tu corazón, ¿estarías dispuesto a escucharlo?"
  ],
- "inicio": 1346
+ "inicio": 1346,
+ "cat": "ensenanza",
+ "seo_title": "El Engaño: prédica, resumen y versículos — Profeta Hugo García",
+ "h2_resumen": "Resumen de la prédica «El Engaño»"
 }

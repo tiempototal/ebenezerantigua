@@ -13,8 +13,12 @@ def _slug(t):
 def mk(slug, title, id, date, speaker, tag, dur, lead, items, sections, verses, closing, cat='ensenanza', card_tag=None, speaker_slug=None, serie=None, parte=0, serie_total=0, kind=None):
     kind = kind or {'ensenanza': 'la enseñanza', 'discipulado': 'el discipulado', 'otro': 'el mensaje', 'blog': 'el mensaje', 'pampanitos': 'la clase'}[cat]
     first = re.split(r'(?<=[.!?])\s', lead)[0]
-    desc = f'Resumen de {kind} «{title}» ({speaker}): {first[:130].rstrip(" .,;:")}. Ebenezer Antigua.'
-    s = dict(slug=slug, title=title, id=id, date=date, speaker=speaker, tag=tag, card_tag=card_tag or tag, dur=dur, cat=cat, desc=desc,
+    if first[-1:] not in '.!?': first += '.'   # frase completa (antes se cortaba a media palabra)
+    refs = ', '.join(v[0] for v in verses[:3]); par = f' ({refs})' if refs else ''
+    desc = f'{first} {"Discipulado" if cat == "discipulado" else "Prédica"} con video, resumen y versículos{par}. Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.'
+    seo_title = f'{title} — resumen, versículos y video' if cat == 'discipulado' else f'{title}: prédica, resumen y versículos — {speaker}'
+    h2_resumen = f'Resumen de «{title}»' if cat == 'discipulado' else f'Resumen de la prédica «{title}»'
+    s = dict(slug=slug, title=title, id=id, date=date, speaker=speaker, tag=tag, card_tag=card_tag or tag, dur=dur, cat=cat, desc=desc, seo_title=seo_title, h2_resumen=h2_resumen,
              keywords=', '.join([title, tag, speaker] + [v[0] for v in verses[:3]]), lead=lead,
              items=[re.sub(r'^([^:]{2,90}):', r'<b>\1:</b>', x, count=1) for x in items], chips=[v[0] for v in verses], sections=sections, verses=verses, closing=closing)
     if speaker_slug: s['speaker_slug'] = speaker_slug

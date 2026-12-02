@@ -828,9 +828,9 @@ var a=document.getElementById('pPrev'),b=document.getElementById('pNext'),still=
 function step(){var c=r.querySelector('.pcard');return c?c.getBoundingClientRect().width+22:300}
 if(!still){var o=[].slice.call(r.children);o.forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('tabindex','-1');[].forEach.call(k.querySelectorAll('a'),function(x){x.setAttribute('tabindex','-1')});r.appendChild(k)});
 function sz(){W=r.children[o.length].offsetLeft-r.children[0].offsetLeft}sz();addEventListener('resize',sz);addEventListener('load',sz);
-var pos=r.scrollLeft,last=0,hold=false,vis=true,t0=0,ini=0;
+var pos=r.scrollLeft,last=0,hold=false,vis=false,t0=0,ini=0;
 function stop(ms){hold=true;clearTimeout(t0);if(ms)t0=setTimeout(function(){hold=false},ms)}
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(r);
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting},{threshold:.35}).observe(r);
 function tick(t){var dt=last?Math.min(t-last,64)/1000:0;last=t;
 if(vis&&W){if(!hold&&!ini){ini=1;pos=W/2;r.scrollLeft=pos}if(Math.abs(r.scrollLeft-pos)>1.5)pos=r.scrollLeft;if(pos<=1)pos+=W;if(!hold)pos+=62*dt;if(pos>W+60)pos-=W;if(Math.abs(r.scrollLeft-pos)>.3)r.scrollLeft=pos}
 requestAnimationFrame(tick)}requestAnimationFrame(tick)}

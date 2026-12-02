@@ -830,12 +830,10 @@ if(!still){var o=[].slice.call(r.children);o.forEach(function(c){var k=c.cloneNo
 function sz(){W=r.children[o.length].offsetLeft-r.children[0].offsetLeft}sz();addEventListener('resize',sz);addEventListener('load',sz);
 var pos=r.scrollLeft,last=0,hold=false,vis=true,t0=0;
 function stop(ms){hold=true;clearTimeout(t0);if(ms)t0=setTimeout(function(){hold=false},ms)}
-r.addEventListener('mouseenter',function(){stop(0)});r.addEventListener('mouseleave',function(){clearTimeout(t0);hold=false});
 r.addEventListener('touchstart',function(){stop(0)},{passive:true});r.addEventListener('touchend',function(){stop(2500)},{passive:true});
-r.addEventListener('focusin',function(){stop(0)});r.addEventListener('focusout',function(){clearTimeout(t0);hold=false});
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(r);
 function tick(t){var dt=last?Math.min(t-last,64)/1000:0;last=t;
-if(vis&&W){if(Math.abs(r.scrollLeft-pos)>1.5)pos=r.scrollLeft;if(!hold)pos+=26*dt;if(pos>=W)pos-=W;if(pos<0)pos+=W;if(Math.abs(r.scrollLeft-pos)>.3)r.scrollLeft=pos}
+if(vis&&W){if(Math.abs(r.scrollLeft-pos)>1.5)pos=r.scrollLeft;if(!hold)pos+=62*dt;if(pos>=W)pos-=W;if(pos<0)pos+=W;if(Math.abs(r.scrollLeft-pos)>.3)r.scrollLeft=pos}
 requestAnimationFrame(tick)}requestAnimationFrame(tick)}
 function go(d){var s=step();if(W&&d<0&&r.scrollLeft<s)r.scrollLeft+=W;r.scrollBy({left:d*s,behavior:'smooth'})}
 if(a)a.onclick=function(){go(-1)};if(b)b.onclick=function(){go(1)}})();</script>

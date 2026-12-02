@@ -9,4 +9,4 @@ enrich('la-verdad-os-hara-libres-ii', 'B',
  ['El predicador dice que somos esclavos de aquel a quien obedecemos: del pecado, que lleva a la muerte, o de la obediencia, que lleva a la justicia. ¿A quién estás obedeciendo hoy en tus decisiones, y qué cambiarías esta semana?',
   'Dice que perdonar es como quitarse una mochila de 30 libras y que la respuesta ante el rencor es bendecir. ¿Hay alguien a quien necesitas perdonar o bendecir? ¿Qué paso concreto darías?',
   'Enseña que no basta oír: hay que ser hacedor de la palabra y usar la libertad para servir por amor, sin herir con reproches. ¿Qué enseñanza pondrás en práctica esta semana, y a quién servirás o cuidarás?'],
- inicio=972)
+ inicio=1018)

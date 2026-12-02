@@ -357,7 +357,7 @@ def pager(base_rel, n, total):  # base_rel: ruta de la 1.ª página desde la act
     out = '<nav class="pager" aria-label="Páginas de enseñanzas">'
     if n > 1: out += f'<a rel="prev" href="{href(n-1)}">← Más recientes</a>'
     out += ''.join((f'<span class="cur" aria-current="page">{k}</span>' if k == n else f'<a href="{href(k)}">{k}</a>') for k in range(1, total + 1))
-    if n < total: out += f'<a rel="next" href="{href(n+1)}">Más antiguas →</a>'
+    if n < total: out += f'<a rel="next" href="{href(n+1)}">Siguiente página →</a>'
     return out + '</nav>'
 HS_CSS = ('<style id="hs">.hero.hs{padding:1.5rem 0 1.3rem}.hero.hs .hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,540px);gap:2rem 3rem;align-items:center}'
           '.hero.hs .hgr .lead.sm{display:block;color:rgba(243,230,210,.72)!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0 0 .8rem!important;max-width:none!important;font-size:.78rem!important;line-height:1.45!important;font-family:inherit}'
@@ -368,6 +368,9 @@ HS_CSS = ('<style id="hs">.hero.hs{padding:1.5rem 0 1.3rem}.hero.hs .hg{display:
 PAV_CSS = ('.ec.pc.pw{display:flex;flex-direction:row;align-items:center;text-align:left;gap:1.1rem;padding:1.1rem 1.2rem}.pav{flex:none;width:84px;height:84px;border-radius:50%;overflow:hidden;border:3px solid rgba(226,182,89,.75);background:#3b1220;display:block}'
            '.pav img{width:100%;height:100%;object-fit:cover;display:block}.pav.ini{display:grid;place-items:center;font-family:Georgia,serif;font-size:1.7rem;color:#f0cf7a}.ptx{display:block;min-width:0}.ptx>*{display:block;margin-left:0;padding-left:0!important;padding-right:0!important}.ec.pc.pw .ptx b{display:block;font-size:1.35rem}'
            '.pnone{margin:1.4rem 0;color:#6b4a35}')
+DB_CSS = ('<style id="dbgo">.hero .go{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;margin-top:1.1rem}.hero .go .g1{display:flex;flex-direction:column;gap:.1rem;max-width:34rem;padding:.7rem 1.2rem;border-radius:14px;background:linear-gradient(135deg,#e2b659,#c8963a);color:#2a1d14;text-decoration:none;box-shadow:0 10px 26px -14px rgba(0,0,0,.6);transition:transform .25s}'
+          '.hero .go .g1:hover{transform:translateY(-2px)}.hero .go .g1 span{font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.75}.hero .go .g1 b{font-size:.98rem;line-height:1.3}'
+          '.hero .go .g2{color:#f0cf7a;font-weight:700;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(240,207,122,.5);padding-bottom:1px}.hero .go .g2:hover{color:#fff}</style>')
 def list_page(items, n, total, dirp, ext, h1, eyebrow, lead, crumbs, extra, title, desc):
     """dirp: carpeta de la 1.ª página (p.ej. 'ensenanzas'); ext: niveles extra de profundidad de ESTA página respecto de ensenanzas/ ."""
     url = f'https://ebenezerantigua.com/{dirp}/' + ('' if n == 1 else f'pagina/{n}/')
@@ -406,7 +409,13 @@ def list_page(items, n, total, dirp, ext, h1, eyebrow, lead, crumbs, extra, titl
         sres = '<div class="eg" id="sres" hidden></div>'
         lead_html = ''
     else:
-        hero = f'<main><section class="hero sm"><div class="w wide">{hl}</div></section>\n'
+        go = ''
+        if dirp == 'blog/doctrina-basica':
+            f1 = min(items, key=lambda q: q.get('parte', 0)); k1 = re.sub(r'^Clase \d+ de Doctrina Básica: ', '', f1['title'])
+            last_n = math.ceil(len(items) / PAGE); last_href = (root + 'blog/doctrina-basica/') + (f'pagina/{last_n}/' if last_n > 1 else '')
+            go = (DB_CSS + f'<div class="go"><a class="g1" href="{root}blog/{f1["slug"]}/"><span>Empieza aquí</span><b>Clase {f1.get("parte", 1)}: {esc(k1)}</b></a>'
+                  + (f'<a class="g2" href="{last_href}">Ver las primeras clases →</a>' if n != last_n else '') + '</div>')
+        hero = f'<main><section class="hero sm"><div class="w wide">{hl}{go}</div></section>\n'
         sres = ''
         lead_html = f'<p class="lead sm">{lead}</p>' if n == 1 else ''
     body = (f'<div class="w art idx"><section>' + lead_html + sres + '<div id="slist"><div class="eg">' + ''.join(card(p, root) for p in chunk) + '</div>'
@@ -450,11 +459,12 @@ for c, ci in CATS.items():
     lst = bycat(c)
     if not lst: continue
     if c == 'blog':
+        lst = sorted(lst, key=lambda p: (p.get('parte', 0), p['date'], p['slug']), reverse=True)
         tots[c] = write_list(lst, list_dir(c), 1, ci['label'], 'Blog', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'doctrina-basica/', None)], lambda e, root: '',
             'Doctrina Básica: clases en video con resumen y versículos | Blog Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
         continue
     if c == 'pampanitos':
-        lst = sorted(lst, key=lambda p: (p.get('parte', 0), p['date']))
+        lst = sorted(lst, key=lambda p: (p.get('parte', 0), p['date'], p['slug']), reverse=True)
         tots[c] = write_list(lst, list_dir(c), 1, 'Pampanitos', 'Blog · Niños', ci['lead'], [('Blog', BLOG_URL, lambda e: '../' * e), (ci['label'], BLOG_URL + 'pampanitos/', None)], lambda e, root: '',
             'Pampanitos Kids: clases bíblicas animadas para niños | Blog Ebenezer Antigua', f'{ci["lead"]} Iglesia Cristiana Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
         continue

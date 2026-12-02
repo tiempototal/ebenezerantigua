@@ -462,7 +462,22 @@ footer .big em{color:var(--gold2)}
 @media(max-width:860px){#visitanos{padding-top:.9rem;scroll-margin-top:62px}#visitanos .vg{display:flex;flex-direction:column;gap:1.6rem}#visitanos .vg>.map{order:-1;margin-top:0}}
 .ev{position:relative;overflow:hidden}.ev .wrap{position:relative;z-index:1}#fw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.95}
 @media(prefers-reduced-motion:reduce){#fw{display:none}}</style><style id="mnav">nav.mopen,nav.solid.mopen{background:transparent!important;box-shadow:none!important;color:#f6efe3!important}nav.mopen .lc,nav.solid.mopen .lc{display:none!important}nav.mopen .lw,nav.solid.mopen .lw{display:block!important}@media(max-width:900px){.menu{padding:5rem 1rem 2rem;overflow-y:auto}.burger span{transition:transform .3s,opacity .3s}nav.mopen .burger span:nth-child(1){transform:translateY(3.5px) rotate(45deg)}nav.mopen .burger span:nth-child(2){transform:translateY(-3.5px) rotate(-45deg)}}body.mlock{overflow:hidden}</style>
-</head>
+<style id="nav-ico">.links a .ni,.menu a .ni{display:inline-block;width:.95em;height:.95em;vertical-align:-.14em;margin-right:.38em;flex:none;color:var(--gold2)}nav.solid .links a .ni{color:var(--gold)}.menu a .ni{width:.8em;height:.8em;margin-right:.45em;vertical-align:-.05em}@media (min-width:901px){.links a .ni{width:13px;height:13px}}</style><style id="team">#pastores{overflow-x:clip}
+#pastores .pastors{width:100vw;margin-left:calc(50% - 50vw);gap:1.4rem;scroll-snap-type:none;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3.5%,#000 96.5%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3.5%,#000 96.5%,transparent)}
+#pastores .pastors::-webkit-scrollbar{display:none}
+#pastores .pastors .pcard{flex:0 0 21rem;min-width:0;scroll-snap-align:none}
+#pastores .pastors .pcard.rv{opacity:1;transform:none}
+@media(max-width:700px){#pastores .pastors{gap:.8rem}#pastores .pastors .pcard{flex:0 0 calc((100vw - 3.4rem)/2.25)}}</style>
+<style id="dp">.dp .dg{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.dp.drv .dg{grid-template-columns:.95fr 1.05fr}.dp.drv .dimg{order:-1}
+.dp .dimg{display:block;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;position:relative;box-shadow:0 1.6rem 3rem -1.6rem rgba(42,29,20,.6)}
+.dp .dimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.dp .dimg:hover img{transform:scale(1.04)}
+.dp .dbt{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+#doctrina{background:linear-gradient(150deg,var(--wine),#3b1220 75%);color:var(--cream)}
+#doctrina h2.title{color:var(--cream)}#doctrina h2.title em{color:var(--gold2)}#doctrina .lead{color:rgba(246,239,227,.86)}
+#doctrina .btn.line{border-color:rgba(246,239,227,.6);color:var(--cream)}#doctrina .btn.line:hover{background:rgba(246,239,227,.12)}
+#pampanitos{background:var(--paper)}#pampanitos .dimg{aspect-ratio:16/9}
+@media(max-width:900px){.dp .dg,.dp.drv .dg{grid-template-columns:1fr}.dp .dimg,.dp.drv .dimg{order:-1;aspect-ratio:16/10}}</style></head>
 <body>
 
 
@@ -480,13 +495,13 @@ footer .big em{color:var(--gold2)}
 <nav id="nav">
   <a href="#top" class="brand"><img class="lg lw" src="fotos/logo-paloma.png" alt="Ministerios Ebenezer"><img class="lg lc" src="fotos/logo-paloma-cafe.png" alt="Ministerios Ebenezer"><span>Ebenezer Antigua<small>La Vid Verdadera</small></span></a>
   <div class="links">
-    <a href="#horarios">Horarios</a><a href="ensenanzas/">Enseñanzas</a><a href="ensenanzas/discipulados/">Discipulados</a><a href="#eventos">Eventos</a><a href="#visitanos">Visítanos</a>
+    <a href="#horarios"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horarios</a><a href="ensenanzas/">Enseñanzas</a><a href="ensenanzas/discipulados/">Discipulados</a><a href="#eventos">Eventos</a><a href="#visitanos"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visítanos</a>
   </div>
   <a href="https://www.youtube.com/@ebenezerantigua" class="btn gold nav-cta" target="_blank" rel="noopener">● Ver en vivo</a>
   <button class="burger" id="burger" aria-label="Menú"><span></span><span></span></button>
 </nav>
 <div class="menu" id="menu">
-  <a href="#horarios">Horarios</a><a href="ensenanzas/">Enseñanzas</a><a href="ensenanzas/discipulados/">Discipulados</a><a href="#eventos">Eventos</a><a href="#visitanos">Visítanos</a>
+  <a href="#horarios"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horarios</a><a href="ensenanzas/">Enseñanzas</a><a href="ensenanzas/discipulados/">Discipulados</a><a href="#eventos">Eventos</a><a href="#visitanos"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visítanos</a>
 </div>
 
 <!-- HERO -->
@@ -641,6 +656,26 @@ footer .big em{color:var(--gold2)}
   </div>
 </section>
 
+<section id="doctrina" class="dp pad">
+  <div class="wrap dg">
+    <div class="rv"><div class="eyebrow">Para empezar bien</div>
+    <h2 class="title">Doctrina <em>básica</em></h2>
+    <p class="lead">Clases de Doctrina Básica de Ebenezer Antigua en video, en orden, con resumen, palabras textuales y versículos citados. Son 34 clases: empieza por la primera.</p>
+    <div class="dbt"><a class="btn gold" href="blog/la-biblia-como-esta-compuesta-66-libros/">Empezar por la Clase 1</a><a class="btn line" href="blog/doctrina-basica/">Ver las 34 clases</a></div></div>
+    <a class="dimg rv" href="blog/doctrina-basica/" aria-label="Ver las clases de Doctrina Básica"><img src="fotos/gal-biblia.jpg" alt="Biblia abierta" style="object-position:50% 40%" loading="lazy"></a>
+  </div>
+</section>
+
+<section id="pampanitos" class="dp drv pad">
+  <div class="wrap dg">
+    <div class="rv"><div class="eyebrow">Para los niños</div>
+    <h2 class="title">Pampanitos <em>Kids</em></h2>
+    <p class="lead">Clases bíblicas animadas para niños, con video, juegos, versículo para memorizar y manualidad.</p>
+    <div class="dbt"><a class="btn dark" href="blog/pampanitos/">Ver las clases</a></div></div>
+    <a class="dimg rv" href="blog/pampanitos/" aria-label="Ver las clases de Pampanitos Kids"><img src="https://i.ytimg.com/vi/Qu-PeLQz8GI/maxresdefault.jpg" alt="Pampanitos Kids: clase bíblica animada para niños" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Qu-PeLQz8GI/mqdefault.jpg'"></a>
+  </div>
+</section>
+
 <section id="galeria" class="pad">
   <div class="wrap">
     <div class="rv"><h2 class="title">Hay un lugar <em>preparado para ti</em></h2></div>
@@ -787,8 +822,22 @@ footer .fg>div:nth-child(n+2) a[href]:focus-visible,.ft .w>div:nth-child(n+2) a[
   var vnEl=document.querySelector('.vn'),temaEl=document.getElementById('tema'); if(vnEl&&temaEl){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){vnEl.classList.add('on');o.disconnect()}},{threshold:.2}).observe(temaEl)}
 })();
 </script>
-<script>(function(){var r=document.getElementById('pastorsRow');if(!r)return;function step(){var c=r.querySelector('.pcard');return c?c.getBoundingClientRect().width+22:300}
-var a=document.getElementById('pPrev'),b=document.getElementById('pNext');if(a)a.onclick=function(){r.scrollBy({left:-step(),behavior:'smooth'})};if(b)b.onclick=function(){r.scrollBy({left:step(),behavior:'smooth'})}})();</script>
+<script>(function(){var r=document.getElementById('pastorsRow');if(!r)return;
+var a=document.getElementById('pPrev'),b=document.getElementById('pNext'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,W=0;
+function step(){var c=r.querySelector('.pcard');return c?c.getBoundingClientRect().width+22:300}
+if(!still){var o=[].slice.call(r.children);o.forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.setAttribute('tabindex','-1');[].forEach.call(k.querySelectorAll('a'),function(x){x.setAttribute('tabindex','-1')});r.appendChild(k)});
+function sz(){W=r.children[o.length].offsetLeft-r.children[0].offsetLeft}sz();addEventListener('resize',sz);addEventListener('load',sz);
+var pos=r.scrollLeft,last=0,hold=false,vis=true,t0=0;
+function stop(ms){hold=true;clearTimeout(t0);if(ms)t0=setTimeout(function(){hold=false},ms)}
+r.addEventListener('mouseenter',function(){stop(0)});r.addEventListener('mouseleave',function(){clearTimeout(t0);hold=false});
+r.addEventListener('touchstart',function(){stop(0)},{passive:true});r.addEventListener('touchend',function(){stop(2500)},{passive:true});
+r.addEventListener('focusin',function(){stop(0)});r.addEventListener('focusout',function(){clearTimeout(t0);hold=false});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(r);
+function tick(t){var dt=last?Math.min(t-last,64)/1000:0;last=t;
+if(vis&&W){if(Math.abs(r.scrollLeft-pos)>1.5)pos=r.scrollLeft;if(!hold)pos+=26*dt;if(pos>=W)pos-=W;if(pos<0)pos+=W;if(Math.abs(r.scrollLeft-pos)>.3)r.scrollLeft=pos}
+requestAnimationFrame(tick)}requestAnimationFrame(tick)}
+function go(d){var s=step();if(W&&d<0&&r.scrollLeft<s)r.scrollLeft+=W;r.scrollBy({left:d*s,behavior:'smooth'})}
+if(a)a.onclick=function(){go(-1)};if(b)b.onclick=function(){go(1)}})();</script>
 <script>(function(){var r=document.getElementById('hRow');if(!r)return;function step(){var c=r.querySelector('.card');return c?c.getBoundingClientRect().width+18:300}
 var a=document.getElementById('hPrev'),b=document.getElementById('hNext');if(a)a.onclick=function(){r.scrollBy({left:-step(),behavior:'smooth'})};if(b)b.onclick=function(){r.scrollBy({left:step(),behavior:'smooth'})}})();</script>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Galería de fotos">

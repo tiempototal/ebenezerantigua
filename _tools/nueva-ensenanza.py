@@ -332,7 +332,8 @@ def build_page(s):
     back = f'../../{list_dir(cat)}/' if ci else '../../ensenanzas/'
     more = (f'<section class="more"><h2>{"Más enseñanzas" if not ci else "Más en " + ci["label"]}</h2><div class="eg">' + ''.join(card(p, '../../') for p in near)
             + f'</div><p class="all"><a class="b1" href="{back}">Ver {"todas las enseñanzas" if not ci else "todo en " + ci["label"]}</a></p></section></article></div></main>\n')
-    return pre + hero + tocs + art + pn + more + post
+    j_ = art.rindex('<aside class="cta">'); art = art[:j_] + pn + art[j_:]
+    return pre + hero + tocs + art + more + post
 
 for s in specs.values():
     wr(f'{art_dir(s["cat"])}/{s["slug"]}/index.html', build_page(s))

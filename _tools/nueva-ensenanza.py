@@ -2,7 +2,7 @@
 """Genera páginas de enseñanza (plantilla v3 = ensenanzas/la-luz) a partir de specs JSON y
 actualiza feed, sitemaps, /ensenanzas/, /predicadores/ y la página de cada predicador.
 Uso (desde la raíz del repo):  python3 _tools/nueva-ensenanza.py _registro/datos/*.json
-Después correr: python3 _tools/fechas-top10.py
+Al terminar ejecuta solo _tools/fechas.py (fechas visibles).
 Spec JSON: slug,title,id,date(AAAA-MM-DD),speaker("Profeta Hugo García"),speaker_slug,tag,card_tag,desc,lead,
  dur(segundos),keywords,items[html con <b>],sections[[titulo,[párrafos]]],verses[[ref,texto]],closing[párrafos],chips[refs]
 Campos extra: cat ("ensenanza" por defecto | "discipulado" | "otro"). Registro en _registro/paginas.json.
@@ -37,7 +37,7 @@ def cut(t, n=150):
 import unicodedata
 PAGE = 12                       # tarjetas por página en listados
 PAGE_P = 18                     # tarjetas por página en la página de cada predicador
-TODAY = os.environ.get('HOY', '2026-11-23')
+TODAY = os.environ.get('HOY') or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).date().isoformat()  # hora de Guatemala
 CATS = {'discipulado': dict(label='Discipulados', slug='discipulados', one='Discipulado', lead='Mensajes de los discipulados de Ebenezer Antigua: video, resumen y versículos citados.'),
         'otro': dict(label='Otros mensajes', slug='otros', one='Mensaje', lead='Otros mensajes compartidos en Ebenezer Antigua: video, resumen y versículos citados.'),
         'blog': dict(label='Doctrina Básica', slug='doctrina-basica', one='Blog', lead='Clases de Doctrina Básica de Ebenezer Antigua en video, en orden, con resumen, palabras textuales y versículos citados.'),
@@ -503,7 +503,7 @@ for c, tcount in tots.items():
     if c != 'ensenanza': add_sm(base, '0.6')
     for n in range(2, tcount + 1): add_sm(base + f'pagina/{n}/', '0.5')
 for sp in speakers.values(): add_sm(f'https://ebenezerantigua.com/predicadores/{sp["slug"]}/', '0.7')
-if os.environ.get('SITEMAP') == '1': wr('sitemap.xml', sm); wr('video-sitemap.xml', vs)  # normalmente lo actualiza _tools/sitemap-semanal.py (GitHub Actions, 1 vez por semana)
+if os.environ.get('SITEMAP') == '1': wr('sitemap.xml', sm); wr('video-sitemap.xml', vs)  # normalmente se actualiza a mano con _tools/sitemap.py
 
 # ---------- /predicadores/ y cada predicador ----------
 def sub_eg(h, cards_html): return re.sub(r'(<div class="eg">).*?(</div>)', lambda m: m.group(1) + cards_html + m.group(2), h, count=1, flags=re.S)
@@ -599,3 +599,5 @@ for slug in SIN_VIDEO:
         h = h.replace('<li><a href="#cierre">Cierre de la reunión</a></li>', '<li><a href="#cierre">Cierre de la reunión</a></li><li><a href="#serie">La serie y quién enseña</a></li>', 1)
     wr(path, h)
 print('páginas nuevas:', len(specs), '· predicadores:', len(orden_sp), '· enseñanzas:', len(order), '· discipulados:', len(bycat('discipulado')), '· otros:', len(bycat('otro')), '· páginas de listado:', tots)
+import subprocess
+subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fechas.py')], check=True)

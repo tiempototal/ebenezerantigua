@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Regla del sitio (2-dic-2026): muestran fecha visible solo las 48 enseñanzas y los
-20 discipulados más recientes (hero, bajo el video y tarjetas). Al salir del ranking
-pierden la fecha visible; al entrar la recuperan. La fecha en JSON-LD/sitemap/feed
-NO se toca (SEO). El nombre del archivo se conserva por compatibilidad.
-Uso (desde la raíz del repo, SIEMPRE después del generador):
-    python3 _tools/fechas-top10.py                 # 48 y 20
-    python3 _tools/fechas-top10.py 3 2 /ruta       # límites y carpeta (pruebas)
-Es idempotente. Orden de enseñanzas: ensenanzas/feed.xml; discipulados: _registro/paginas.json."""
+"""Regla del sitio: muestran fecha visible solo las 48 enseñanzas y los 20 discipulados más
+recientes (hero, bajo el video, tarjetas y tarjetas de pastor de la home). Al salir del ranking
+pierden la fecha; al entrar la recuperan. JSON-LD, sitemap y feed conservan la fecha (SEO).
+El generador (nueva-ensenanza.py) lo ejecuta solo al terminar: no hay que correrlo a mano.
+Uso manual: python3 _tools/fechas.py [N_ENSENANZAS N_DISCIPULADOS CARPETA]
+Orden de enseñanzas: ensenanzas/feed.xml; discipulados: _registro/paginas.json."""
 import re, sys, glob, os, json, datetime
 N_E = int(sys.argv[1]) if len(sys.argv) > 1 else 48
 N_D = int(sys.argv[2]) if len(sys.argv) > 2 else 20
@@ -41,6 +39,13 @@ def cards(m):
     if s not in show: return m[0]
     return m[1] + (f' · {corto(s)}' if show[s] else '') + m[3]
 
+PASTOR = re.compile(r'(<br><small style="color:var\(--gold\)[^"]*">)([^<·]+?)(?: · \d{1,2} [a-z]{3} \d{4})?(</small>)')
+BY_TITLE = {reg[s]['title'].lower(): s for s in ens}
+def pastor(m):
+    s = BY_TITLE.get(m[2].strip().lower())
+    if not s: return m[0]
+    return m[1] + m[2].strip() + (f' · {corto(s)} {d(s).year}' if show[s] else '') + m[3]
+
 changed = []
 for f in glob.glob(os.path.join(root, '**/*.html'), recursive=True):
     rel = os.path.relpath(f, root)
@@ -49,6 +54,7 @@ for f in glob.glob(os.path.join(root, '**/*.html'), recursive=True):
     n = MSG.sub(cards, EC.sub(cards, t))
     m = re.fullmatch(r'ensenanzas/([^/]+)/index\.html', rel.replace(os.sep, '/'))
     if m and m[1] in show: n = article(n, m[1])
+    if rel == 'index.html': n = PASTOR.sub(pastor, n)
     if n != t:
         open(f, 'w', encoding='utf-8', newline='').write(n); changed.append(rel)
 print(f'enseñanzas: {len(ens)} ({min(N_E, len(ens))} con fecha) · discipulados: {len(dis)} ({min(N_D, len(dis))} con fecha) · archivos cambiados: {len(changed)}')

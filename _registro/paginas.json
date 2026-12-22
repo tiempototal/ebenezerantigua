@@ -28,6 +28,34 @@
   "serie_total": 43
  },
  {
+  "slug": "cambio-de-guardia",
+  "title": "Cambio de Guardia",
+  "speaker": "Ebenezer Antigua",
+  "date": "2026-12-19",
+  "cat": "otro",
+  "card_tag": "Servicio",
+  "thumb": "https://i.ytimg.com/vi/gel5cZX8hEg/mqdefault.jpg",
+  "ex": "En el cambio de guardia de servidores para 2027 se comparte un mensaje sobre la vara de Aarón que reverdeció: el milagro de que Dios haga florecer lo…",
+  "id": "gel5cZX8hEg",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
+  "slug": "las-malas-decisiones-de-los-siervos",
+  "title": "Las malas decisiones de los siervos",
+  "speaker": "Profeta Hugo García",
+  "date": "2026-12-20",
+  "cat": "ensenanza",
+  "card_tag": "Obediencia",
+  "thumb": "https://i.ytimg.com/vi/pBcXP07a9DY/mqdefault.jpg",
+  "ex": "El Profeta Hugo García repasa las malas decisiones de Adán y Eva, Caín, Noé y Abraham, y las consecuencias que trajeron para ellos y para sus…",
+  "id": "pBcXP07a9DY",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
   "slug": "la-verdad-os-hara-libres-ii",
   "title": "La verdad os hará libres II",
   "speaker": "Profeta Hugo García",
@@ -1277,6 +1305,20 @@
   "thumb": "https://i.ytimg.com/vi/1B4vBRfYem0/mqdefault.jpg",
   "ex": "El Profeta Hugo García llama a esforzarse, a ser valientes y a no acobardarse, a partir de 1 Crónicas 22:13 («entonces prosperarás»). Con Mateo 11:12…",
   "id": "1B4vBRfYem0",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
+  "slug": "discipulado-de-servidores-verificar-la-voluntad-de-dios",
+  "title": "Discipulado de Servidores: verificar la voluntad de Dios",
+  "speaker": "Ebenezer Antigua",
+  "date": "2026-12-21",
+  "cat": "discipulado",
+  "card_tag": "Discipulado",
+  "thumb": "https://i.ytimg.com/vi/2WGvcU2S-Cw/mqdefault.jpg",
+  "ex": "En este discipulado el predicador parte de Isaías 53:10 y enseña que la voluntad del Señor prospera y que por eso hay que verificarla antes de…",
+  "id": "2WGvcU2S-Cw",
   "serie": "",
   "parte": 0,
   "serie_total": 0

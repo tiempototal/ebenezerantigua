@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, '_tools'); from spec import enrich
+enrich('la-verdad-os-hara-libres-iii', 'A',
+ [dict(t=907, e=983, titulo='Pensar en el prójimo', txt='Nadie busque su propio bien, sino el de su prójimo. Dice, qué tremendo. Entonces, cuando uno va a tomar una determinación, tiene que pensar si va a bendecir a su prójimo o no. Está muy bueno el negocio, pero me voy a llevar por delante a un montón de hermanos. No está bien. A mí que me importa, hermano, pero voy a hacer. No creo que usted tiene que reflexionar, pensar y actuar. Entonces dice en Primera de Corintios 6:12: «Todas las cosas me son lícitas». Diga tres veces. Todas las cosas hágalas si quiere, pero pare. «Pero no todas son de provecho».'),
+  dict(t=2125, e=2189, titulo='No te pelees con Dios', txt='Yo te suplico que no te quejes con Dios, que vengas a alabar y adorar y en esa alabanza, en esa adoración, Dios te va a responder sin necesidad que le estés explicando tanta cosa. Y entonces ella se dio cuenta y dijo: «No, el problema soy yo». Mire, hermano, Dios nunca va a ser el problema. Pero hay gente que se pelea con Dios y se va de la iglesia. No te pelees con Dios. Dios nunca tiene culpa de nada. Y entonces cuando se dio cuenta, le dijo a Dios: «Si me das un hijo, yo te lo devuelvo. Es tuyo». Ahí fue libre.'),
+  dict(t=3832, e=3917, titulo='Ingredientes para decidir', txt='Otros ingredientes para las soluciones de su problema. Inteligencia, conocimiento, sabiduría, paz y guianza en el espíritu, más el triángulo de la libertad. […] Que si usted sigue eso le va a ir bien. […] ¿Cuántos de estos ingredientes usted pone cuando toma decisiones? […] Paz, cuán dulce paz. Cuando usted venga conmigo y me dice: «Hermano, fíjese que no tengo paz en lo que voy a decidir». […] Guianza del espíritu. No es lo que usted piensa, es lo que piensa Dios para que usted actúe.')],
+ [dict(t=1196, txt='Dios está trabajando en tu vida y no te va a soltar hasta que te perfeccione.'),
+  dict(t=3024, txt='La vida cristiana no es fácil. El que le dijo que la vida cristiana era fácil, le mintió.'),
+  dict(t=4403, txt='Lo que tú quieres para ti, dalo a los demás. No te rindas.')],
+ ['Antes de tu próxima decisión, ¿te conviene, edifica o te está dominando?',
+  'Ana reconoció que el problema estaba en ella. ¿De qué te has quejado con Dios que te toca reconocer y cambiar?',
+  '¿Con quién puedes consultar una decisión difícil antes de tomarla solo?'],
+ inicio=213)

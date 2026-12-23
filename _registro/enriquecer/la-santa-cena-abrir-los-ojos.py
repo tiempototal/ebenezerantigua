@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, '_tools'); from spec import enrich
+enrich('la-santa-cena-abrir-los-ojos', 'C',
+ [dict(t=1346, e=1404, titulo='Sanos en todo', txt='Mire qué lindo el Señor, qué enseñanza la que nos está dando, que a través de su genética vamos a ser sanos, espiritual, natural, material. Toda pobreza espiritual se va. Toda pobreza natural se va. Usted este año tiene que saborear la abundancia espiritual y material. Va de la mano. Así que sana espiritualmente y sana de trabajo. Que no tengo trabajo, que tomo un trabajo y me lo quitan. No separa eso. Esas maldiciones se rompen hoy con esta santa cena y usted va a recibir una escupida del Señor con barro para que sus ojos sean abiertos, hermano.'),
+  dict(t=2114, e=2155, titulo='La doctrina abre los ojos', txt='Cuando tú te metes a la doctrina, se te abren los ojos, se te abren los oídos, se te abre tu caminar porque empiezas a ver que habían muchas cosas que las estás haciendo mal, otras cosas que no sabías y que te despiertan. Por eso es necesario. Por eso la gente que quiere servir tiene que pasar por la doctrina para que por lo menos tengan la base de decir, ¿por qué está aquí? ¿Qué es lo que está haciendo? y defender.'),
+  dict(t=4623, e=4691, titulo='Antes de comer el pan', txt='Antes de comer el pan, pídale perdón a Dios por sus malas actitudes, por sus malas decisiones, por sus malos pensamientos, por estar peleando con otro hermano. Póngase a cuentas y ya rompa el orgullo, sea humilde. Así que esta mañana levante el pan y ya que pidió perdón con todo su corazón […] para que el Señor nos transforme en el nombre de Jesús. Comamos del pan, este pan que descendió del cielo para darnos vida a nosotros y es el pan con el cual muestra la muerte del Señor Jesucristo.')],
+ [dict(t=1567, txt='El Dios que yo conozco es completo, completo, que sana tu espíritu, tu alma y tu cuerpo.'),
+  dict(t=3400, txt='Si usted pide eso hoy en la Santa Cena, como va a tomar la genética de Jesús, la reacción va a ser seguirlo.'),
+  dict(t=4064, txt='No es perfecta, porque usted tampoco es perfecto, pero defenderla.')],
+ ['El profeta invita a pedir algo espiritual: que Dios abra los ojos. ¿Qué necesitas ver que todavía no estás viendo?',
+  'Explica que el sordo primero oyó y después habló bien. ¿Estás escuchando antes de hablar y de opinar?',
+  'Antes del pan pide ponerse a cuentas. ¿Con quién necesitas romper el orgullo y arreglar las cosas?'],
+ inicio=425)

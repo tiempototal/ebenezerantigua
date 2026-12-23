@@ -56,6 +56,20 @@
   "serie_total": 0
  },
  {
+  "slug": "alas-de-gallina",
+  "title": "Alas de gallina",
+  "speaker": "Profeta Hugo García",
+  "date": "2026-12-15",
+  "cat": "ensenanza",
+  "card_tag": "Profecía",
+  "thumb": "https://i.ytimg.com/vi/q21YfGMn-Lo/mqdefault.jpg",
+  "ex": "El profeta Hugo García compara la cobertura profética con una gallina que junta a sus polluelos bajo las alas, a partir de Mateo 23:37. Con cada…",
+  "id": "q21YfGMn-Lo",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
   "slug": "la-verdad-os-hara-libres-ii",
   "title": "La verdad os hará libres II",
   "speaker": "Profeta Hugo García",
@@ -1319,6 +1333,20 @@
   "thumb": "https://i.ytimg.com/vi/2WGvcU2S-Cw/mqdefault.jpg",
   "ex": "En este discipulado el predicador parte de Isaías 53:10 y enseña que la voluntad del Señor prospera y que por eso hay que verificarla antes de…",
   "id": "2WGvcU2S-Cw",
+  "serie": "",
+  "parte": 0,
+  "serie_total": 0
+ },
+ {
+  "slug": "discipulado-de-servidores-la-justicia-divina",
+  "title": "Discipulado de Servidores: la justicia divina",
+  "speaker": "Ebenezer Antigua",
+  "date": "2026-12-14",
+  "cat": "discipulado",
+  "card_tag": "Discipulado",
+  "thumb": "https://i.ytimg.com/vi/sLXkHe767DU/mqdefault.jpg",
+  "ex": "En este discipulado el predicador amplía el tema de la justicia de Dios que comenzó el día anterior. Con pasajes que él mismo llama difíciles enseña…",
+  "id": "sLXkHe767DU",
   "serie": "",
   "parte": 0,
   "serie_total": 0

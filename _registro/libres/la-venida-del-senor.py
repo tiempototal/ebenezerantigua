@@ -8,7 +8,7 @@ POS='45% 35%'
 ALT='Un hombre mayor levanta las dos manos durante la adoración'
 DESC='La venida del Señor según la Biblia: la venida secreta y la pública, qué promete Jesús, qué hacer mientras esperas y los pasajes para estudiarla.'
 AVISO=None
-SIGUE=['blog/tiempos-dificiles-segun-la-biblia/','blog/que-es-la-santidad/','blog/el-engano-segun-la-biblia/','ensenanzas/']
+SIGUE=['blog/tiempos-dificiles-segun-la-biblia/','blog/que-es-la-santidad/','blog/el-engano-segun-la-biblia/','blog/los-yo-soy-de-jesus/']
 LEAD='Jesús dijo que se iba a preparar morada y que volvería. En nuestra iglesia esa promesa se enseña con esperanza, y también con tareas para hoy.'
 FUENTES=[
 ('esperanza','la-esperanza-de-su-venida','Esperar de manera activa, Tito 2:13'),

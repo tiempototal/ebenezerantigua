@@ -6,7 +6,7 @@ MODIFICADO='2026-12-28'
 FOTO='fotos/g/iglesia-cristiana-antigua-guatemala-adoracion-108.jpg'
 POS='50% 35%'
 ALT='Una joven canta con micrófono y el brazo extendido en la alabanza'
-DESC='Qué es una proclama profética según la Biblia y cuándo es la Proclama Profética de Ebenezer Antigua: encuentro de fin de año, 31 de diciembre.'
+DESC='Qué es una proclama profética según la Biblia y cuándo es la Proclama Profética de Ebenezer: 31 de diciembre, en Explanada 5.'
 AVISO='31dic'
 SIGUE=['horarios-de-culto-antigua-guatemala/','blog/la-venida-del-senor/','blog/ano-del-deleite-deleitarse-en-dios/','ensenanzas/']
 LEAD='Es el encuentro con que Ministerios Ebenezer cierra el año, cada 31 de diciembre. Aquí ves qué es proclamar, qué dice la Biblia de la profecía y cómo llegar preparado.'
@@ -37,8 +37,8 @@ SECCIONES=[
 <p>Esa palabra más segura es la Biblia. Con esas bases se entiende mejor lo que hace la iglesia cada fin de año.</p>'''),
 ('la-de-ebenezer','La Proclama Profética de Ebenezer','La de Ebenezer',f'''
 <p>La Proclama cierra una temporada de preparación. Estos son sus momentos:</p>
-{linea(('Pre Proclama','Un encuentro previo. La fecha se anuncia en nuestras redes.',''),('Cambio de guardia','En diciembre se presentan los servidores del año siguiente.','19 de diciembre de 2026'),('Proclama Profética','El encuentro de fin de año.','31 de diciembre'))}
-<p>El lugar y la hora se publican en <a href="https://t.me/EbenezerAntigua">nuestras redes</a>. También puedes llamar al 4028-7989.</p>
+{linea(('Pre Proclama','Un encuentro previo. La fecha se anuncia en nuestras redes.',''),('Cambio de guardia','En diciembre se presentan los servidores del año siguiente.','19 de diciembre de 2026'),('Proclama Profética','El encuentro de fin de año, en Explanada 5.','31 de diciembre'))}
+<p>Este año la Proclama es en Explanada 5. Los demás detalles se publican en <a href="https://t.me/EbenezerAntigua">nuestras redes</a>, así que revísalas antes de salir.</p>
 <p>El año también recibe un nombre, y la iglesia camina con él.</p>'''),
 ('temas','El tema del año','El tema del año',f'''
 <p>2026 se proclamó como <a href="../ano-del-deleite-deleitarse-en-dios/">Año del Deleite</a>.</p>
@@ -49,7 +49,7 @@ SECCIONES=[
 <p>Ese día lleva Biblia y cuaderno. Vas a querer releer lo que se diga y compararlo con la Escritura, como vimos arriba.</p>
 <p>Y no vengas solo. Invita a tu familia a cerrar el año delante del Señor.</p>'''),
 ]
-PREGUNTAS=[('¿Cuándo es la Proclama Profética?','El 31 de diciembre. Los detalles se anuncian en las redes de la iglesia.'),
+PREGUNTAS=[('¿Cuándo y dónde es la Proclama Profética?','El 31 de diciembre de 2026, en Explanada 5. Los demás detalles se anuncian en las redes de la iglesia.'),
 ('¿Qué es la Pre Proclama Profética?','Es un encuentro previo a la Proclama. La información sale en nuestras redes.'),
 ('¿El que profetiza es profeta?','No siempre. La clase distingue el ministerio profético, el don y la unción profética.'),
 ('¿Puedo ir si es mi primera vez?','Sí. Si tienes dudas, llama al 4028-7989 y te orientamos.')]

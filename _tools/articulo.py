@@ -20,7 +20,7 @@ FOTOS={'Profeta Hugo García':('hugo-azul.jpg','50% 20%'),'Pastor Rodrigo Ordó�
 AVISOS={'cena':('1','dom','Santa Cena: primer domingo de cada mes','9:00 am en Jocotenango. Ver horarios','index.html#horarios'),
  'jueves':('7','pm','Discipulados en casas, todos los jueves','7:00 a 8:00 pm, en seis zonas de Sacatepéquez. Ver zonas','discipulado-en-casas-sacatepequez/'),
  'domingo':('9','am','Servicio de los domingos','Oración 8:30 am y servicio 9:00 am, en Jocotenango. Ver horarios','index.html#horarios'),
- '31dic':('31','dic','Proclama Profética: 31 de diciembre','Los detalles se anuncian en nuestras redes. Ver Telegram','https://t.me/EbenezerAntigua')}
+ '31dic':('31','dic','Proclama Profética: 31 de diciembre','En Explanada 5. Los detalles están en nuestras redes. Ver Telegram','https://t.me/EbenezerAntigua')}
 E_=html.escape
 plano=lambda x:re.sub(r'\s+',' ',html.unescape(re.sub(r'<svg.*?</svg>|<[^>]+>',' ',x,flags=re.S))).strip()
 def mmss(t): h,m,s=t//3600,t%3600//60,t%60; return f'{h}:{m:02}:{s:02}' if h else f'{m}:{s:02}'

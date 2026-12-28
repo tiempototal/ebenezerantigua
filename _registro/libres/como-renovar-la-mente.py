@@ -8,7 +8,7 @@ POS='45% 55%'
 ALT='Una Biblia abierta sobre las rodillas y unas manos que siguen la lectura'
 DESC='Cómo renovar la mente según Romanos 12:2: qué pensamientos conviene corregir, cinco prácticas que ayudan y qué significa tener la mente de Cristo.'
 AVISO=None
-SIGUE=['blog/que-es-el-arrepentimiento/','blog/que-es-la-santidad/','blog/estudio-biblico-como-hacerlo/','ensenanzas/']
+SIGUE=['blog/que-es-el-arrepentimiento/','blog/que-es-la-santidad/','blog/estudio-biblico-como-hacerlo/','blog/maldiciones-generacionales/']
 LEAD='Romanos 12:2 pide un cambio que empieza donde nadie ve: en los pensamientos. Cuatro enseñanzas de nuestra iglesia lo explican, cada una desde un lado.'
 FUENTES=[
 ('clase','la-renovacion-de-la-mente-metanoia-y-mente-de-cristo','La mente como puerta y campo de batalla'),

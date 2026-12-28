@@ -8,7 +8,7 @@ POS='50% 40%'
 ALT='Hermanos de Ebenezer Antigua adoran con las manos levantadas'
 DESC='La vid verdadera en Juan 15: qué significa permanecer en Cristo, qué fruto espera el Señor, los 12 frutos del Espíritu y cómo dar fruto al ciento por uno.'
 AVISO=None
-SIGUE=['blog/ano-del-deleite-deleitarse-en-dios/','blog/como-renovar-la-mente/','blog/los-desiertos-espirituales/','ensenanzas/']
+SIGUE=['blog/ano-del-deleite-deleitarse-en-dios/','blog/como-renovar-la-mente/','blog/los-desiertos-espirituales/','blog/los-yo-soy-de-jesus/']
 LEAD='Nuestra iglesia se llama La Vid Verdadera por las palabras de Jesús en Juan 15. Él es la vid, nosotros las ramas, y una rama vive mientras siga unida.'
 FUENTES=[
 ('verdad','la-verdad-os-hara-libres','Qué es permanecer en la palabra'),

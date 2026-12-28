@@ -8,7 +8,7 @@ POS='50% 55%'
 ALT='Un joven inclinado en oración en el salón de Ebenezer Antigua'
 DESC='Qué es el arrepentimiento bíblico, en qué se diferencia de la conversión y del remordimiento, y qué viene después, con Hechos 3:19 y prédicas de la iglesia.'
 AVISO=None
-SIGUE=['ensenanzas/','blog/que-es-la-santidad/','blog/que-es-el-bautismo/','blog/que-es-la-santa-cena/']
+SIGUE=['blog/maldiciones-generacionales/','blog/que-es-la-santidad/','blog/que-es-el-bautismo/','blog/que-es-la-santa-cena/']
 LEAD='Arrepentirse es cambiar la manera de pensar. De ese cambio sale otro: la forma de actuar y de caminar. La Biblia usa una palabra griega para eso, metanoia.'
 FUENTES=[
 ('mente','la-renovacion-de-la-mente-metanoia-y-mente-de-cristo','Arrepentimiento y conversión, qué es cada una'),

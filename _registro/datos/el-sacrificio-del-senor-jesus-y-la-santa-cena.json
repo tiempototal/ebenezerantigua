@@ -8,9 +8,9 @@
  "card_tag": "Doctrina Básica 2021",
  "dur": 1633,
  "cat": "blog",
- "desc": "Resumen de la clase «Clase 3 de Doctrina Básica: El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena» (Ebenezer Antigua): En la tercera clase de Doctrina Básica 2021 se compara el sacrificio del cordero en el Antiguo Testamento con el único sacrificio. Ebenezer Antigua.",
- "keywords": "Clase 3 de Doctrina Básica: El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena, Doctrina Básica 2021, Ebenezer Antigua, Hebreos 10:11-12, Colosenses 1:19-20, Juan 3:16",
- "lead": "En la tercera clase de Doctrina Básica 2021 se compara el sacrificio del cordero en el Antiguo Testamento con el único sacrificio de Jesucristo, y se explica cómo la Santa Cena nos hace recordarlo, con el pan y el vino, y quién puede participar.",
+ "desc": "Un cordero sin mancha por año, y después un solo sacrificio para siempre. La clase 3 de Doctrina Básica explica Hebreos 10 y qué recuerdan el pan y el vino. Con video y versículos.",
+ "keywords": "El cordero de Dios: por qué ya no se sacrifican animales, Clase 3 de Doctrina Básica: El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena, Doctrina Básica 2021, Ebenezer Antigua, Hebreos 10:11-12, Colosenses 1:19-20, Juan 3:16",
+ "lead": "El sumo sacerdote ofrecía un cordero sin mancha por los pecados del pueblo, y había que repetirlo. La tercera clase de Doctrina Básica 2021 compara aquel rito con el sacrificio de Jesús, hecho una sola vez, y explica qué se recuerda en la Santa Cena.",
  "items": [
   "<b>En sombras:</b> el sacrificio del Señor Jesús se puede ver en el Antiguo y en el Nuevo Testamento; en el Antiguo, por medio de sombras.",
   "<b>El cordero en el atrio:</b> el sumo sacerdote ofrecía un cordero puro, sin mancha, para el perdón de los pecados del pueblo.",
@@ -110,8 +110,7 @@
   ]
  ],
  "closing": [
-  "El maestro cierra deseando que la explicación haya sido de bendición y recordando que el tema escrito del manual es el material del examen.",
-  "La clase deja la invitación a recordar siempre que Cristo ofreció un solo sacrificio por amor, y que por medio de él hay perdón de los pecados, reconciliación con el Padre y acceso a su presencia."
+  "Cristo ofreció un solo sacrificio, por amor. Por Él hay perdón, reconciliación con el Padre y acceso a su presencia, y eso es lo que el pan y el vino traen a la memoria."
  ],
  "serie": "Doctrina Básica 2021",
  "parte": 3,
@@ -156,5 +155,7 @@
   "Participar del pan es participar de su muerte, una muerte al yo, a los deseos y a los sueños propios: ¿qué le entregas hoy al Señor para que muera en ti?",
   "Antes de la Santa Cena, la clase invita a escudriñar el corazón y ponerse a cuentas: ¿hay algo que debas resolver con Dios o con un hermano?"
  ],
- "inicio": 247
+ "inicio": 247,
+ "h1": "El cordero de Dios: por qué ya no se sacrifican animales",
+ "seo_title": "El cordero de Dios: por qué ya no se sacrifican animales | Clase 3 de Doctrina Básica: El sacrificio del Señor Jesús: del cordero del Antiguo Testamento a la Santa Cena"
 }

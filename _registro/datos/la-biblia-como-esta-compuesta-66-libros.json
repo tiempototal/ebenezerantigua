@@ -8,9 +8,9 @@
  "card_tag": "Doctrina Básica 2021",
  "dur": 1460,
  "cat": "blog",
- "desc": "Resumen de la clase «Clase 1 de Doctrina Básica: La Biblia: cómo está compuesta y por qué tiene 66 libros» (Ebenezer Antigua): En la primera clase de Doctrina Básica 2021 se explica cómo está compuesta la Biblia: sus dos testamentos, sus secciones y los 66. Ebenezer Antigua.",
- "keywords": "Clase 1 de Doctrina Básica: La Biblia: cómo está compuesta y por qué tiene 66 libros, Doctrina Básica 2021, Ebenezer Antigua, 2 Timoteo 3:16, Salmos 119:160, Éxodo 34",
- "lead": "En la primera clase de Doctrina Básica 2021 se explica cómo está compuesta la Biblia: sus dos testamentos, sus secciones y los 66 libros que la forman, y por qué es importante conocerla como el manual de vida del cristiano.",
+ "desc": "39 libros en el Antiguo Testamento y 27 en el Nuevo. La clase 1 de Doctrina Básica explica cómo se agrupan, quién los escribió y qué pasó entre los dos testamentos. Con video.",
+ "keywords": "Por qué la Biblia tiene 66 libros y cómo está dividida, Clase 1 de Doctrina Básica: La Biblia: cómo está compuesta y por qué tiene 66 libros, Doctrina Básica 2021, Ebenezer Antigua, 2 Timoteo 3:16, Salmos 119:160, Éxodo 34",
+ "lead": "Más de 40 hombres escribieron la Biblia a lo largo de unos 1600 años, y el resultado es un solo mensaje. La primera clase de Doctrina Básica 2021 recorre sus 66 libros por grupos y explica por qué los dos testamentos se leen juntos.",
  "items": [
   "<b>Manual de vida:</b> la Biblia es el manual de vida del cristiano; la escribieron más de 40 hombres en unos 1600 años, pero fue inspirada por Dios.",
   "<b>Un todo:</b> Antiguo y Nuevo Testamento se complementan y se toman completos; lo que parece una contradicción necesita otra explicación, revelada por el Espíritu Santo.",
@@ -105,8 +105,7 @@
   ]
  ],
  "closing": [
-  "Al terminar, el maestro invita a escudriñar la Biblia, a conocer cómo está compuesta y a usarla como lo que es: el arma que el Señor dejó a su pueblo.",
-  "Recuerda también que el manual de la clase es la base de todo: las preguntas que se hacen después salen del manual, así que conviene leerlo con atención y perseverar de principio a fin."
+  "Nadie usa bien un arma que no conoce. Por eso el curso empieza aquí, y el maestro anima a leer la Biblia con esta división en mente, junto con el manual, de principio a fin."
  ],
  "serie": "Doctrina Básica 2021",
  "parte": 1,
@@ -151,5 +150,7 @@
   "Si la Biblia es el arma que el Señor nos dejó, ¿cuánto tiempo dedicas a conocerla para poder usarla bien?",
   "El maestro invita a perseverar en la doctrina de principio a fin: ¿qué te ayudaría esta semana a no soltar tu estudio?"
  ],
- "inicio": 225
+ "inicio": 225,
+ "h1": "Por qué la Biblia tiene 66 libros y cómo está dividida",
+ "seo_title": "Por qué la Biblia tiene 66 libros y cómo está dividida | Clase 1 de Doctrina Básica: La Biblia: cómo está compuesta y por qué tiene 66 libros"
 }

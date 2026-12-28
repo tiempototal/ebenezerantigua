@@ -8,9 +8,9 @@
  "card_tag": "Doctrina Básica 2021",
  "dur": 1429,
  "cat": "blog",
- "desc": "Resumen de la clase «Clase 25 de Doctrina Básica: El verdadero ayuno: abstenerse de lo que estorba y servir al necesitado» (Ebenezer Antigua): En la clase 25 de Doctrina Básica 2021 se estudia el verdadero ayuno con Isaías 58: no es solo dejar de comer, sino abstenerse de. Ebenezer Antigua.",
- "keywords": "Clase 25 de Doctrina Básica: El verdadero ayuno: abstenerse de lo que estorba y servir al necesitado, Doctrina Básica 2021, Ebenezer Antigua, Salmo 35:13, Hechos 13:2-3, Tito 2:11-13",
- "lead": "En la clase 25 de Doctrina Básica 2021 se estudia el verdadero ayuno con Isaías 58: no es solo dejar de comer, sino abstenerse de todo lo que distrae de buscar al Señor, soltar ataduras, perdonar y suplir las necesidades de otros.",
+ "desc": "El pueblo ayunaba y Dios no lo oía. La clase 25 de Doctrina Básica explica Isaías 58, de qué más se puede ayunar y por qué incluye perdonar y dar pan. Con video y versículos.",
+ "keywords": "Qué es el ayuno que agrada a Dios según Isaías 58, Clase 25 de Doctrina Básica: El verdadero ayuno: abstenerse de lo que estorba y servir al necesitado, Doctrina Básica 2021, Ebenezer Antigua, Salmo 35:13, Hechos 13:2-3, Tito 2:11-13",
+ "lead": "En Isaías 58 el pueblo pregunta por qué ayuna y Dios no lo ve. La clase 25 de Doctrina Básica 2021 busca la respuesta en el mismo capítulo: ayunaban peleando. Y explica cuál es el ayuno que Dios escogió.",
  "items": [
   "<b>El propósito del ayuno:</b> se aflige el alma con ayuno (Salmo 35:13) y se une a la oración, como en el envío de Bernabé y Saulo (Hechos 13:2-3).",
   "<b>Qué es ayunar:</b> abstenerse de lo que nos distrae de la búsqueda del Señor, aunque no sea algo malo, como un hábito o el ocio.",
@@ -125,8 +125,7 @@
   ]
  ],
  "closing": [
-  "La clase cierra pidiendo reflexionar en que hay diversiones y distractores que quizá no son pecado pero pueden ser un peso, y en que las necesidades que vemos son una oportunidad de poner en práctica el ayuno que agrada a Dios.",
-  "Termina con una oración para que el Señor motive a poner en práctica lo que su palabra enseña."
+  "Hay distractores que no son pecado y pesan igual. Dejarlos, y atender la necesidad que uno ve, es una manera de empezar a practicar ese ayuno."
  ],
  "serie": "Doctrina Básica 2021",
  "parte": 25,
@@ -171,5 +170,7 @@
   "Según la clase, quien no perdona queda en la cárcel y necesita salir a través del ayuno: ¿hay alguna ofensa que debas soltar?",
   "La clase dice que suplir las necesidades de otros es parte del ayuno: ¿a quién puedes dar de comer, abrigar o acompañar esta semana?"
  ],
- "inicio": 262
+ "inicio": 262,
+ "h1": "Qué es el ayuno que agrada a Dios según Isaías 58",
+ "seo_title": "Qué es el ayuno que agrada a Dios según Isaías 58 | Clase 25 de Doctrina Básica: El verdadero ayuno: abstenerse de lo que estorba y servir al necesitado"
 }

@@ -2,7 +2,7 @@
 """Genera páginas de enseñanza (plantilla v3 = ensenanzas/la-luz) a partir de specs JSON y
 actualiza feed, sitemaps, /ensenanzas/, /predicadores/ y la página de cada predicador.
 Uso (desde la raíz del repo):  python3 _tools/nueva-ensenanza.py _registro/datos/*.json
-Al terminar ejecuta solo _tools/fechas.py (fechas visibles).
+Al terminar ejecuta solo _tools/fechas.py (fechas visibles) y _tools/revisar.py (avisos de redacción).
 Spec JSON: slug,title,id,date(AAAA-MM-DD),speaker("Profeta Hugo García"),speaker_slug,tag,card_tag,desc,lead,
  dur(segundos),keywords,items[html con <b>],sections[[titulo,[párrafos]]],verses[[ref,texto]],closing[párrafos],chips[refs]
 Campos extra: cat ("ensenanza" por defecto | "discipulado" | "otro"). Registro en _registro/paginas.json.
@@ -601,3 +601,4 @@ for slug in SIN_VIDEO:
 print('páginas nuevas:', len(specs), '· predicadores:', len(orden_sp), '· enseñanzas:', len(order), '· discipulados:', len(bycat('discipulado')), '· otros:', len(bycat('otro')), '· páginas de listado:', tots)
 import subprocess
 subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fechas.py')], check=True)
+if sys.argv[1:]: subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'revisar.py'), *sys.argv[1:]])   # avisos de redacción; nunca detiene

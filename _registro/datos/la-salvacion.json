@@ -8,16 +8,16 @@
  "card_tag": "Salvación",
  "dur": 5444,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García predica sobre la salvación y enfatiza que va mucho más allá de la salvación de la muerte eterna: abarca el espíritu, el alma y el cuerpo. Prédica con video, resumen y versículos (1 Corintios 5:5, Santiago 1:21, Romanos 8:23). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La Salvación, Salvación, Profeta Hugo García, 1 Corintios 5:5, Santiago 1:21, Romanos 8:23",
- "lead": "El Profeta Hugo García predica sobre la salvación y enfatiza que va mucho más allá de la salvación de la muerte eterna: abarca el espíritu, el alma y el cuerpo.",
+ "desc": "La salvación es más que librarse de la muerte eterna. El Profeta Hugo García recorre la Biblia para mostrar de qué salva Dios: del pecado, de la ira, de la mala conciencia y de las tormentas. Con video.",
+ "keywords": "De qué nos salva Jesús: espíritu, alma y cuerpo, La Salvación, Salvación, Profeta Hugo García, 1 Corintios 5:5, Santiago 1:21, Romanos 8:23",
+ "lead": "¿De qué nos ha salvado el Señor? La muerte eterna es solo una parte de la respuesta. El Profeta Hugo García recorre más de quince pasajes para mostrar que la salvación alcanza el espíritu, el alma y el cuerpo.",
  "items": [
-  "Salvación del espíritu (1 Corintios 5:5).",
-  "Salvación del alma (Santiago 1:21).",
-  "Salvación del cuerpo (Romanos 8:23; Mateo 9:21).",
-  "Liberación de obras malas, de la muerte, de la mala conciencia, del juicio y de los enemigos.",
-  "Dios como roca y refugio en la violencia y la angustia (2 Samuel 22:3).",
-  "Jesús en nuestra barca calma la tormenta (Mateo 8:25)."
+  "<b>El espíritu:</b> 1 Corintios 5:5.",
+  "<b>El alma:</b> la salva la palabra implantada (Santiago 1:21).",
+  "<b>El cuerpo:</b> espera su redención y recibe sanidad (Romanos 8:23; Mateo 9:21).",
+  "<b>También salva de:</b> las obras malas, la muerte, la mala conciencia, el juicio y los enemigos.",
+  "<b>En la angustia:</b> Dios es roca y refugio (2 Samuel 22:3).",
+  "<b>En la tormenta:</b> Jesús va en la barca (Mateo 8:25)."
  ],
  "chips": [
   "1 Corintios 5:5",
@@ -39,27 +39,29 @@
  ],
  "sections": [
   [
-   "Salvación del espíritu, el alma y el cuerpo",
+   "Espíritu, alma y cuerpo",
    [
-    "Con 1 Corintios 5:5 explica la salvación del espíritu; con Santiago 1:21, la del alma, desechando la inmundicia y recibiendo con humildad la palabra implantada; y con Romanos 8:23 y Mateo 9:21, la redención del cuerpo y la sanidad frente a la enfermedad."
+    "La salvación del espíritu está en 1 Corintios 5:5. La del alma, en Santiago 1:21: hay que desechar la inmundicia y recibir con humildad la palabra implantada.",
+    "El cuerpo también cuenta. Romanos 8:23 habla de su redención, y la mujer que tocó el manto de Jesús (Mateo 9:21) muestra la sanidad frente a la enfermedad."
    ]
   ],
   [
-   "Otras áreas de liberación",
+   "Las otras cosas de las que Dios salva",
    [
-    "Detalla que Dios salva de las obras malas (2 Timoteo 4:18), de la muerte (Hebreos 5:7), de la mala conciencia (1 Pedro 3:21), de los juicios y del mundo (Hebreos 11:7, con el ejemplo de Noé) y de los enemigos (Lucas 1:71)."
+    "La lista sigue: de las obras malas (2 Timoteo 4:18), de la muerte (Hebreos 5:7), de la mala conciencia (1 Pedro 3:21) y de los enemigos (Lucas 1:71). Noé, que preparó el arca para salvar a su casa, es el ejemplo de quien se libra del juicio (Hebreos 11:7)."
    ]
   ],
   [
-   "Violencia, ira y pecados",
+   "Salvos de la ira y de los pecados",
    [
-    "Con 2 Samuel 22:3 presenta a Dios como roca, escudo y refugio, y con Romanos 5:9 y Mateo 1:21 declara que somos salvos de la ira de Dios y de los pecados."
+    "Romanos 5:9 dice que somos salvos de la ira de Dios, y Mateo 1:21, que Jesús salva a su pueblo de sus pecados. Frente a la violencia, Dios es roca, escudo y refugio (2 Samuel 22:3).",
+    "El primer paso de ese camino se explica en <a href=\"../../blog/que-es-el-arrepentimiento/\">qué es el arrepentimiento</a>."
    ]
   ],
   [
    "Las tormentas de la vida",
    [
-    "Con Mateo 8:25 recuerda a los discípulos en la barca y que Jesús está en nuestra barca para calmar cualquier tormenta. Con 1 Timoteo 4:16 y 2 Timoteo 1:9 exhorta a cuidarse y recuerda el llamamiento santo por gracia."
+    "«Señor, sálvanos», dijeron los discípulos en la barca (Mateo 8:25). Jesús también está en la nuestra y puede calmar cualquier tormenta. A la iglesia le toca cuidarse (1 Timoteo 4:16) y recordar que fue llamada con llamamiento santo, por gracia (2 Timoteo 1:9)."
    ]
   ]
  ],
@@ -130,7 +132,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye con el ejemplo de los discípulos en la barca."
+  "La última imagen es la de los discípulos en la barca: tenían miedo, y Jesús estaba con ellos."
  ],
  "patron": "A",
  "momentos": [
@@ -168,10 +170,11 @@
   }
  ],
  "reflexion": [
-  "¿En cuál de las tres áreas —espíritu, alma o cuerpo— necesitas hoy que el Señor te salve y te sane?",
+  "¿En cuál de las tres áreas (espíritu, alma o cuerpo) necesitas hoy que el Señor te salve y te sane?",
   "¿Conoces solo al Jesús que vivió en la tierra, o también tienes comunión con el que resucitó y viene por ti?",
   "¿De qué parte de esta generación necesitas ser salvo, y a quién de tu casa quieres invitar a entrar al arca?"
  ],
- "seo_title": "La Salvación: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «La Salvación»"
+ "seo_title": "De qué nos salva Jesús: espíritu, alma y cuerpo | La Salvación",
+ "h2_resumen": "Resumen de la prédica «La Salvación»",
+ "h1": "De qué nos salva Jesús: espíritu, alma y cuerpo"
 }

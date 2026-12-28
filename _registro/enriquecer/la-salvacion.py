@@ -6,6 +6,6 @@ enrich('la-salvacion', 'A',
  [dict(t=1310, txt='En el nombre de Jesús vengo desatando las obras buenas que Dios ya escribió antes de la fundación del mundo para que tú puedas caminar en ellas.'),
   dict(t=2643, txt='Con temor preparó un arca para la salvación de su casa. Esa arca está abierta.'),
   dict(t=4006, txt='Nosotros pecamos, nos alcanza el pecado, pero dice el Señor que él nos va a salvar de todo pecado.')],
- ['¿En cuál de las tres áreas —espíritu, alma o cuerpo— necesitas hoy que el Señor te salve y te sane?',
+ ['¿En cuál de las tres áreas (espíritu, alma o cuerpo) necesitas hoy que el Señor te salve y te sane?',
   '¿Conoces solo al Jesús que vivió en la tierra, o también tienes comunión con el que resucitó y viene por ti?',
   '¿De qué parte de esta generación necesitas ser salvo, y a quién de tu casa quieres invitar a entrar al arca?'])

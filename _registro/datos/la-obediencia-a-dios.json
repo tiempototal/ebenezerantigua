@@ -8,15 +8,15 @@
  "card_tag": "Obediencia",
  "dur": 5492,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García enseña la importancia de la obediencia a Dios y cómo esta atrae bendición a la vida del creyente. Prédica con video, resumen y versículos (1 Juan 4:6, Romanos 13:1-2, Romanos 5:19). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La obediencia a Dios, Obediencia, Profeta Hugo García, 1 Juan 4:6, Romanos 13:1-2, Romanos 5:19",
- "lead": "El Profeta Hugo García enseña la importancia de la obediencia a Dios y cómo esta atrae bendición a la vida del creyente.",
+ "desc": "Obedecer es oír, entender y actuar. El Profeta Hugo García lo enseña con Saúl, que escuchó a la gente antes que a Dios, y con Jesús, que aprendió obediencia al padecer. Con video.",
+ "keywords": "Qué significa obedecer a Dios según la Biblia, La obediencia a Dios, Obediencia, Profeta Hugo García, 1 Juan 4:6, Romanos 13:1-2, Romanos 5:19",
+ "lead": "Saúl perdió el reino por escuchar la voz del pueblo y no la de Dios. El Profeta Hugo García contrasta su historia con la de Jesús para enseñar qué es obedecer: oír, entender y actuar.",
  "items": [
-  "<b>Obedecer es oír y entender:</b> la obediencia implica escuchar, entender y actuar con atención.",
-  "<b>Sujeción a la autoridad:</b> reconocer a las autoridades, incluidos padres y pastores, refleja nuestra sujeción a Dios.",
-  "<b>La obediencia trae bendición:</b> aunque implique sacrificio, es el camino para que la gracia de Dios se manifieste.",
-  "<b>Jesús, ejemplo de obediencia:</b> aprendió obediencia por el padecimiento y es fuente de salvación eterna para quienes le obedecen.",
-  "<b>Orden en el hogar y libertad del pecado:</b> la desobediencia trae consecuencias; la obediencia lleva a la justicia."
+  "<b>Obedecer:</b> es oír, entender y actuar con atención.",
+  "<b>La autoridad:</b> respetar a padres y pastores refleja nuestra sujeción a Dios (Romanos 13:1-2).",
+  "<b>Jesús:</b> aprendió obediencia por lo que padeció (Hebreos 5:7-9).",
+  "<b>Saúl:</b> temió al pueblo y desobedeció (1 Samuel 15:18-24).",
+  "<b>Libertad:</b> somos esclavos de aquel a quien obedecemos (Romanos 6:14-16)."
  ],
  "chips": [
   "1 Juan 4:6",
@@ -31,25 +31,27 @@
   [
    "Obedecer es oír y entender",
    [
-    "Explica que la obediencia, desde su origen griego, implica no solo escuchar sino entender y actuar con atención. Con 1 Juan 4:6 enfatiza que conocer a Dios implica oír su palabra."
+    "En su origen griego la palabra reúne tres cosas: escuchar, entender y actuar con atención. Quien conoce a Dios oye su palabra (1 Juan 4:6)."
    ]
   ],
   [
-   "Sujeción a la autoridad",
+   "Sujetarse a la autoridad",
    [
-    "Con Romanos 13:1-2 habla de la sujeción a las autoridades establecidas por Dios, entre ellas los padres y los pastores, como reflejo de nuestra sujeción a Dios, lo cual facilita el orden en el hogar y en la iglesia."
+    "Dios estableció las autoridades (Romanos 13:1-2), y entre ellas están los padres y los pastores. Sujetarse a ellas refleja la sujeción a Dios y pone orden en el hogar y en la iglesia.",
+    "El curso de Doctrina Básica lo desarrolla en la clase sobre <a href=\"../../blog/el-velo-y-la-autoridad-espiritual-cadena-de-autoridad/\">la autoridad espiritual</a>."
    ]
   ],
   [
-   "Jesús, ejemplo de obediencia",
+   "Jesús aprendió obediencia",
    [
-    "Con Hebreos 5:7-9 explica que Jesús, siendo Hijo, aprendió obediencia por medio del padecimiento y se convirtió en fuente de eterna salvación para quienes le obedecen. Con Romanos 5:19 contrasta la desobediencia de uno con la obediencia de Cristo, que constituyó a muchos como justos."
+    "Siendo Hijo, aprendió obediencia por medio del padecimiento y llegó a ser fuente de salvación eterna para quienes le obedecen (Hebreos 5:7-9). La desobediencia de uno trajo pecado, y por la obediencia de Cristo muchos son constituidos justos (Romanos 5:19)."
    ]
   ],
   [
-   "Orden, bendición y libertad del pecado",
+   "Saúl, y a quién obedecemos",
    [
-    "Con 1 Samuel 15:18-24 contrasta la desobediencia de Saúl, y con Romanos 6:14-16 enseña que bajo la gracia el pecado ya no tiene dominio, y que somos esclavos de aquel a quien obedecemos. Insta a ordenar la casa y la vida, y concluye con Romanos 16:19, llamando a una obediencia conocida por todos."
+    "Saúl quebrantó el mandamiento porque temió al pueblo (1 Samuel 15:18-24). Romanos 6:14-16 enseña que uno es esclavo de aquel a quien obedece, y que bajo la gracia el pecado ya no tiene dominio.",
+    "El profeta pide ordenar la casa y la vida hasta que la obediencia sea conocida por todos, como en Romanos 16:19."
    ]
   ]
  ],
@@ -84,7 +86,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza invita a obedecer a Dios, ordenar la casa y caminar en libertad del pecado."
+  "Poner en orden la casa y caminar libre del pecado: por ahí se empieza a obedecer, según el profeta."
  ],
  "patron": "C",
  "momentos": [
@@ -127,6 +129,7 @@
   "¿Hay alguna terquedad u obstinación que necesites entregarle hoy al Señor para caminar en su orden y su bendición?"
  ],
  "inicio": 810,
- "seo_title": "La obediencia a Dios: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «La obediencia a Dios»"
+ "seo_title": "Qué significa obedecer a Dios según la Biblia | La obediencia a Dios",
+ "h2_resumen": "Resumen de la prédica «La obediencia a Dios»",
+ "h1": "Qué significa obedecer a Dios según la Biblia"
 }

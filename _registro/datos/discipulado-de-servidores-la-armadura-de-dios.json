@@ -8,16 +8,16 @@
  "card_tag": "Discipulado",
  "dur": 4075,
  "cat": "discipulado",
- "desc": "Este discipulado de servidores enseña sobre la armadura de Dios descrita en Efesios 6, exhortando a los creyentes a vestirse con toda ella para enfrentar las batallas espirituales. Discipulado con video, resumen y versículos (Efesios 6:11-12, Efesios 6:13-18, Isaías 11:5). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Discipulado de Servidores: la armadura de Dios, Discipulado de Servidores, Ebenezer Antigua, Efesios 6:11-12, Efesios 6:13-18, Isaías 11:5",
- "lead": "Este discipulado de servidores enseña sobre la armadura de Dios descrita en Efesios 6, exhortando a los creyentes a vestirse con toda ella para enfrentar las batallas espirituales.",
+ "desc": "Cinto, coraza, calzado, escudo, yelmo y espada: qué representa cada pieza de la armadura de Dios en Efesios 6 y cómo se usa. Discipulado de Servidores con video y versículos.",
+ "keywords": "La armadura de Dios: qué significa cada pieza (Efesios 6), Discipulado de Servidores: la armadura de Dios, Discipulado de Servidores, Ebenezer Antigua, Efesios 6:11-12, Efesios 6:13-18, Isaías 11:5",
+ "lead": "Efesios 6 manda ponerse toda la armadura de Dios. En este discipulado se explica qué representa cada pieza, contra quién es la lucha y por qué la espada tiene que estar en la boca.",
  "items": [
-  "<b>Niveles de madurez:</b> los términos griegos teknion, teknon y huios para explicar la madurez espiritual.",
-  "<b>Toda la armadura:</b> ponerse toda, no solo partes, para resistir en el día malo (Efesios 6:11-13).",
-  "<b>Cinto, coraza y calzado:</b> la verdad, la justicia y la preparación del evangelio de la paz.",
-  "<b>Escudo y yelmo:</b> la fe que apaga los dardos y la mente de Cristo que protege los pensamientos.",
-  "<b>Espada del Espíritu:</b> la Palabra debe estar en la boca; «escrito está».",
-  "<b>La oración:</b> es fundamental para mantenerse alerta."
+  "<b>Toda la armadura:</b> una parte no basta para resistir en el día malo (Efesios 6:11-13).",
+  "<b>Cinto, coraza y calzado:</b> la verdad, la justicia y la disposición para llevar el evangelio.",
+  "<b>Escudo:</b> la fe que apaga los dardos.",
+  "<b>Yelmo:</b> la mente de Cristo que protege los pensamientos.",
+  "<b>Espada:</b> la Palabra en la boca; «escrito está».",
+  "<b>La oración:</b> mantiene alerta al que lleva la armadura."
  ],
  "chips": [
   "Efesios 6:11-12",
@@ -36,33 +36,34 @@
  ],
  "sections": [
   [
-   "Introducción y niveles de madurez",
+   "Niño, adolescente y adulto en la fe",
    [
-    "El predicador usa las etapas de desarrollo humano, niño, adolescente y adulto, para explicar la madurez espiritual, con los términos griegos teknion, teknon y huios."
+    "La madurez espiritual tiene etapas, como el desarrollo humano. Los términos griegos teknion, teknon y huios corresponden al niño, al adolescente y al adulto."
    ]
   ],
   [
-   "La armadura de Dios: generalidades",
+   "Contra quién es la lucha",
    [
-    "Destaca la importancia de ponerse toda la armadura y no solo partes, para resistir en el día malo. Aclara con Efesios 6:11-12 que la lucha es contra fuerzas espirituales y no contra seres humanos."
+    "Efesios 6:11-12 aclara que la lucha es contra fuerzas espirituales y no contra seres humanos. Para resistir en el día malo hay que ponerse la armadura completa."
    ]
   ],
   [
    "El cinto, la coraza y el calzado",
    [
-    "El cinto de la verdad representa la verdad, la justicia y la fidelidad, y es lo que sostiene la espada (Isaías 11:5). La coraza de la justicia protege el corazón y los órganos vitales ante la culpa y la acusación (Isaías 59:17). El calzado del evangelio de la paz representa la disposición, preparación y firmeza para caminar y compartir el evangelio."
+    "El cinto representa la verdad, la justicia y la fidelidad, y sostiene la espada (Isaías 11:5). La coraza de justicia cuida el corazón de la culpa y la acusación (Isaías 59:17). El calzado es la firmeza para caminar y compartir el evangelio de la paz."
    ]
   ],
   [
    "El escudo de la fe y el yelmo de la salvación",
    [
-    "El escudo de la fe simboliza la confianza absoluta en Dios para apagar los dardos de duda y miedo. El yelmo de la salvación protege la mente y los pensamientos, y enfatiza la necesidad de tener la mente de Cristo (1 Corintios 2:16)."
+    "El escudo es la confianza absoluta en Dios, que apaga los dardos de la duda y del miedo. El yelmo protege los pensamientos: hace falta tener la mente de Cristo (1 Corintios 2:16).",
+    "Sobre ese cuidado de la mente se puede leer <a href=\"../../blog/como-renovar-la-mente/\">cómo renovar la mente</a>."
    ]
   ],
   [
    "La espada del Espíritu",
    [
-    "Es el único elemento ofensivo; se enfatiza que, para el creyente, esta espada, la Palabra, debe estar en la boca, citando «escrito está» como hizo Jesús (Mateo 4:1-11; Apocalipsis 19:15-16)."
+    "Es la única pieza para atacar. La espada es la Palabra, y el creyente la lleva en la boca. Jesús venció las tentaciones respondiendo «escrito está» (Mateo 4:1-11; Apocalipsis 19:15-16)."
    ]
   ]
  ],
@@ -121,7 +122,7 @@
   ]
  ],
  "closing": [
-  "El discipulado concluye reiterando que, aunque no es parte de la armadura, la oración es fundamental para mantenerse alerta y revestirse."
+  "La oración no es una pieza de la armadura, pero sin ella cuesta mantenerse alerta. Con ese recordatorio se despide a los servidores."
  ],
  "patron": "C",
  "momentos": [
@@ -163,6 +164,7 @@
   "Se habló de ser justos no solo con las autoridades, sino con quienes están debajo de nosotros o a nuestro cargo. ¿Cómo tratas a esas personas, y qué tendría que cambiar para que sea con justicia?",
   "La espada del Espíritu es la palabra en la boca: «escrito está». Cuando llega una enfermedad, una duda o una tentación, ¿qué pasajes tienes listos para responder, y cuál te propones aprender esta semana?"
  ],
- "seo_title": "Discipulado de Servidores: la armadura de Dios — resumen, versículos y video",
- "h2_resumen": "Resumen de «Discipulado de Servidores: la armadura de Dios»"
+ "seo_title": "La armadura de Dios: qué significa cada pieza (Efesios 6) | Discipulado de Servidores: la armadura de Dios",
+ "h2_resumen": "Resumen de «Discipulado de Servidores: la armadura de Dios»",
+ "h1": "La armadura de Dios: qué significa cada pieza (Efesios 6)"
 }

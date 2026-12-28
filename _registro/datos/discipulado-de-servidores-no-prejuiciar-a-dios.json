@@ -8,9 +8,9 @@
  "card_tag": "Discipulado",
  "dur": 5224,
  "cat": "discipulado",
- "desc": "Este discipulado de servidores trata los peligros de prejuiciar a Dios y la importancia de verificar las cosas a través de su Palabra: las expectativas rígidas sobre cómo debe actuar Dios pueden llevar a la frustración y a la decepción. Discipulado con video, resumen y versículos (Lamentaciones 4:12, 2 Reyes 5:11, Lucas 24:15-21). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Discipulado de Servidores: no prejuiciar a Dios, Discipulado de Servidores, Ebenezer Antigua, Lamentaciones 4:12, 2 Reyes 5:11, Lucas 24:15-21",
- "lead": "Este discipulado de servidores trata los peligros de prejuiciar a Dios y la importancia de verificar las cosas a través de su Palabra: las expectativas rígidas sobre cómo debe actuar Dios pueden llevar a la frustración y a la decepción.",
+ "desc": "«Nosotros esperábamos», dijeron dos discípulos en Lucas 24. Un discipulado sobre los prejuicios que ponemos a Dios, con Naamán, Judas y los panes de David. Con video y versículos.",
+ "keywords": "El camino a Emaús: cuando Dios no hace lo que esperábamos, Discipulado de Servidores: no prejuiciar a Dios, Discipulado de Servidores, Ebenezer Antigua, Lamentaciones 4:12, 2 Reyes 5:11, Lucas 24:15-21",
+ "lead": "Dos discípulos volvían a Emaús decepcionados: esperaban otra cosa de Jesús. A Naamán le pasó igual con Eliseo. Este discipulado enseña a verificar en vez de asumir, y a preguntarle a Dios por su plan en lugar de entregarle el nuestro.",
  "items": [
   "<b>Verificar:</b> asumir sin verificar es un error común (Lamentaciones 4:12).",
   "<b>Prejuicios:</b> son conceptos preconcebidos que limitan la relación con Dios.",
@@ -102,7 +102,7 @@
   ]
  ],
  "closing": [
-  "El discipulado cierra llamando a los cristianos a asumir su responsabilidad de capacitarse y a no prejuiciar a Dios."
+  "A cada cristiano le toca capacitarse, evaluar con la Biblia lo que oye y dejar de meter a Dios en una cuadrícula."
  ],
  "patron": "C",
  "momentos": [
@@ -144,6 +144,7 @@
   "Cuando Dios se sale del plan que tú diseñaste, ¿te frustras con él? ¿Qué le preguntarías al Señor sobre su plan, en lugar de decirle el tuyo?",
   "¿Qué prejuicios tienes sobre cómo debe actuar Dios, o sobre lo que tus hermanos están obligados a darte o a hacer por ti? ¿Qué cambiarías para servir y recibir con más gratitud?"
  ],
- "seo_title": "Discipulado de Servidores: no prejuiciar a Dios — resumen, versículos y video",
- "h2_resumen": "Resumen de «Discipulado de Servidores: no prejuiciar a Dios»"
+ "seo_title": "El camino a Emaús: cuando Dios no hace lo que esperábamos | Discipulado de Servidores: no prejuiciar a Dios",
+ "h2_resumen": "Resumen de «Discipulado de Servidores: no prejuiciar a Dios»",
+ "h1": "El camino a Emaús: cuando Dios no hace lo que esperábamos"
 }

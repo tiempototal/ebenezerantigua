@@ -207,7 +207,7 @@ def build_page(s):
     if cat == 'pampanitos': full = s['title'] + ', clase bíblica para niños'
     if s.get('seo_title') and cat in ('ensenanza', 'discipulado', 'otro'): full = s['seo_title']   # título SEO (el H1 es s['h1'] si existe; si no, s['title'])
     h1 = s.get('h1')   # H1 buscable al abrir el artículo; el título original queda arriba, igual a la vista
-    if h1: full = f'{h1} | {s["title"]}'
+    if h1: full = f'{h1} | {re.sub(r"^(Clase [0-9]+ de Doctrina Básica):.*", r"\1", s["title"])}'
     t = t.replace(old_t, full).replace(old_d, s['desc']).replace('9Gu2oq3Za-E', s['id']).replace('ensenanzas/la-luz/', f'{art_dir(cat)}/{s["slug"]}/')
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     j = json.loads(m.group(1))

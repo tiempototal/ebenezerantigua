@@ -8,9 +8,9 @@
  "card_tag": "Conocimiento Verdadero",
  "dur": 4423,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García continúa la serie «Conocimiento Verdadero» y enseña a pasar del conocimiento teórico a la revelación y al discernimiento espiritual. Prédica con video, resumen y versículos (Lucas 11:52, Romanos 8:26, Salmo 53:1). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Conocimiento Verdadero II, Conocimiento Verdadero, Profeta Hugo García, Lucas 11:52, Romanos 8:26, Salmo 53:1",
- "lead": "El Profeta Hugo García continúa la serie «Conocimiento Verdadero» y enseña a pasar del conocimiento teórico a la revelación y al discernimiento espiritual.",
+ "desc": "Jesús reprochó a los intérpretes de la ley haber quitado la llave del conocimiento. El Profeta Hugo García explica Lucas 11:52, el discernimiento y el sabio de Proverbios. Con video.",
+ "keywords": "Qué es la llave del conocimiento (Lucas 11:52), Conocimiento Verdadero II, Conocimiento Verdadero, Profeta Hugo García, Lucas 11:52, Romanos 8:26, Salmo 53:1",
+ "lead": "Jesús acusó a los intérpretes de la ley de quitar la llave del conocimiento: ni entraban ellos ni dejaban entrar. El Profeta Hugo García explica qué abre esa llave y por qué, sin revelación, no hay discernimiento.",
  "items": [
   "<b>Del conocimiento a la revelación:</b> no basta tener información bíblica; el verdadero crecimiento viene cuando Dios da revelación y entendimiento.",
   "<b>Discernimiento:</b> hay que pedir a Dios discernimiento de espíritus para no ser engañados.",
@@ -68,7 +68,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza invita a pedir revelación y discernimiento, y a crecer en el conocimiento de la voluntad de Dios."
+  "Lo profundo está mar adentro. El profeta anima a dejar la orilla, pedir discernimiento y ponerse la armadura de Dios."
  ],
  "speaker_slug": "hugo-garcia",
  "patron": "C",
@@ -112,6 +112,7 @@
   "El Señor se retiraba de la multitud para enseñar «mar adentro». ¿Qué te impide hoy ir más profundo con Él?"
  ],
  "inicio": 399,
- "seo_title": "Conocimiento Verdadero II: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Conocimiento Verdadero II»"
+ "seo_title": "Qué es la llave del conocimiento (Lucas 11:52) | Conocimiento Verdadero II",
+ "h2_resumen": "Resumen de la prédica «Conocimiento Verdadero II»",
+ "h1": "Qué es la llave del conocimiento (Lucas 11:52)"
 }

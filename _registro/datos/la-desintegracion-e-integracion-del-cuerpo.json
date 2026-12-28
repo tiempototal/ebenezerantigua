@@ -8,9 +8,9 @@
  "card_tag": "Espíritu, alma y cuerpo",
  "dur": 5073,
  "cat": "ensenanza",
- "desc": "La Pastora Débora de García enseña sobre la desintegración e integración del ser (espíritu, alma y cuerpo) a la luz de la Biblia y llama a vivir consagrados y preparados para la eternidad. Prédica con video, resumen y versículos (Eclesiastés 12:1, 6-7, Hebreos 11:13, 16, Lucas 12:4-5). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La desintegración e integración del cuerpo, Espíritu, alma y cuerpo, Pastora Débora de García, Eclesiastés 12:1, 6-7, Hebreos 11:13, 16, Lucas 12:4-5",
- "lead": "La Pastora Débora de García enseña sobre la desintegración e integración del ser (espíritu, alma y cuerpo) a la luz de la Biblia y llama a vivir consagrados y preparados para la eternidad.",
+ "desc": "El polvo vuelve a la tierra y el espíritu a Dios (Eclesiastés 12). La Pastora Débora de García enseña sobre la muerte, el juicio y la resurrección. Con video, citas y versículos.",
+ "keywords": "Qué pasa cuando morimos según la Biblia: espíritu, alma y cuerpo, La desintegración e integración del cuerpo, Espíritu, alma y cuerpo, Pastora Débora de García, Eclesiastés 12:1, 6-7, Hebreos 11:13, 16, Lucas 12:4-5",
+ "lead": "Eclesiastés dice que el polvo vuelve a la tierra y el espíritu a Dios, que lo dio. La Pastora Débora de García parte de ese versículo para enseñar qué ocurre al morir, por qué la tierra es un lugar de paso y cómo se prepara uno desde ahora.",
  "items": [
   "<b>La desintegración:</b> al morir hay una separación del ser, y por eso importa la relación con Jesucristo.",
   "<b>La Tierra es un lugar de paso:</b> la verdadera ciudadanía es celestial, por lo que hay que enfocarse en las cosas de arriba.",
@@ -84,7 +84,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza concluye con un llamado a entregar la vida integralmente a Dios."
+  "La muerte separa y la resurrección vuelve a unir. Por eso la pastora llamó a entregarse por completo a Dios y a reconciliarse con Él."
  ],
  "patron": "A",
  "momentos": [
@@ -127,6 +127,7 @@
   "Todo lo que el hombre siembre lo va a cosechar. ¿Hay algo que necesitas dejarle al Señor como ofrenda, diciéndole: «Aquí te lo dejo»?"
  ],
  "inicio": 126,
- "seo_title": "La desintegración e integración del cuerpo: prédica, resumen y versículos — Pastora Débora de García",
- "h2_resumen": "Resumen de la prédica «La desintegración e integración del cuerpo»"
+ "seo_title": "Qué pasa cuando morimos según la Biblia: espíritu, alma y cuerpo | La desintegración e integración del cuerpo",
+ "h2_resumen": "Resumen de la prédica «La desintegración e integración del cuerpo»",
+ "h1": "Qué pasa cuando morimos según la Biblia: espíritu, alma y cuerpo"
 }

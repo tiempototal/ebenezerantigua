@@ -8,9 +8,9 @@
  "card_tag": "Caminos",
  "dur": 4769,
  "cat": "ensenanza",
- "desc": "El Pastor Rodrigo Ordóñez enseña sobre los caminos que determinan el destino espiritual y la importancia de revisar si nuestro andar está alineado con la voluntad de Dios. Prédica con video, resumen y versículos (Lucas 3:4-5, Proverbios 14:12, Lucas 9:23). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Camino de muerte, Caminos, Pastor Rodrigo Ordóñez, Lucas 3:4-5, Proverbios 14:12, Lucas 9:23",
- "lead": "El Pastor Rodrigo Ordóñez enseña sobre los caminos que determinan el destino espiritual y la importancia de revisar si nuestro andar está alineado con la voluntad de Dios.",
+ "desc": "Sigue tu corazón, sé feliz, no juzgues: el Pastor Rodrigo Ordóñez contrasta ideas de hoy con la Biblia y explica Proverbios 14:12. Con video, citas y versículos.",
+ "keywords": "«Hay camino que al hombre le parece derecho»: qué significa Proverbios 14:12, Camino de muerte, Caminos, Pastor Rodrigo Ordóñez, Lucas 3:4-5, Proverbios 14:12, Lucas 9:23",
+ "lead": "«Sigue tu corazón» suena bien, hasta que se lee Jeremías 17:9. El Pastor Rodrigo Ordóñez toma varias frases que hoy pasan por verdad, las pone junto a la Biblia y muestra a dónde llevan los caminos que solo parecen derechos.",
  "items": [
   "<b>La preparación del camino:</b> hay que preparar el alma, elevando los valles y rebajando los montes, para que el Señor pueda llegar a ella.",
   "<b>El peligro de las apariencias:</b> hay caminos que parecen derechos pero terminan en muerte.",
@@ -99,7 +99,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza invita a revisar el andar diario y a vivir conforme a lo que somos en Cristo."
+  "Jonás terminó enojado con Dios por una planta. Antes de empecinarse, el pastor sugiere preguntarse con humildad si uno está equivocado."
  ],
  "patron": "B",
  "momentos": [
@@ -142,6 +142,7 @@
   "Antes de pedirle algo a Dios, ¿te preguntas si lo que pides está conforme a su voluntad? ¿Qué le dirías hoy al Señor sobre eso?"
  ],
  "inicio": 130,
- "seo_title": "Camino de muerte: prédica, resumen y versículos — Pastor Rodrigo Ordóñez",
- "h2_resumen": "Resumen de la prédica «Camino de muerte»"
+ "seo_title": "«Hay camino que al hombre le parece derecho»: qué significa Proverbios 14:12 | Camino de muerte",
+ "h2_resumen": "Resumen de la prédica «Camino de muerte»",
+ "h1": "«Hay camino que al hombre le parece derecho»: qué significa Proverbios 14:12"
 }

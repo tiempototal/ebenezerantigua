@@ -8,9 +8,9 @@
  "card_tag": "Conocimiento Verdadero",
  "dur": 4547,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García enseña sobre el conocimiento verdadero, la revelación y el fruto espiritual, con la parábola del sembrador y la de las diez minas. Prédica con video, resumen y versículos (Mateo 13:22-23, Salmo 118, Mateo 27:28-29). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Conocimiento Verdadero IV, Conocimiento Verdadero, Profeta Hugo García, Mateo 13:22-23, Salmo 118, Mateo 27:28-29",
- "lead": "El Profeta Hugo García enseña sobre el conocimiento verdadero, la revelación y el fruto espiritual, con la parábola del sembrador y la de las diez minas.",
+ "desc": "Un siervo guardó su mina en un pañuelo por miedo. El Profeta Hugo García explica Lucas 19 y qué hacer con el conocimiento y los dones que Dios da. Con video, citas y versículos.",
+ "keywords": "La parábola de las diez minas: qué significa Lucas 19:11-27, Conocimiento Verdadero IV, Conocimiento Verdadero, Profeta Hugo García, Mateo 13:22-23, Salmo 118, Mateo 27:28-29",
+ "lead": "Un siervo devolvió su mina intacta, envuelta en un pañuelo, y lo llamaron inútil. El Profeta Hugo García usa esa parábola para preguntar qué hacemos con lo que ya sabemos de Dios, y vuelve al sembrador para mostrar qué ahoga la Palabra.",
  "items": [
   "Ser tierra buena que da fruto al treinta, sesenta o cien por uno (Mateo 13:22-23).",
   "La corona de espinas y la liberación de los pensamientos negativos (Mateo 27:28-29).",
@@ -96,7 +96,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza cierra con un llamado a permanecer en el amor de Dios."
+  "La clave de la noche la dio Jesús en Juan 15: quien guarda sus mandamientos permanece en su amor."
  ],
  "patron": "B",
  "momentos": [
@@ -139,6 +139,7 @@
   "Jesús dice: «Permaneced en mi amor». ¿Qué mandamiento concreto puedes guardar esta semana para permanecer?"
  ],
  "inicio": 75,
- "seo_title": "Conocimiento Verdadero IV: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Conocimiento Verdadero IV»"
+ "seo_title": "La parábola de las diez minas: qué significa Lucas 19:11-27 | Conocimiento Verdadero IV",
+ "h2_resumen": "Resumen de la prédica «Conocimiento Verdadero IV»",
+ "h1": "La parábola de las diez minas: qué significa Lucas 19:11-27"
 }

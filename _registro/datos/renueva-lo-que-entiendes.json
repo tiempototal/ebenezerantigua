@@ -8,9 +8,9 @@
  "card_tag": "Renovar la mente",
  "dur": 4386,
  "cat": "ensenanza",
- "desc": "La Pastora Débora de García enseña la importancia de transformar la mente y el entendimiento por medio de la Palabra de Dios para vivir una vida cristiana plena. Prédica con video, resumen y versículos (Proverbios 23:7, Romanos 12:2, Hebreos 4:12). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Renueva lo que entiendes, Renovar la mente, Pastora Débora de García, Proverbios 23:7, Romanos 12:2, Hebreos 4:12",
- "lead": "La Pastora Débora de García enseña la importancia de transformar la mente y el entendimiento por medio de la Palabra de Dios para vivir una vida cristiana plena.",
+ "desc": "El de niño, el de maldad, el dual, el de avaricia y el prejuiciado: la Pastora Débora de García enseña a renovar el entendimiento con Romanos 12:2. Con video, citas y versículos.",
+ "keywords": "Cinco pensamientos que la Biblia pide corregir, Renueva lo que entiendes, Renovar la mente, Pastora Débora de García, Proverbios 23:7, Romanos 12:2, Hebreos 4:12",
+ "lead": "Naamán casi se queda leproso por imaginar cómo debía sanarlo Dios. Ese es uno de los cinco pensamientos que la Pastora Débora de García propone corregir, después de explicar cómo se renueva la mente con la Palabra.",
  "items": [
   "<b>El poder de la mente:</b> los pensamientos determinan las acciones, por eso hay que cuidar lo que entra a la mente.",
   "La transformación es un proceso continuo, de gloria en gloria y de adentro hacia afuera.",
@@ -139,7 +139,7 @@
   ]
  ],
  "closing": [
-  "Una enseñanza para renovar el entendimiento cada día con la Palabra."
+  "Lo más difícil no es aprender, dice la pastora, es reaprender. Para eso se vuelve cada día a la Palabra."
  ],
  "patron": "C",
  "momentos": [
@@ -182,6 +182,7 @@
   "¿Dónde estás viviendo con doble ánimo? ¿Qué decisión que ya tomaste necesitas sostener con constancia?"
  ],
  "inicio": 201,
- "seo_title": "Renueva lo que entiendes: prédica, resumen y versículos — Pastora Débora de García",
- "h2_resumen": "Resumen de la prédica «Renueva lo que entiendes»"
+ "seo_title": "Cinco pensamientos que la Biblia pide corregir | Renueva lo que entiendes",
+ "h2_resumen": "Resumen de la prédica «Renueva lo que entiendes»",
+ "h1": "Cinco pensamientos que la Biblia pide corregir"
 }

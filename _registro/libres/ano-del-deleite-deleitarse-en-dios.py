@@ -20,25 +20,40 @@ SECCIONES=[
 ('ratson','Deleitarse es decidir','Ratsón',f'''
 <p>El maestro Jimmy Berganza partió de una palabra hebrea, ratsón. Es la decisión voluntaria de hacer lo que agrada a Dios.</p>
 <p>Por eso el deleite no depende del ánimo con que amaneciste. Dios trabaja también con tus deseos, si lo dejas.</p>
-{cita('integral',1502,'el Señor sí nos quiere cerca. Pero no te quiere a la fuerza')}'''),
+<p>Él puede cambiar lo que queremos, pero espera nuestro sí:</p>
+{cita('integral',1502,'el Señor sí nos quiere cerca. Pero no te quiere a la fuerza')}
+<p>Esa decisión se toma en un lugar muy preciso de nuestra vida.</p>'''),
 ('de-adentro','De adentro hacia afuera','De adentro',f'''
+<p>El maestro explicó que somos espíritu, alma y cuerpo, y que el orden importa.</p>
 {dibujo('circulos','El espíritu gobierna, y el alma y el cuerpo lo siguen.')}
 <p>En el espíritu habita la voluntad de Dios. María lo cantó así en Lucas 1:46-47, con el alma y el espíritu alegrándose juntos.</p>
-<p>Cuando el cuerpo manda, el deleite se apaga. En Mateo 26 los discípulos se durmieron: el espíritu estaba dispuesto y la carne era débil.</p>'''),
+<p>Cuando el cuerpo manda, el deleite se apaga. En Mateo 26 los discípulos se durmieron: el espíritu estaba dispuesto y la carne era débil.</p>
+<p>Cuando el espíritu gobierna, el deleite corre en dos direcciones.</p>'''),
 ('los-dos-lados','Dos lados del mismo deleite','Dos lados',f'''
+<p>Solemos pensar en lo que nosotros sentimos al estar con Dios. La Biblia habla también de lo que siente él.</p>
 {dos(('','Tú en él','Salmo 16:11','En su presencia hay plenitud de gozo. El anciano José Carlos Méndez separa deleitarse en lo que Dios es y en lo que Dios da.',''),('','Él en ti','Números 14:8','Si el Señor se deleita de nosotros, nos llevará a la tierra prometida. Así lo lee la pastora Débora de García.',''))}
-{cita('hijo',1531,'Este es el Año del Deleite, pero es el deleite de él. Yo quiero ser su deleite.')}'''),
+<p>Muchos se quedan en el primer lado. La pastora llevó a la iglesia al segundo:</p>
+{cita('hijo',1531,'Este es el Año del Deleite, pero es el deleite de él. Yo quiero ser su deleite.')}
+<p>Si quieres ser su deleite, la siguiente pregunta es inevitable.</p>'''),
 ('que-le-agrada','Qué le agrada a Dios','Qué le agrada',f'''
-<p>La pastora hizo una lista con la Biblia abierta. Marca lo que ya cuidas:</p>
-{lista(('La verdad','Hablar y actuar sin doblez (Salmo 51:6).'),('Un corazón contrito','El que se ve por dentro y lo reconoce.'),('El temor de Dios','Respetarlo cuando nadie te mira.'),('La lealtad','«Yo me deleito en la lealtad» (Oseas 6:6).'),('La obediencia','Con ella un hijo amado se vuelve muy amado, como Daniel.'))}'''),
+<p>La pastora fue buscando la respuesta en la Biblia. Lo primero que encontró fue la verdad: hablar y actuar sin doblez (Salmo 51:6).</p>
+<p>Luego mencionó un corazón contrito, el que se ve por dentro y lo reconoce, y el temor de Dios. Son cosas que nadie más nota y que él sí ve.</p>
+<p>También le agrada la lealtad. En Oseas 6:6 leyó: «Yo me deleito en la lealtad». Donde baja el amor, explicó, se va la lealtad.</p>
+<p>Todo eso se resume en obedecer. Con obediencia, un hijo amado se vuelve muy amado, como Daniel.</p>
+<p>Hacer estas cosas por obligación es posible, y tiene un costo.</p>'''),
 ('sin-deleite','Qué pasa cuando falta','Cuando falta',f'''
+<p>El maestro Jimmy describió a quien sirve sin deleitarse:</p>
 {cita('integral',2392,'puede hacer cosas, pero las va a hacer cargado y cansado: se va a volver religioso')}
 <p>¿Te pasa con el servicio, con la oración, con venir el domingo? Es señal de volver al principio.</p>
-<p>Al revés también funciona. El profeta Hugo García enseña que quien empieza a deleitarse en Dios va dejando el pecado, porque ya encontró algo mejor.</p>'''),
+<p>Al revés también funciona. El profeta Hugo García enseña que quien empieza a deleitarse en Dios va dejando el pecado, porque ya encontró algo mejor.</p>
+<p>Volver al principio se puede en cualquier fecha del año.</p>'''),
 ('para-lo-que-sigue','Para el año que viene','Lo que sigue',f'''
 <p>El lema cambia y el deleite se queda. David lo pidió para todos los días que le faltaran.</p>
+<p>El anciano José Carlos lo tomó de los salmos y lo hizo suyo:</p>
 {cita('delicias',1544,'el resto de mi vida quiero vivirlo en la presencia de Dios')}
-{pasos(('Aparta un rato sin pedir nada','Solo para estar con él.'),('Disfruta lo que te dio','Si te dio un trabajo, deléitate en el trabajo.'),('Pregúntale qué le agrada','Y haz una de esas cosas hoy.'))}'''),
+<p>Para empezar no necesitas esperar a enero. Prueba con esto:</p>
+{pasos(('Aparta un rato sin pedir nada','Solo para estar con él.'),('Disfruta lo que te dio','Si te dio un trabajo, deléitate en el trabajo.'),('Pregúntale qué le agrada','Y haz una de esas cosas hoy.'))}
+<p>Así el Año del Deleite se convierte en una forma de vivir.</p>'''),
 ]
 PREGUNTAS=[('¿Qué es el Año del Deleite?','Es el tema que la iglesia proclamó para 2026. Llama a que Dios se deleite en nosotros y nosotros en él.'),
 ('¿Qué versículo habla de deleitarse en Dios?','El Salmo 16:11 habla de plenitud de gozo en su presencia, y el Salmo 1:1-2 llama bienaventurado al que se deleita en la ley de Jehová.'),

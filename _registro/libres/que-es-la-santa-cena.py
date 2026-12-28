@@ -20,29 +20,43 @@ FUENTES=[
 ]
 SECCIONES=[
 ('el-pan-y-la-copa','Qué significan el pan y la copa','El pan y la copa',f'''
+<p>Jesús dejó dos elementos, y cada uno cuenta una parte de la misma historia. El pan habla de su muerte. La copa habla de su sangre y de la vida nueva que viene después.</p>
 {dos(('pan','El pan','Su cuerpo y su muerte','Al comerlo participamos de la muerte de Jesús. En nosotros no es física: es morir al yo y a los deseos propios, para dar lugar a lo que él espera.','1 Corintios 11:23-24'),
 ('copa','La copa','Su sangre y su resurrección','Al tomarla resucitamos a una vida nueva. El maestro de Doctrina Básica la compara con una prueba de ADN: la sangre de Cristo nos hace familia de Dios.','1 Corintios 11:25-26'))}
-{cita('pacto',4615,'Este es el pan que murió, pero te dio vida a ti. Así que cómelo con toda confianza, porque es mi cuerpo.')}'''),
+<p>Las dos partes van juntas: primero se muere a algo y luego se recibe vida. El profeta Hugo García lo explicó poniéndole voz al Señor:</p>
+{cita('pacto',4615,'Este es el pan que murió, pero te dio vida a ti. Así que cómelo con toda confianza, porque es mi cuerpo.')}
+<p>Para entender por qué un pan puede significar tanto, hay que mirar lo que se hacía antes de Jesús.</p>'''),
 ('del-cordero-a-jesus','Del cordero a Jesús','Del cordero a Jesús',f'''
 <p>En el Antiguo Testamento, el sumo sacerdote ofrecía un cordero sin mancha por los pecados del pueblo. Era una sombra de lo que vendría después.</p>
+<p>Cuando Jesús murió, esa sombra se cumplió. El maestro de Doctrina Básica muestra qué cambió:</p>
 {compara('Antes','Con Jesús',('El sacrificio','Un cordero sin mancha','El Hijo de Dios, una sola vez'),('La ley','Escrita en tablas','Escrita en el corazón y en la mente'),('La salvación','Ligada a una nación','Por gracia, para quien cree'))}
-<p>Ya no hace falta otro sacrificio (Hebreos 10:11-12). La Santa Cena nos recuerda ese, y también que Jesús no se quedó en la tumba.</p>'''),
+<p>Ya no hace falta otro sacrificio (Hebreos 10:11-12). La Santa Cena nos recuerda ese, y también que Jesús no se quedó en la tumba.</p>
+<p>Con ese sacrificio empezó un trato distinto entre Dios y las personas. La Biblia lo llama nuevo pacto.</p>'''),
 ('el-nuevo-pacto','El nuevo pacto','El nuevo pacto',f'''
 <p>El profeta Hugo García lo explica como un contrato que Dios firmó con la sangre de Cristo. Ya estaba anunciado en Jeremías 31:31.</p>
 <p>¿Qué recibe quien entra en él? Perdón de pecados (Mateo 26:28) y un corazón distinto. Dios quita el de piedra y da uno de carne (Ezequiel 36:26).</p>
-{cita('pacto',581,'cada Santa Cena se va instalando el nuevo pacto en su corazón y en su vida.')}'''),
+<p>Un corazón no cambia en un domingo. Por eso el profeta une el pacto con la costumbre de volver a la mesa:</p>
+{cita('pacto',581,'cada Santa Cena se va instalando el nuevo pacto en su corazón y en su vida.')}
+<p>Ese pacto trae perdón, y también abundancia. De eso habla la prédica que sigue.</p>'''),
 ('una-copa-que-rebosa','Una copa que rebosa','Una copa que rebosa',f'''
 <p>El pastor Rodrigo Ordóñez llega a la mesa del Señor por un camino menos conocido: el Salmo 23. Allí se lee: «Mi copa está rebosando».</p>
+<p>Él es quien prepara la mesa y quien llena la copa. De ahí el pastor saca una promesa:</p>
 {cita('copa',583,'la promesa es que la copa nuestra no es una copa de escasez, sino que es una copa rebosante en todos los aspectos.')}
-<p>Después cuenta que José mandó poner su copa de plata en el costal de Benjamín (Génesis 44:1-2). Para el pastor, esa copa era señal de bendición y también de servicio: quien la recibe se queda con su Señor por amor.</p>'''),
+<p>Después cuenta que José mandó poner su copa de plata en el costal de Benjamín (Génesis 44:1-2). Para el pastor, esa copa era señal de bendición y también de servicio: quien la recibe se queda con su Señor por amor.</p>
+<p>Si la copa se recibe por amor, vale la pena llegar a ella con el corazón en orden.</p>'''),
 ('antes-de-tomarla','Cómo prepararte antes de tomarla','Cómo prepararte',f'''
-<p>Estas cuatro cosas las piden los pastores antes de levantar el pan. Márcalas mientras te preparas.</p>
-{lista(('Da gracias','Jesús lo hizo antes de partir el pan (1 Corintios 11:24).'),('Pide perdón','Por las malas actitudes, las malas decisiones y los malos pensamientos.'),('Rompe el orgullo','Si estás peleado con un hermano, ponte a cuentas con Dios también por eso.'),('Decide qué vas a entregar','Un deseo o una pasión que hoy quieras rendirle al Señor. Eso lo sabe cada uno.'))}
-{cita('siete',4247,'cuando usted la tome, tómela con todo su corazón.')}'''),
+<p>Antes de levantar el pan, los pastores guían a la iglesia por un orden sencillo. Lo primero es dar gracias, porque Jesús las dio antes de partirlo (1 Corintios 11:24).</p>
+<p>Después se pide perdón por las malas actitudes, las malas decisiones y los malos pensamientos. Si estás peleado con un hermano, ese es el momento de romper el orgullo y ponerte a cuentas con Dios también por eso.</p>
+<p>Queda una parte que solo tú conoces: qué le vas a entregar al Señor. Puede ser un deseo o una pasión que hoy quieras rendirle.</p>
+<p>Con eso resuelto, el consejo del profeta Hugo es corto:</p>
+{cita('siete',4247,'cuando usted la tome, tómela con todo su corazón.')}
+<p>Quien la toma así empieza a notar cambios en los días que siguen.</p>'''),
 ('que-pasa-despues','Qué cambia después','Qué cambia después',f'''
 <p>La clase de Doctrina Básica habla de una consecuencia: dan ganas de dejar el pecado, de perdonar, de bautizarse y de servir.</p>
 <p>En la última Santa Cena de 2026, el profeta Hugo invitó a pedir algo más: que Dios abra los ojos, como hizo con el ciego de nacimiento (Juan 9).</p>
-{cita('ojos',3400,'Si usted pide eso hoy en la Santa Cena, como va a tomar la genética de Jesús, la reacción va a ser seguirlo.')}'''),
+<p>Ver mejor tiene una consecuencia. El que pide eso termina caminando detrás de Jesús:</p>
+{cita('ojos',3400,'Si usted pide eso hoy en la Santa Cena, como va a tomar la genética de Jesús, la reacción va a ser seguirlo.')}
+<p>Así se completa el recorrido: recordamos lo que él hizo, le entregamos algo nuestro y salimos con ganas de seguirlo.</p>'''),
 ]
 PREGUNTAS=[('¿Quién puede tomar la Santa Cena?','Quien ha aceptado a Cristo como único y suficiente Salvador. Ese es el requisito que se enseña en Doctrina Básica.'),
 ('¿Qué pasa si la tomo sin arrepentirme?','El profeta Hugo García advierte, con 1 Corintios 11:27-29, que tomarla mal puede debilitar a la persona. Si hay pecado, pide arrepentirse primero y después tomarla.'),

@@ -20,24 +20,34 @@ FUENTES=[
 SECCIONES=[
 ('que-es-proclamar','Qué es proclamar','Proclamar',f'''
 <p>Proclamar es decir con la boca lo que Dios ya dijo. El pastor Rodrigo Ordóñez lo enseñó con el Salmo 136, donde se repite que para siempre es su misericordia.</p>
-<p>Lo distingue de la confesión positiva: lo que se proclama viene, dice, y la fe nace de la proclama.</p>'''),
+<p>Lo distingue de la confesión positiva: lo que se proclama viene, dice, y la fe nace de la proclama.</p>
+<p>Proclamar es la mitad del nombre. La otra mitad es la palabra profética.</p>'''),
 ('que-es-profecia','Para qué es la profecía','La profecía',f'''
 <p>1 Corintios 14:3 le da tres propósitos: edificar, exhortar y consolar.</p>
+<p>Las clases de Doctrina Básica lo explican por los dos lados:</p>
 {dos(('','Lo que hace','Anima y confirma','Edifica a la iglesia y le trae consuelo.',''),('','Lo que no hace','Meter miedo','La clase es clara: no se usa para atemorizar a nadie.',''))}
-{cita('activacion',3982,'la profecía es un mensaje de Dios, no el periódico')}'''),
+<p>El profeta Hugo García lo dijo con una comparación fácil de recordar:</p>
+{cita('activacion',3982,'la profecía es un mensaje de Dios, no el periódico')}
+<p>Si es un mensaje de Dios, hay que recibirlo con respeto y también con cuidado.</p>'''),
 ('examinarla','Cómo se examina','Examinarla',f'''
 <p>1 Tesalonicenses 5:20 pide no menospreciar las profecías. La Biblia también permite discernirlas, y el filtro está claro:</p>
 {pasos(('Compárala con la Biblia','Nunca la contradice.'),('Mira qué produce','Consuelo y confirmación.'),('Respeta el orden','Hablan dos o tres, por turnos (1 Corintios 14:29).'))}
+<p>El primer filtro es el más importante, y la clase lo repite:</p>
 {cita('dones',910,'la profecía no debe contradecir la Palabra de Dios, sino estar respaldada por la palabra profética más segura')}
-<p>Esa palabra más segura es la Biblia.</p>'''),
+<p>Esa palabra más segura es la Biblia. Con esas bases se entiende mejor lo que hace la iglesia cada fin de año.</p>'''),
 ('la-de-ebenezer','La Proclama Profética de Ebenezer','La de Ebenezer',f'''
+<p>La Proclama cierra una temporada de preparación. Estos son sus momentos:</p>
 {linea(('Pre Proclama','Un encuentro previo. La fecha se anuncia en nuestras redes.',''),('Cambio de guardia','En diciembre se presentan los servidores del año siguiente.','19 de diciembre de 2026'),('Proclama Profética','El encuentro de fin de año.','31 de diciembre'))}
-<p>El lugar y la hora se publican en <a href="https://t.me/EbenezerAntigua">nuestras redes</a>. También puedes llamar al 4028-7989.</p>'''),
+<p>El lugar y la hora se publican en <a href="https://t.me/EbenezerAntigua">nuestras redes</a>. También puedes llamar al 4028-7989.</p>
+<p>El año también recibe un nombre, y la iglesia camina con él.</p>'''),
 ('temas','El tema del año','El tema del año',f'''
 <p>2026 se proclamó como <a href="../ano-del-deleite-deleitarse-en-dios/">Año del Deleite</a>.</p>
-<p>En el cambio de guardia los servidores de 2027 ya tomaron un lema, Tiempo de Florecer. Salió de la vara de Aarón, que reverdeció en una noche (Números 17:8).</p>'''),
+<p>En el cambio de guardia los servidores de 2027 ya tomaron un lema, Tiempo de Florecer. Salió de la vara de Aarón, que reverdeció en una noche (Números 17:8).</p>
+<p>Con ese ánimo vale la pena llegar preparado.</p>'''),
 ('prepararte','Cómo prepararte','Prepararte',f'''
-{lista(('Ora desde antes','Pídele al Señor oídos para entender.'),('Ponte a cuentas','Cierra el año sin pleitos pendientes.'),('Lleva cuaderno','Vas a querer releer lo que se diga.'),('Invita a tu familia','Cierren el año juntos delante del Señor.'))}'''),
+<p>Ora desde antes y pídele al Señor oídos para entender. Ponte a cuentas con él, y también con quien tengas un pleito pendiente, para cerrar el año en paz.</p>
+<p>Ese día lleva Biblia y cuaderno. Vas a querer releer lo que se diga y compararlo con la Escritura, como vimos arriba.</p>
+<p>Y no vengas solo. Invita a tu familia a cerrar el año delante del Señor.</p>'''),
 ]
 PREGUNTAS=[('¿Cuándo es la Proclama Profética?','El 31 de diciembre. Los detalles se anuncian en las redes de la iglesia.'),
 ('¿Qué es la Pre Proclama Profética?','Es un encuentro previo a la Proclama. La información sale en nuestras redes.'),

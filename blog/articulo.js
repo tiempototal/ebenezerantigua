@@ -1,10 +1,8 @@
-/* Artículos libres del blog: animaciones al entrar en pantalla, listas, pestañas, guías, avisos con fecha y videos */
+/* Artículos libres del blog: animaciones al entrar en pantalla, pestañas, guías, avisos con fecha y videos */
 (function(){var d=document;d.documentElement.classList.add('js');
 function q(s,c){return [].slice.call((c||d).querySelectorAll(s))}
 var rv=q('.rv');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});rv.forEach(function(x){io.observe(x)})}else rv.forEach(function(x){x.classList.add('on')});
-/* listas para marcar */
-q('.prep').forEach(function(p){var ch=q('input',p),n=ch.length;function c(){var k=ch.filter(function(x){return x.checked}).length;p.querySelector('.cnt i').style.width=k/n*100+'%';p.querySelector('.cnt em').textContent=k+' de '+n}ch.forEach(function(x){x.addEventListener('change',c)});c()});
 /* pestañas (y la mano de los cinco ministerios, que usa las mismas) */
 q('.tabs').forEach(function(t){var b=q('[role=tab]',t),p=q('[role=tabpanel]',t),g=t.parentNode.classList.contains('man')?q('g[data-i]',t.parentNode):[];
 function ver(i,f){b.forEach(function(x,k){x.setAttribute('aria-selected',k===i);x.tabIndex=k===i?0:-1;p[k].hidden=k!==i});g.forEach(function(x){x.classList.toggle('on',+x.getAttribute('data-i')===i)});if(f)b[i].focus()}

@@ -13,7 +13,7 @@ AQUI=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(AQUI)+'/';sys.
 import articulo_dibujos as dib
 from revisar import SENALES
 U='https://ebenezerantigua.com/'
-V='2'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
+V='3'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
 MES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 NUM='cero una dos tres cuatro cinco seis siete ocho nueve'.split()
 FOTOS={'Profeta Hugo García':('hugo-azul.jpg','50% 20%'),'Pastor Rodrigo Ordóñez':('rodrigo-hd.jpg','50% 20%'),'Pastora Débora de García':('debora-hd.jpg','50% 12%'),'Anciano José Carlos Méndez':('mendez-hd.jpg','50% 15%'),'Anciano Estuardo Soto':('cruz-hd.jpg','30% 12%')}
@@ -29,7 +29,8 @@ def fecha(s): y,m,d=s.split('-'); return f'{int(d)} de {MES[int(m)-1]} de {y}'
 class Articulo:
     def __init__(s,slug):
         s.slug=slug; s.D={}; s.n=0
-        g={k:getattr(s,k) for k in 'cita dos compara lista pasos escalera versos pestanas mano guia linea libros lampara barras dibujo'.split()}
+        marca=lambda f:lambda *a:'\x01'+f(*a)+'\x02'   # marca cada pieza para revisar el hilo; se quita al armar la página
+        g={k:marca(getattr(s,k)) for k in 'cita dos compara pasos escalera versos pestanas mano guia linea libros lampara barras dibujo'.split()}
         src=open(R+f'_registro/libres/{slug}.py',encoding='utf-8').read()
         m=re.search(r'^FUENTES=(\[.*?^\])',src,re.S|re.M); s.F=eval(m[1])
         for k,sl,_ in s.F: s.D[k]=json.load(open(R+f'_registro/datos/{sl}.json',encoding='utf-8'))
@@ -51,8 +52,6 @@ class Articulo:
     # --- componentes ---
     def dos(s,*it): return '<div class="dos">'+''.join(f'<div class="el rv">{dib.D.get(d,"")}<h3>{h}</h3>'+(f'<p class="es">{e}</p>' if e else '')+f'<p>{t}</p>'+(f'<small>{r}</small>' if r else '')+'</div>' for d,h,e,t,r in it)+'</div>'
     def compara(s,a,b,*fs): return f'<table class="cmp rv"><thead><tr><td></td><th scope="col">{a}</th><th scope="col">{b}</th></tr></thead><tbody>'+''.join(f'<tr><th scope="row">{q}</th><td data-l="{a}">{x}</td><td data-l="{b}">{y}</td></tr>' for q,x,y in fs)+'</tbody></table>'
-    def lista(s,*it):
-        s.n+=1; return '<div class="prep rv"><ol>'+''.join(f'<li><label><input type="checkbox" id="paso-{s.n}-{i}"><span class="ck" aria-hidden="true"></span><span><b>{t}</b>{x}</span></label></li>' for i,(t,x) in enumerate(it,1))+f'</ol><p class="cnt" aria-live="polite"><span><i></i></span><em>0 de {len(it)}</em></p></div>'
     def pasos(s,*it): return '<ol class="pas">'+''.join(f'<li><b>{t}</b>{x}</li>' for t,x in it)+'</ol>'
     def escalera(s,*it): n=len(it); return '<ol class="esc rv">'+''.join(f'<li{" class=top" if i==1 else ""} style="--i:{n-i+1};--n:{n}"><b>{t}</b>{x}</li>' for i,(t,x) in enumerate(it,1))+'</ol>'
     def versos(s,*it):
@@ -87,7 +86,12 @@ class Articulo:
     def cuerpo(s):
         g=s.g; S=g['SECCIONES']; FAQ=g['PREGUNTAS']
         toc=''.join(f'<li><a href="#{i}">{c}</a></li>' for i,_,c,_ in S)+'<li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#predicas">Prédicas usadas</a></li>'
-        secs=''.join(f'<section id="{i}"><h2>{h}</h2>{b.strip()}</section>' for i,h,_,b in S)
+        s.hilo=[]
+        for i,_,_,b in S:
+            if b.strip().startswith('\x01'): s.hilo.append(f'HILO {i}: la sección abre con una pieza, falta un párrafo antes')
+            if re.search('\x02\\s*\x01',b): s.hilo.append(f'HILO {i}: dos piezas seguidas sin texto entre ellas')
+            if b.strip().endswith('\x02'): s.hilo.append(f'HILO {i}: la sección termina en una pieza, falta el enlace con lo que sigue')
+        secs=''.join(f'<section id="{i}"><h2>{h}</h2>{re.sub('[\x01\x02]','',b).strip()}</section>' for i,h,_,b in S)
         faq=''.join(f'<details{" open" if n==0 else ""}><summary>{q}</summary><p>{a}</p></details>' for n,(q,a) in enumerate(FAQ))
         fu=''.join(f'<li><a href="../../{s.ruta(k)}"><b>{E_(s.tit(k))}</b><span>{s.quien(k)} · {fecha(s.D[k]["date"])}</span><em>{ap}</em></a></li>' for k,_,ap in s.F)
         av=''
@@ -112,7 +116,7 @@ class Articulo:
         os.makedirs(R+f'blog/{s.slug}',exist_ok=True); open(R+f'blog/{s.slug}/index.html','w',encoding='utf-8').write(t)
         s.avisos(b,W)
     def avisos(s,b,W):
-        g=s.g; av=[]
+        g=s.g; av=list(s.hilo)
         propio=re.sub(r'<blockquote>.*?</blockquote>|<p class="tx">.*?</p>|<ol class="fu">.*?</ol>|<svg.*?</svg>','',b,flags=re.S)
         pp=[plano(x) for x in re.split(r'</?(?:p|li|td|th|h2|h3|summary|b|section|span)\b[^>]*>',propio)]; pp=[x for x in pp if x]+[g['DESC']]
         for x in pp:

@@ -13,7 +13,7 @@ AQUI=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(AQUI)+'/';sys.
 import articulo_dibujos as dib
 from revisar import SENALES
 U='https://ebenezerantigua.com/'
-V='1'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
+V='2'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
 MES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 NUM='cero una dos tres cuatro cinco seis siete ocho nueve'.split()
 FOTOS={'Profeta Hugo García':('hugo-azul.jpg','50% 20%'),'Pastor Rodrigo Ordóñez':('rodrigo-hd.jpg','50% 20%'),'Pastora Débora de García':('debora-hd.jpg','50% 12%'),'Anciano José Carlos Méndez':('mendez-hd.jpg','50% 15%'),'Anciano Estuardo Soto':('cruz-hd.jpg','30% 12%')}

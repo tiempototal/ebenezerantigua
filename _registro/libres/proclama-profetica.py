@@ -1,0 +1,45 @@
+TITULO='Qué es la Proclama Profética'
+SECCION='Eventos'
+CLAVE='proclama profética'
+PUBLICADO='2026-11-17'
+MODIFICADO='2026-12-28'
+FOTO='fotos/g/iglesia-cristiana-antigua-guatemala-adoracion-108.jpg'
+POS='50% 35%'
+ALT='Una joven canta con micrófono y el brazo extendido en la alabanza'
+DESC='Qué es una proclama profética según la Biblia y cuándo es la Proclama Profética de Ebenezer Antigua: encuentro de fin de año, 31 de diciembre.'
+AVISO='31dic'
+SIGUE=['horarios-de-culto-antigua-guatemala/','blog/la-venida-del-senor/','blog/ano-del-deleite-deleitarse-en-dios/','ensenanzas/']
+LEAD='Es el encuentro con que Ministerios Ebenezer cierra el año, cada 31 de diciembre. Aquí ves qué es proclamar, qué dice la Biblia de la profecía y cómo llegar preparado.'
+FUENTES=[
+('dones','los-dones-del-espiritu-santo-parte-2-sanidades-milagros-profecia-discernimiento-y-lenguas','Cómo se usa el don de profecía'),
+('activacion','activacion-profetica','Edificar, exhortar y consolar'),
+('cobertura','la-cobertura-parte-1-los-cinco-ministerios-de-efesios-4-11','Profeta, don y unción profética'),
+('jeremias','operacion-jeremias','Proclamar la misericordia, Salmo 136'),
+('guardia','cambio-de-guardia','Los que sirven en la proclama'),
+]
+SECCIONES=[
+('que-es-proclamar','Qué es proclamar','Proclamar',f'''
+<p>Proclamar es decir con la boca lo que Dios ya dijo. El pastor Rodrigo Ordóñez lo enseñó con el Salmo 136, donde se repite que para siempre es su misericordia.</p>
+<p>Lo distingue de la confesión positiva: lo que se proclama viene, dice, y la fe nace de la proclama.</p>'''),
+('que-es-profecia','Para qué es la profecía','La profecía',f'''
+<p>1 Corintios 14:3 le da tres propósitos: edificar, exhortar y consolar.</p>
+{dos(('','Lo que hace','Anima y confirma','Edifica a la iglesia y le trae consuelo.',''),('','Lo que no hace','Meter miedo','La clase es clara: no se usa para atemorizar a nadie.',''))}
+{cita('activacion',3982,'la profecía es un mensaje de Dios, no el periódico')}'''),
+('examinarla','Cómo se examina','Examinarla',f'''
+<p>1 Tesalonicenses 5:20 pide no menospreciar las profecías. La Biblia también permite discernirlas, y el filtro está claro:</p>
+{pasos(('Compárala con la Biblia','Nunca la contradice.'),('Mira qué produce','Consuelo y confirmación.'),('Respeta el orden','Hablan dos o tres, por turnos (1 Corintios 14:29).'))}
+{cita('dones',910,'la profecía no debe contradecir la Palabra de Dios, sino estar respaldada por la palabra profética más segura')}
+<p>Esa palabra más segura es la Biblia.</p>'''),
+('la-de-ebenezer','La Proclama Profética de Ebenezer','La de Ebenezer',f'''
+{linea(('Pre Proclama','Un encuentro previo. La fecha se anuncia en nuestras redes.',''),('Cambio de guardia','En diciembre se presentan los servidores del año siguiente.','19 de diciembre de 2026'),('Proclama Profética','El encuentro de fin de año.','31 de diciembre'))}
+<p>El lugar y la hora se publican en <a href="https://t.me/EbenezerAntigua">nuestras redes</a>. También puedes llamar al 4028-7989.</p>'''),
+('temas','El tema del año','El tema del año',f'''
+<p>2026 se proclamó como <a href="../ano-del-deleite-deleitarse-en-dios/">Año del Deleite</a>.</p>
+<p>En el cambio de guardia los servidores de 2027 ya tomaron un lema, Tiempo de Florecer. Salió de la vara de Aarón, que reverdeció en una noche (Números 17:8).</p>'''),
+('prepararte','Cómo prepararte','Prepararte',f'''
+{lista(('Ora desde antes','Pídele al Señor oídos para entender.'),('Ponte a cuentas','Cierra el año sin pleitos pendientes.'),('Lleva cuaderno','Vas a querer releer lo que se diga.'),('Invita a tu familia','Cierren el año juntos delante del Señor.'))}'''),
+]
+PREGUNTAS=[('¿Cuándo es la Proclama Profética?','El 31 de diciembre. Los detalles se anuncian en las redes de la iglesia.'),
+('¿Qué es la Pre Proclama Profética?','Es un encuentro previo a la Proclama. La información sale en nuestras redes.'),
+('¿El que profetiza es profeta?','No siempre. La clase distingue el ministerio profético, el don y la unción profética.'),
+('¿Puedo ir si es mi primera vez?','Sí. Si tienes dudas, llama al 4028-7989 y te orientamos.')]

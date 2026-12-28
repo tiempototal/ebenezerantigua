@@ -1,0 +1,45 @@
+TITULO='Año del Deleite 2026: qué significa deleitarse en Dios'
+SECCION='Tema del año'
+CLAVE='deleitarse en Dios'
+PUBLICADO='2026-11-17'
+MODIFICADO='2026-12-28'
+FOTO='fotos/g/iglesia-cristiana-antigua-guatemala-adoracion-109.jpg'
+POS='45% 40%'
+ALT='Una joven alaba con un pandero en alto y otros aplauden'
+DESC='Qué significa deleitarse en Dios en el Año del Deleite 2026: la palabra hebrea ratsón, cinco cosas que alegran su corazón y cómo vivirlo cada día.'
+AVISO=None
+SIGUE=['blog/la-vid-verdadera-juan-15/','blog/como-orar/','blog/versiculos-de-animo/','ensenanzas/']
+LEAD='2026 fue para nuestra iglesia el Año del Deleite. Nos dejó una pregunta: ¿tu vida le agrada a Dios, y te agrada a ti estar con él?'
+FUENTES=[
+('integral','el-deleite-integral','Ratsón: deleite en espíritu, alma y cuerpo'),
+('hijo','hijo-muy-amado','Lo que deleita el corazón de Dios'),
+('delicias','delicias-para-siempre','Salmo 16:11, gozo en su presencia'),
+('esforzar','esforzar-iii','El que se deleita deja el pecado'),
+]
+SECCIONES=[
+('ratson','Deleitarse es decidir','Ratsón',f'''
+<p>El maestro Jimmy Berganza partió de una palabra hebrea, ratsón. Es la decisión voluntaria de hacer lo que agrada a Dios.</p>
+<p>Por eso el deleite no depende del ánimo con que amaneciste. Dios trabaja también con tus deseos, si lo dejas.</p>
+{cita('integral',1502,'el Señor sí nos quiere cerca. Pero no te quiere a la fuerza')}'''),
+('de-adentro','De adentro hacia afuera','De adentro',f'''
+{dibujo('circulos','El espíritu gobierna, y el alma y el cuerpo lo siguen.')}
+<p>En el espíritu habita la voluntad de Dios. María lo cantó así en Lucas 1:46-47, con el alma y el espíritu alegrándose juntos.</p>
+<p>Cuando el cuerpo manda, el deleite se apaga. En Mateo 26 los discípulos se durmieron: el espíritu estaba dispuesto y la carne era débil.</p>'''),
+('los-dos-lados','Dos lados del mismo deleite','Dos lados',f'''
+{dos(('','Tú en él','Salmo 16:11','En su presencia hay plenitud de gozo. El anciano José Carlos Méndez separa deleitarse en lo que Dios es y en lo que Dios da.',''),('','Él en ti','Números 14:8','Si el Señor se deleita de nosotros, nos llevará a la tierra prometida. Así lo lee la pastora Débora de García.',''))}
+{cita('hijo',1531,'Este es el Año del Deleite, pero es el deleite de él. Yo quiero ser su deleite.')}'''),
+('que-le-agrada','Qué le agrada a Dios','Qué le agrada',f'''
+<p>La pastora hizo una lista con la Biblia abierta. Marca lo que ya cuidas:</p>
+{lista(('La verdad','Hablar y actuar sin doblez (Salmo 51:6).'),('Un corazón contrito','El que se ve por dentro y lo reconoce.'),('El temor de Dios','Respetarlo cuando nadie te mira.'),('La lealtad','«Yo me deleito en la lealtad» (Oseas 6:6).'),('La obediencia','Con ella un hijo amado se vuelve muy amado, como Daniel.'))}'''),
+('sin-deleite','Qué pasa cuando falta','Cuando falta',f'''
+{cita('integral',2392,'puede hacer cosas, pero las va a hacer cargado y cansado: se va a volver religioso')}
+<p>¿Te pasa con el servicio, con la oración, con venir el domingo? Es señal de volver al principio.</p>
+<p>Al revés también funciona. El profeta Hugo García enseña que quien empieza a deleitarse en Dios va dejando el pecado, porque ya encontró algo mejor.</p>'''),
+('para-lo-que-sigue','Para el año que viene','Lo que sigue',f'''
+<p>El lema cambia y el deleite se queda. David lo pidió para todos los días que le faltaran.</p>
+{cita('delicias',1544,'el resto de mi vida quiero vivirlo en la presencia de Dios')}
+{pasos(('Aparta un rato sin pedir nada','Solo para estar con él.'),('Disfruta lo que te dio','Si te dio un trabajo, deléitate en el trabajo.'),('Pregúntale qué le agrada','Y haz una de esas cosas hoy.'))}'''),
+]
+PREGUNTAS=[('¿Qué es el Año del Deleite?','Es el tema que la iglesia proclamó para 2026. Llama a que Dios se deleite en nosotros y nosotros en él.'),
+('¿Qué versículo habla de deleitarse en Dios?','El Salmo 16:11 habla de plenitud de gozo en su presencia, y el Salmo 1:1-2 llama bienaventurado al que se deleita en la ley de Jehová.'),
+('¿Y si todavía no soy cristiano?','El maestro Jimmy Berganza lo dice claro: para ti, el Año del Deleite es que Dios te quiere salvar.')]

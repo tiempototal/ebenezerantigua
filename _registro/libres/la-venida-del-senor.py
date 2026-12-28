@@ -1,0 +1,46 @@
+TITULO='La venida del Señor: qué dice la Biblia'
+SECCION='Estudio bíblico'
+CLAVE='la venida del Señor'
+PUBLICADO='2026-11-17'
+MODIFICADO='2026-12-28'
+FOTO='fotos/g/iglesia-cristiana-antigua-guatemala-adoracion-021.jpg'
+POS='45% 35%'
+ALT='Un hombre mayor levanta las dos manos durante la adoración'
+DESC='La venida del Señor según la Biblia: la venida secreta y la pública, qué promete Jesús, qué hacer mientras esperas y los pasajes para estudiarla.'
+AVISO=None
+SIGUE=['blog/tiempos-dificiles-segun-la-biblia/','blog/que-es-la-santidad/','blog/el-engano-segun-la-biblia/','ensenanzas/']
+LEAD='Jesús dijo que se iba a preparar morada y que volvería. En nuestra iglesia esa promesa se enseña con esperanza, y también con tareas para hoy.'
+FUENTES=[
+('esperanza','la-esperanza-de-su-venida','Esperar de manera activa, Tito 2:13'),
+('temi','lo-que-temi','La venida secreta y la pública'),
+('practicar','practicando-lo-de-dios','Que nadie te quite la esperanza'),
+('servir','discipulado-de-servidores-adorar-y-servir','Servir mientras se espera'),
+]
+SECCIONES=[
+('la-promesa','La promesa','La promesa',f'''
+<p>El anciano José Carlos Méndez recordó las palabras que Jesús dejó a sus discípulos. De ahí sale la esperanza cristiana.</p>
+{cita('esperanza',384,'Yo me voy, pero les voy a preparar morada y voy a volver por ustedes')}
+<p>El profeta Hugo García la cuenta como una escena. El Hijo está sentado a la par del Padre y solo espera que le diga: «Anda por ellos».</p>'''),
+('dos-momentos','Dos momentos distintos','Dos momentos',f'''
+<p>La pastora Débora de García explica que la Biblia habla de una venida secreta y de una pública.</p>
+{linea(('La venida secreta','El Señor recibe en las nubes a su iglesia escogida, con la que se va a casar.','1 Tesalonicenses 4:15-17'),('La venida pública','Todo ojo lo verá, y sus pies se posarán sobre el monte de los Olivos.','Apocalipsis 1:7 y Zacarías 14:3-5'))}
+<p>Para entenderlo bien, dice, hay que juntar los pasajes. La Biblia se suma y no se resta (Salmo 119:160).</p>
+{cita('temi',1877,'La primera es la venida secreta de nuestro Señor Jesucristo a recibir en las nubes a aquella con la que se va a casar')}'''),
+('cuando','¿Cuándo será?','Cuándo será',f'''
+<p>Nadie en estas enseñanzas da una fecha. La pastora cita Deuteronomio 29:29: los secretos son de Dios.</p>
+<p>Lo que sí tenemos es su palabra de que viene pronto (Apocalipsis 3:11). Al que ya se cansó de esperar, el profeta Hugo le responde con humor:</p>
+{cita('practicar',399,'No, no desempaque, porque mi Dios no es mentiroso.')}'''),
+('esperar-activo','Esperar también es hacer','Cómo esperar',f'''
+<p>El anciano José Carlos describe la esperanza como algo activo, que se vive con deleite y sin amargura. Hebreos 10 le da forma:</p>
+{lista(('Mantente firme','Sin vacilar en lo que crees (Hebreos 10:23).'),('Anima a alguien','Estimúlalo al amor y a las buenas obras.'),('Sigue congregándote','Hebreos 10:25 lo pide más todavía al ver que el día se acerca.'),('Cuida tu santidad','Sin ella nadie verá al Señor (Hebreos 12:14).'),('Haz las paces','El mismo versículo pide paz con todos.'))}'''),
+('si-ves-noticias','Cuando las noticias asustan','Si te asustas',f'''
+<p>Quien mira solo el mundo ve que «va en picada». El anciano propone mirar otra fuente.</p>
+{cita('esperanza',1616,'si yo creo a lo que leo en la palabra, yo voy a tener esperanza')}
+<p>Isaías 40:31 habla de los que esperan en el Señor: recobran fuerzas como las águilas. Esa fuerza alcanza para el lunes.</p>'''),
+('como-te-encuentre','Una pregunta para esta noche','Cómo te encontrará',f'''
+{cita('temi',4407,'¿Qué es lo último que te va a encontrar haciendo cuando se encuentre contigo?')}
+<p>En el discipulado se dijo algo parecido de los que sirven. Los siervos se enteran primero de lo que el Señor va a hacer, porque él les da revelación.</p>'''),
+]
+PREGUNTAS=[('¿Qué es la venida secreta?','Es cuando Cristo recibe en las nubes a su iglesia escogida. La enseñanza la toma de 1 Tesalonicenses 4:15-17.'),
+('¿Debo tener miedo de la venida del Señor?','Las prédicas la presentan como esperanza para el que cree. Romanos 5:5 dice que la esperanza no desilusiona.'),
+('¿Qué versículos hablan de la venida del Señor?','Tito 2:13, Apocalipsis 3:11, Hebreos 10:37, 1 Tesalonicenses 1:10 y 4:15-17. Son los que usaron nuestros maestros.')]

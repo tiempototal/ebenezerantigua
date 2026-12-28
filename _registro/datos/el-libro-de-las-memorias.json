@@ -8,11 +8,11 @@
  "card_tag": "Honra",
  "dur": 4825,
  "cat": "ensenanza",
- "desc": "El profeta Hugo García enseña que Dios abre el libro de las memorias y recuerda lo bueno de sus hijos para honrarlos. Prédica con video, resumen y versículos (Ester 6:1-11, 2 Samuel 9:1-13, 2 Reyes 4:8-17). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "seo_title": "El Libro de las Memorias: prédica, resumen y versículos — Profeta Hugo García",
+ "desc": "Nadie premió a Mardoqueo hasta que el rey no pudo dormir y pidió las crónicas. El Profeta Hugo García enseña que Dios tampoco olvida, con Mefiboset, la sunamita y Cornelio. Con video.",
+ "seo_title": "El libro de las memorias en la Biblia: Dios recuerda lo que hiciste | El Libro de las Memorias",
  "h2_resumen": "Resumen de la prédica «El Libro de las Memorias»",
- "keywords": "El Libro de las Memorias, Honra, Profeta Hugo García, Ester 6:1-11, 2 Samuel 9:1-13, 2 Reyes 4:8-17",
- "lead": "El profeta Hugo García enseña que Dios abre el libro de las memorias y recuerda lo bueno de sus hijos para honrarlos. Lo muestra con Mardoqueo, con Mefiboset, con la sunamita que recibió a Eliseo y con la oración de Cornelio.",
+ "keywords": "El libro de las memorias en la Biblia: Dios recuerda lo que hiciste, El Libro de las Memorias, Honra, Profeta Hugo García, Ester 6:1-11, 2 Samuel 9:1-13, 2 Reyes 4:8-17",
+ "lead": "Una noche el rey no podía dormir, pidió que le leyeran las crónicas y descubrió que a Mardoqueo nunca lo habían premiado. El Profeta Hugo García enseña que Dios también abre su libro de las memorias y honra lo que otros olvidaron.",
  "items": [
   "<b>Dios recuerda:</b> aunque nadie lo haya reconocido, él no olvida lo que se hizo para su obra.",
   "<b>La honra viene de Dios:</b> a Mardoqueo le dio cobertura, fuerza y santidad.",
@@ -90,7 +90,7 @@
   ]
  ],
  "closing": [
-  "Termina llamando a pasar a quienes quieren dejar el menosprecio y arrepentirse, y ora por sus familias, casas, trabajos y bienes."
+  "El profeta llama a pasar a quienes quieren dejar el menosprecio y arrepentirse, y ora por sus familias, casas, trabajos y bienes."
  ],
  "patron": "B",
  "momentos": [
@@ -132,5 +132,6 @@
   "Enseña que a veces nosotros mismos nos menospreciamos. ¿Qué idea sobre ti necesitas cambiar para sentarte a la mesa sin vergüenza?",
   "Pide cambiar el ambiente de la casa. ¿Qué puedes hacer esta semana para que en tu hogar haya paz?"
  ],
- "inicio": 336
+ "inicio": 336,
+ "h1": "El libro de las memorias en la Biblia: Dios recuerda lo que hiciste"
 }

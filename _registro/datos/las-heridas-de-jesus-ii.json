@@ -8,9 +8,9 @@
  "tag": "Heridas de Jesús",
  "card_tag": "Heridas",
  "dur": 4669,
- "desc": "El Profeta Hugo García desarrolla en «Las heridas de Jesús II» temas sobre la vida espiritual: la santidad, el cambio de mentalidad y la obediencia, con la Santa Cena y el nuevo pacto al final de la reunión. Prédica con video, resumen y versículos (Lucas 22:43-46, Gálatas 3:13-14, Romanos 15:28-29). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "heridas de Jesús, corona de espinas, mente de Cristo, Santa Cena, Hugo García",
- "lead": "El Profeta Hugo García desarrolla en «Las heridas de Jesús II» temas sobre la vida espiritual: la santidad, el cambio de mentalidad y la obediencia, con la Santa Cena y el nuevo pacto al final de la reunión.",
+ "desc": "La corona de espinas habla del juicio sobre los malos pensamientos. El Profeta Hugo García lo explica con Mateo 27, Isaías 55 y Gálatas 3:13, y enseña qué es tener la mente de Cristo. Con video.",
+ "keywords": "La corona de espinas de Jesús: su significado, heridas de Jesús, corona de espinas, mente de Cristo, Santa Cena, Hugo García",
+ "lead": "La corona de espinas fue puesta en la cabeza de Jesús, donde nacen los pensamientos. El Profeta Hugo García enseña que ahí llevó el juicio sobre lo malo que pensamos, y que en la cruz cambió las maldiciones en bendiciones.",
  "items": [
   "<b>Dios necesita “receptores”:</b> corazones dispuestos; estar en la iglesia no garantiza la bendición si no hay obediencia y rechazo del pecado.",
   "<b>Todo espíritu de menosprecio será quitado:</b> los oyentes valen la sangre del Señor Jesucristo y deben cambiar su carácter, su ira y su contienda.",
@@ -35,7 +35,7 @@
    "La Santa Cena y la actitud",
    [
     "El predicador cuestiona cómo la congregación puede perderse los milagros que Dios desea hacer a través de la Santa Cena si no se tiene una vida que agrade a Dios. Enfatiza que Dios necesita “receptores”, corazones dispuestos, para derramar su bendición.",
-    "Advierte que estar en la iglesia no garantiza la bendición si no hay obediencia y rechazo del pecado (iniquidad, fornicación, adulterio), y menciona que algunas personas prefieren quedarse en la “gran tribulación” por necedades, negligencias o deseos de competencia antes que arreglar su vida."
+    "Estar en la iglesia no garantiza la bendición si no hay obediencia y rechazo del pecado (iniquidad, fornicación, adulterio), y menciona que algunas personas prefieren quedarse en la “gran tribulación” por necedades, negligencias o deseos de competencia antes que arreglar su vida."
    ]
   ],
   [
@@ -116,8 +116,7 @@
   ]
  ],
  "closing": [
-  "En los últimos minutos, el predicador guía a la congregación al arrepentimiento antes de tomar el pan y el vino, y describe el vino como el símbolo de un “pacto nuevo” con mejores promesas, enfocado en misericordia, gracia, amor y gozo. Organiza la ministración de la Santa Cena para quienes no participaron el domingo.",
-  "Sigue un tiempo de adoración y acción de gracias, y concluye con una oración final bendiciendo a la iglesia y a las familias, pidiendo que toda maldición sea cambiada en bendición y que el Señor proteja a los creyentes en sus desplazamientos diarios y guarde sus mentes y corazones."
+  "Antes del pan y del vino el profeta guía a la iglesia al arrepentimiento. El vino es símbolo del pacto nuevo, con mejores promesas: misericordia, gracia, amor y gozo."
  ],
  "patron": "B",
  "momentos": [
@@ -161,6 +160,7 @@
  ],
  "inicio": 497,
  "cat": "ensenanza",
- "seo_title": "Las heridas de Jesús II: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Las heridas de Jesús II»"
+ "seo_title": "La corona de espinas de Jesús: su significado | Las heridas de Jesús II",
+ "h2_resumen": "Resumen de la prédica «Las heridas de Jesús II»",
+ "h1": "La corona de espinas de Jesús: su significado"
 }

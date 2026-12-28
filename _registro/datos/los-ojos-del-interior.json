@@ -8,14 +8,14 @@
  "tag": "Vida interior",
  "card_tag": "Vida interior",
  "dur": 4546,
- "desc": "El Anciano Estuardo Soto enseña sobre «Los ojos del interior»: enfocarnos en el corazón y la vida interior en lugar de solo las apariencias externas, bajo el principio de que Dios escudriña la mente y el corazón. Prédica con video, resumen y versículos (Eclesiastés 3:7, Joel 2:13, Apocalipsis 4:8). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "ojos del interior, rasgar el corazón, siete iglesias, Apocalipsis, Estuardo Soto",
- "lead": "El Anciano Estuardo Soto enseña sobre «Los ojos del interior»: enfocarnos en el corazón y la vida interior en lugar de solo las apariencias externas, bajo el principio de que Dios escudriña la mente y el corazón.",
+ "desc": "Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea. El Anciano Estuardo Soto usa las siete cartas como espejo para mirar el corazón y no la apariencia. Con video.",
+ "keywords": "Las siete iglesias del Apocalipsis: qué dice cada carta, ojos del interior, rasgar el corazón, siete iglesias, Apocalipsis, Estuardo Soto",
+ "lead": "Los seres vivientes de Apocalipsis 4 tienen ojos por dentro. El Anciano Estuardo Soto pide mirarse así, hacia adentro, y usa las cartas a las siete iglesias como espejo.",
  "items": [
-  "<b>El tiempo de rasgar el corazón:</b> Dios no pide rasgar los vestidos, sino el corazón (Eclesiastés 3:7; Joel 2:13).",
-  "<b>Los ojos del interior:</b> la figura de los seres vivientes de Apocalipsis 4:8 ilustra la necesidad de mirar nuestra propia condición espiritual.",
-  "<b>Las siete iglesias como espejo:</b> Éfeso, Esmirna, Pérgamo, Tiatira, Sardis, Filadelfia y Laodicea para examinarse a sí mismos.",
-  "<b>Llamado final</b> a la sinceridad y la transparencia delante de Dios, entregándole el corazón para ser transformados."
+  "<b><b>Rasgar el corazón:</b></b> eso pide Dios, más que los vestidos (Joel 2:13).",
+  "<b><b>Ojos por dentro:</b></b> los seres vivientes de Apocalipsis 4:8 enseñan a mirar la propia condición.",
+  "<b><b>Siete iglesias, un espejo:</b></b> cada carta muestra algo que revisar.",
+  "<b><b>Sinceridad:</b></b> entregarle a Dios el corazón para ser transformados."
  ],
  "chips": [
   "Eclesiastés 3:7",
@@ -27,28 +27,28 @@
  ],
  "sections": [
   [
-   "El tiempo de rasgar el corazón",
+   "Un tiempo para rasgar el corazón",
    [
-    "Basado en Eclesiastés 3:7 y Joel 2:13, el predicador explica que no debemos limitarnos a rasgar las vestiduras, una señal externa, sino que el Señor nos llama a rasgar el corazón para abrirnos ante Él. Sobre Eclesiastés 3:7 explica que rasgar es romper algo sin violencia."
+    "Eclesiastés 3:7 habla de un tiempo de rasgar, que es romper algo sin violencia. Rasgarse los vestidos era una señal por fuera; en Joel 2:13 el Señor pide que se rasgue el corazón."
    ]
   ],
   [
    "Los ojos del interior",
    [
-    "Con Apocalipsis 4:8 usa la figura de los seres vivientes, que tienen ojos por dentro, para ilustrar la necesidad de ver nuestra propia condición espiritual y permitir que Dios trabaje en nuestras profundidades. Con Efesios 4:18 advierte sobre el peligro de perder el entendimiento espiritual por un corazón endurecido."
+    "Los seres vivientes de Apocalipsis 4:8 tienen ojos por dentro. Así hace falta ver la propia condición y dejar que Dios trabaje en lo profundo. Cuando el corazón se endurece se pierde el entendimiento (Efesios 4:18)."
    ]
   ],
   [
-   "Las siete iglesias del Apocalipsis como espejo",
+   "Las siete iglesias del Apocalipsis",
    [
-    "Analiza las cartas a las siete iglesias para que los creyentes se examinen a sí mismos:",
-    "<b>Éfeso:</b> el llamado a no dejar el primer amor (Apocalipsis 2:2-4).",
-    "<b>Esmirna:</b> la fidelidad en medio de la prueba y la tribulación.",
-    "<b>Pérgamo:</b> el rechazo a las falsas doctrinas.",
-    "<b>Tiatira:</b> la advertencia contra la inmoralidad.",
-    "<b>Sardis:</b> la crítica a la apariencia de estar vivos cuando espiritualmente se está muerto (Apocalipsis 3:1).",
-    "<b>Filadelfia:</b> retener firmemente lo que tenemos para que nadie tome nuestra corona.",
-    "<b>Laodicea:</b> el peligro de la tibieza espiritual y la necesidad de arrepentimiento (Apocalipsis 3:15)."
+    "Cada carta sirve para examinarse:",
+    "<b>Éfeso:</b> no dejar el primer amor (Apocalipsis 2:2-4).",
+    "<b>Esmirna:</b> ser fiel en medio de la prueba.",
+    "<b>Pérgamo:</b> rechazar las falsas doctrinas.",
+    "<b>Tiatira:</b> cuidarse de la inmoralidad.",
+    "<b>Sardis:</b> parecer vivo y estar muerto (Apocalipsis 3:1).",
+    "<b>Filadelfia:</b> retener lo que se tiene para que nadie tome la corona.",
+    "<b>Laodicea:</b> salir de la tibieza y arrepentirse (Apocalipsis 3:15)."
    ]
   ]
  ],
@@ -95,7 +95,7 @@
   ]
  ],
  "closing": [
-  "El mensaje culmina con un llamado a la sinceridad y la transparencia delante de Dios, instando a los oyentes a entregarle sus corazones para ser transformados."
+  "El Señor está tocando a la puerta. El anciano invita a abrirle con sinceridad y entregarle el corazón."
  ],
  "patron": "A",
  "momentos": [
@@ -139,6 +139,7 @@
  ],
  "inicio": 463,
  "cat": "ensenanza",
- "seo_title": "Los ojos del interior: prédica, resumen y versículos — Anciano Estuardo Soto",
- "h2_resumen": "Resumen de la prédica «Los ojos del interior»"
+ "seo_title": "Las siete iglesias del Apocalipsis: qué dice cada carta | Los ojos del interior",
+ "h2_resumen": "Resumen de la prédica «Los ojos del interior»",
+ "h1": "Las siete iglesias del Apocalipsis: qué dice cada carta"
 }

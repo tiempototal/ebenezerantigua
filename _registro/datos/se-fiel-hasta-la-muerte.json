@@ -8,9 +8,9 @@
  "card_tag": "Fidelidad",
  "dur": 4414,
  "cat": "ensenanza",
- "desc": "El Anciano Estuardo Soto desarrolla un mensaje sobre la fidelidad en la vida del creyente, que va mucho más allá de la fidelidad de pareja. Prédica con video, resumen y versículos (2 Crónicas 26:18, 2 Crónicas 28:19, 1 Timoteo 5:8). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Sé fiel hasta la muerte, Fidelidad, Anciano Estuardo Soto, 2 Crónicas 26:18, 2 Crónicas 28:19, 1 Timoteo 5:8",
- "lead": "El Anciano Estuardo Soto desarrolla un mensaje sobre la fidelidad en la vida del creyente, que va mucho más allá de la fidelidad de pareja.",
+ "desc": "La fidelidad va más allá de la pareja: límites, hermanos y lo poco de cada día. El Anciano Estuardo Soto explica Apocalipsis 2:10 con las historias de Uzías y Acaz. Con video.",
+ "keywords": "«Sé fiel hasta la muerte»: qué significa Apocalipsis 2:10, Sé fiel hasta la muerte, Fidelidad, Anciano Estuardo Soto, 2 Crónicas 26:18, 2 Crónicas 28:19, 1 Timoteo 5:8",
+ "lead": "El rey Uzías quiso quemar incienso, una tarea que Dios no le había dado, y eso fue infidelidad. El Anciano Estuardo Soto parte de ahí para explicar qué pide Apocalipsis 2:10 en los límites, en el trato a los hermanos y en lo poco.",
  "items": [
   "Dios establece límites para protegernos del desenfreno (2 Crónicas 28:19).",
   "No usurpar lo que Dios no encomendó (2 Crónicas 26:18).",
@@ -100,7 +100,7 @@
   ]
  ],
  "closing": [
-  "El mensaje cierra exhortando a una vida fiel en el Espíritu que permite disfrutar la bondad de Dios en toda circunstancia."
+  "«Seamos fieles en lo poco para que nos den más». Quien vive así en el Espíritu alcanza a ver la bondad de Dios aun en la prueba."
  ],
  "speaker_slug": "estuardo-soto",
  "patron": "A",
@@ -144,6 +144,7 @@
   "¿En qué «cosa pequeña» —o en algo que no es tuyo— el Señor te está probando para ver si eres digno de confianza?"
  ],
  "inicio": 515,
- "seo_title": "Sé fiel hasta la muerte: prédica, resumen y versículos — Anciano Estuardo Soto",
- "h2_resumen": "Resumen de la prédica «Sé fiel hasta la muerte»"
+ "seo_title": "«Sé fiel hasta la muerte»: qué significa Apocalipsis 2:10 | Sé fiel hasta la muerte",
+ "h2_resumen": "Resumen de la prédica «Sé fiel hasta la muerte»",
+ "h1": "«Sé fiel hasta la muerte»: qué significa Apocalipsis 2:10"
 }

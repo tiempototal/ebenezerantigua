@@ -8,9 +8,9 @@
  "tag": "Heridas de Jesús",
  "card_tag": "Heridas",
  "dur": 5141,
- "desc": "El Profeta Hugo García desarrolla su mensaje a partir de las heridas de Jesús, detallando sufrimientos físicos y espirituales que Cristo padeció para la redención y la transformación del creyente. Prédica con video, resumen y versículos (Isaías 50:6, 2 Corintios 11:24, Levítico 13:29). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "heridas de Jesús, flagelación, circuncisión del corazón, cordón umbilical, Hugo García",
- "lead": "El Profeta Hugo García desarrolla su mensaje a partir de las heridas de Jesús, detallando sufrimientos físicos y espirituales que Cristo padeció para la redención y la transformación del creyente.",
+ "desc": "¿Por qué 39 y no 40? El Profeta Hugo García explica la flagelación, la barba arrancada y las heridas de manos y pies de Jesús, con Isaías 50:6 y Levítico 13. Con video.",
+ "keywords": "Los 39 latigazos y las heridas de Jesús: qué significan, heridas de Jesús, flagelación, circuncisión del corazón, cordón umbilical, Hugo García",
+ "lead": "Fueron 39 latigazos, cuarenta menos uno. El Profeta Hugo García explica qué hay detrás de ese número y qué significan la barba arrancada y las heridas de las manos y los pies de Jesús para quien necesita un cambio.",
  "items": [
   "<b>La flagelación:</b> fueron 39 latigazos (40 menos uno), con Isaías 50:6: “Di mis espaldas a los que me herían”.",
   "<b>Las barbas arrancadas:</b> con Levítico 13:29, la infección en la barba representa la lepra, figura del pecado; al arrancarle la barba a Jesús, se nos arrancó la lepra.",
@@ -142,8 +142,7 @@
   ]
  ],
  "closing": [
-  "En los últimos minutos, el predicador invita al altar a quienes desean ser transformados y liberados de ancestros o patrones familiares negativos, e insta a romper el “cordón umbilical” y toda influencia de tragedias pasadas que se repiten en las familias.",
-  "Concluye orando para reprender todo ataque del enemigo, asaltos, accidentes y vandalismo contra la iglesia."
+  "El llamado al altar es para romper patrones familiares y tragedias que se repiten. El profeta ora también contra asaltos, accidentes y vandalismo."
  ],
  "patron": "A",
  "momentos": [
@@ -187,6 +186,7 @@
  ],
  "inicio": 678,
  "cat": "ensenanza",
- "seo_title": "Las heridas de Jesús III: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Las heridas de Jesús III»"
+ "seo_title": "Los 39 latigazos y las heridas de Jesús: qué significan | Las heridas de Jesús III",
+ "h2_resumen": "Resumen de la prédica «Las heridas de Jesús III»",
+ "h1": "Los 39 latigazos y las heridas de Jesús: qué significan"
 }

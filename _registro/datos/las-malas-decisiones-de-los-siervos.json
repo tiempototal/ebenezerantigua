@@ -8,11 +8,11 @@
  "card_tag": "Obediencia",
  "dur": 5340,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García repasa las malas decisiones de Adán y Eva, Caín, Noé y Abraham, y las consecuencias que trajeron para ellos y para sus familias. Prédica con video, resumen y versículos (Génesis 3:1-6, Génesis 4:3-9, Génesis 9:20-25). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "seo_title": "Las malas decisiones de los siervos: prédica, resumen y versículos — Profeta Hugo García",
+ "desc": "Eva oyó a la serpiente, Caín no amaba a su hermano, Noé se embriagó y Abraham se llevó a Lot. El Profeta Hugo García enseña cómo una decisión alcanza a la familia y cómo enmendarla. Con video.",
+ "seo_title": "Adán, Caín, Noé y Abraham: qué aprender de sus malas decisiones | Las malas decisiones de los siervos",
  "h2_resumen": "Resumen de la prédica «Las malas decisiones de los siervos»",
- "keywords": "Las malas decisiones de los siervos, Obediencia, Profeta Hugo García, Génesis 3:1-6, Génesis 4:3-9, Génesis 9:20-25",
- "lead": "El Profeta Hugo García repasa las malas decisiones de Adán y Eva, Caín, Noé y Abraham, y las consecuencias que trajeron para ellos y para sus familias. Enseña que todo se trata de obediencia o desobediencia, que en Dios siempre hay oportunidad de enmendar, y ora para romper las ataduras que vienen de los antepasados.",
+ "keywords": "Adán, Caín, Noé y Abraham: qué aprender de sus malas decisiones, Las malas decisiones de los siervos, Obediencia, Profeta Hugo García, Génesis 3:1-6, Génesis 4:3-9, Génesis 9:20-25",
+ "lead": "Eva escuchó a la serpiente, Caín se enojó, Noé se embriagó y Abraham se llevó a Lot. El Profeta Hugo García repasa esas cuatro decisiones y lo que les costó a sus familias, y recuerda que en Dios siempre hay oportunidad de enmendar.",
  "items": [
   "<b>Siempre hay oportunidad:</b> las decisiones de un siervo, buenas o malas, repercuten en su vida y en su familia, y Dios, que trabaja con imperfectos, da oportunidad de enmendar.",
   "<b>Adán y Eva:</b> ella oyó a la serpiente, vio que el fruto era bueno, agradable y deseable, y no le importó la orden de Dios; hay cosas que parecen buenas pero no es su tiempo.",
@@ -66,7 +66,7 @@
    "Abraham y Lot: Génesis 12",
    [
     "Lee el llamado de Abraham a dejar su tierra y la casa de su padre. Explica que buscaba una casa espiritual y que el creyente es templo del Espíritu Santo. Su falla fue llevarse a Lot: debía salir solo con su mujer, y Dios no volvió a hablarle hasta que Lot se separó; entonces lo bendijo.",
-    "Pide rescatar la casa, poner límites a los hijos desde pequeños, darles buen ejemplo y llevar al hogar una bandera de paz y de amor. Advierte que la bendición económica no debe hundir a nadie ni apartarlo de Dios."
+    "Pide rescatar la casa, poner límites a los hijos desde pequeños, darles buen ejemplo y llevar al hogar una bandera de paz y de amor. La bendición económica no debe hundir a nadie ni apartarlo de Dios."
    ]
   ]
  ],
@@ -89,8 +89,7 @@
   ]
  ],
  "closing": [
-  "Al final repasa a los cuatro: Eva oyó a la serpiente, Caín no amaba a su hermano, Noé abrió puertas y Abraham no obedeció por completo. Llama al frente a quienes quieren romper herencias de pecado, mala economía y enfermedad.",
-  "Ora para quitar la ira que viene de los antepasados, anuncia que hermanos que habían dejado su privilegio lo van a retomar, y bendice las casas, los hijos y a los que se han apartado, para que regresen."
+  "El llamado al frente es para quienes quieren romper herencias de pecado, mala economía y enfermedad. El profeta ora para quitar la ira que viene de los antepasados y bendice a los que se han apartado, para que regresen."
  ],
  "patron": "A",
  "momentos": [
@@ -132,5 +131,6 @@
   "Enseña que la ofrenda que agrada a Dios es tu vida, dada de corazón. ¿Qué parte de tu vida le estás entregando hoy a medias, con enojo o por compromiso?",
   "Habla de cosas que pasan de generación en generación y que hay que romper. ¿Qué no quieres que tus hijos o los tuyos repitan, y qué ejemplo les vas a dar esta semana?"
  ],
- "inicio": 446
+ "inicio": 446,
+ "h1": "Adán, Caín, Noé y Abraham: qué aprender de sus malas decisiones"
 }

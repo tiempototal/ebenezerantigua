@@ -8,9 +8,9 @@
  "card_tag": "Paz",
  "dur": 5529,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García dedica su mensaje a la importancia de procurar la paz y la santidad en la vida diaria, a partir de Hebreos 12:14-15. Prédica con video, resumen y versículos (Hebreos 12:14, Hebreos 12:15, Números 6:22-26). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La paz para este tiempo, Paz, Profeta Hugo García, Hebreos 12:14, Hebreos 12:15, Números 6:22-26",
- "lead": "El Profeta Hugo García dedica su mensaje a la importancia de procurar la paz y la santidad en la vida diaria, a partir de Hebreos 12:14-15.",
+ "desc": "La raíz de amargura no se mira, pero contamina a la familia. El Profeta Hugo García explica Hebreos 12:14-15: buscar la paz con todos, humildad y hospitalidad. Con video y versículos.",
+ "keywords": "«Seguid la paz con todos»: qué enseña Hebreos 12:14-15, La paz para este tiempo, Paz, Profeta Hugo García, Hebreos 12:14, Hebreos 12:15, Números 6:22-26",
+ "lead": "Hebreos pide seguir la paz con todos, y «todos» incluye al cónyuge, a los hijos y al familiar con el que no se habla. El Profeta Hugo García explica por qué cuesta: hay raíces de amargura que no se ven y que contaminan a muchos.",
  "items": [
   "Seguir la paz con todos, incluso con familiares y cónyuges (Hebreos 12:14).",
   "La raíz de amargura contamina a quienes nos rodean (Hebreos 12:15).",
@@ -64,7 +64,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye con oración para entregar las aflicciones, romper maldiciones generacionales y recibir una bandera de paz sobre hogares y vidas."
+  "Las aflicciones se entregaron en oración, y el profeta bendijo los hogares con las palabras de paz de Números 6."
  ],
  "patron": "B",
  "momentos": [
@@ -107,6 +107,7 @@
   "¿Cómo puedes practicar la hospitalidad con quien llega nuevo o con quien te cae mal?"
  ],
  "inicio": 659,
- "seo_title": "La paz para este tiempo: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «La paz para este tiempo»"
+ "seo_title": "«Seguid la paz con todos»: qué enseña Hebreos 12:14-15 | La paz para este tiempo",
+ "h2_resumen": "Resumen de la prédica «La paz para este tiempo»",
+ "h1": "«Seguid la paz con todos»: qué enseña Hebreos 12:14-15"
 }

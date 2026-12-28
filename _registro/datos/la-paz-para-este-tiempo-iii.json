@@ -8,9 +8,9 @@
  "card_tag": "Paz",
  "dur": 4548,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García exhorta a los creyentes a buscar y cultivar la paz de Dios en medio de un mundo lleno de aflicción y violencia. Prédica con video, resumen y versículos (Efesios 2:14-16, Romanos 16:20, Filipenses 4:7). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La paz para este tiempo III, Paz, Profeta Hugo García, Efesios 2:14-16, Romanos 16:20, Filipenses 4:7",
- "lead": "El Profeta Hugo García exhorta a los creyentes a buscar y cultivar la paz de Dios en medio de un mundo lleno de aflicción y violencia.",
+ "desc": "Cristo derribó la pared que separaba. El Profeta Hugo García explica Efesios 2:14, cómo la paz guarda el corazón y los pensamientos, y qué hace el agradecimiento. Con video y versículos.",
+ "keywords": "«Él es nuestra paz»: qué significa Efesios 2:14, La paz para este tiempo III, Paz, Profeta Hugo García, Efesios 2:14-16, Romanos 16:20, Filipenses 4:7",
+ "lead": "Había una pared en medio y Cristo la derribó. El Profeta Hugo García lee Efesios 2:14 y lleva esa paz al matrimonio, a la mente ansiosa y a lo que parece hueso seco en la familia.",
  "items": [
   "La paz como don de Dios que debe gobernar el corazón (Colosenses 3:15).",
   "Jesucristo es nuestra paz y abolió la enemistad en la cruz (Efesios 2:14-16).",
@@ -105,7 +105,7 @@
   ]
  ],
  "closing": [
-  "El mensaje termina con un tiempo de declaración de vida, sanidad y esperanza sobre la familia."
+  "La enseñanza terminó de pie, con la iglesia declarando vida, sanidad y esperanza sobre su familia, como Ezequiel sobre los huesos secos."
  ],
  "patron": "C",
  "momentos": [
@@ -148,6 +148,7 @@
   "¿De qué cosa seca en tu vida o en tu familia necesitas hoy creer que Dios puede dar vida?"
  ],
  "inicio": 814,
- "seo_title": "La paz para este tiempo III: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «La paz para este tiempo III»"
+ "seo_title": "«Él es nuestra paz»: qué significa Efesios 2:14 | La paz para este tiempo III",
+ "h2_resumen": "Resumen de la prédica «La paz para este tiempo III»",
+ "h1": "«Él es nuestra paz»: qué significa Efesios 2:14"
 }

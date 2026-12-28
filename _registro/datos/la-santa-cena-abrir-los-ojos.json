@@ -8,11 +8,11 @@
  "card_tag": "Santa Cena",
  "dur": 4838,
  "cat": "ensenanza",
- "desc": "En la última Santa Cena del año, el profeta Hugo García recorre las formas en que el Señor Jesús sanó y liberó, y enseña que al tomarla con fe se le puede pedir que abra los ojos, los oídos y la boca. Prédica con video, resumen y versículos (Juan 9:1-7, Marcos 7:31-37, Marcos 8:22-25). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "seo_title": "La Santa Cena: abrir los ojos: prédica, resumen y versículos — Profeta Hugo García",
+ "desc": "Barro en los ojos, un segundo toque y dos ciegos que gritaban en Jericó. El Profeta Hugo García recorre las sanidades de Jesús para enseñar qué pedir al tomar la Santa Cena. Con video.",
+ "seo_title": "Los ciegos que sanó Jesús y lo que enseñan sobre la Santa Cena | La Santa Cena: abrir los ojos",
  "h2_resumen": "Resumen de la prédica «La Santa Cena: abrir los ojos»",
- "keywords": "La Santa Cena: abrir los ojos, Santa Cena, Profeta Hugo García, Juan 9:1-7, Marcos 7:31-37, Marcos 8:22-25",
- "lead": "En la última Santa Cena del año, el profeta Hugo García recorre las formas en que el Señor Jesús sanó y liberó, y enseña que al tomarla con fe se le puede pedir que abra los ojos, los oídos y la boca.",
+ "keywords": "Los ciegos que sanó Jesús y lo que enseñan sobre la Santa Cena, La Santa Cena: abrir los ojos, Santa Cena, Profeta Hugo García, Juan 9:1-7, Marcos 7:31-37, Marcos 8:22-25",
+ "lead": "El ciego de Betsaida veía a los hombres como árboles, y el Señor volvió a ponerle las manos. En la última Santa Cena del año el Profeta Hugo García recorre las sanidades de Jesús y enseña a pedir ojos abiertos al tomar el pan y la copa.",
  "items": [
   "<b>La sangre del Señor:</b> la presenta como su genética, viva, que limpia y restaura.",
   "<b>Ojos abiertos:</b> el ciego de nacimiento recibió barro y una orden que obedeció.",
@@ -55,7 +55,8 @@
    "La mesa del Señor: 1 Corintios 11",
    [
     "Antes de comer el pan llama a pedir perdón por las malas actitudes, decisiones y pensamientos, y por las peleas entre hermanos.",
-    "Luego se toma la copa del nuevo pacto, con la fe de que lo enseñado se cumpla."
+    "Luego se toma la copa del nuevo pacto, con la fe de que lo enseñado se cumpla.",
+    "El orden de esa mesa se explica en <a href=\"../../blog/como-se-celebra-la-santa-cena/\">cómo se celebra la Santa Cena</a>."
    ]
   ]
  ],
@@ -90,7 +91,7 @@
   ]
  ],
  "closing": [
-  "El mensaje termina en la mesa del Señor: pedir perdón, romper el orgullo y tomar el pan y la copa confiando en que Dios abre los ojos."
+  "La reunión llega a la mesa del Señor: se pide perdón, se rompe el orgullo y se toman el pan y la copa confiando en que Dios abre los ojos."
  ],
  "patron": "C",
  "momentos": [
@@ -132,5 +133,6 @@
   "Explica que el sordo primero oyó y después habló bien. ¿Estás escuchando antes de hablar y de opinar?",
   "Antes del pan pide ponerse a cuentas. ¿Con quién necesitas romper el orgullo y arreglar las cosas?"
  ],
- "inicio": 425
+ "inicio": 425,
+ "h1": "Los ciegos que sanó Jesús y lo que enseñan sobre la Santa Cena"
 }

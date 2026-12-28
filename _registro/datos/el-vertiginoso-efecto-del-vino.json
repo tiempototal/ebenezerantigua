@@ -8,9 +8,9 @@
  "card_tag": "Gozo del Espíritu",
  "dur": 3732,
  "cat": "ensenanza",
- "desc": "El Pastor Rodrigo Ordóñez analiza el simbolismo del vino en la Biblia para explicar cómo el gozo del Espíritu Santo transforma la vida del creyente. Prédica con video, resumen y versículos (Proverbios 23:20, 1 Corintios 12:13, Cantares 5:1). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "El vertiginoso efecto del vino, Gozo del Espíritu, Pastor Rodrigo Ordóñez, Proverbios 23:20, 1 Corintios 12:13, Cantares 5:1",
- "lead": "El Pastor Rodrigo Ordóñez analiza el simbolismo del vino en la Biblia para explicar cómo el gozo del Espíritu Santo transforma la vida del creyente.",
+ "desc": "En Pentecostés los creyeron ebrios. El Pastor Rodrigo Ordóñez explica qué simboliza el vino en la Biblia, el gozo del Espíritu Santo y su lugar en la Santa Cena. Con video y versículos.",
+ "keywords": "El vino en la Biblia: símbolo del gozo del Espíritu Santo, El vertiginoso efecto del vino, Gozo del Espíritu, Pastor Rodrigo Ordóñez, Proverbios 23:20, 1 Corintios 12:13, Cantares 5:1",
+ "lead": "El día de Pentecostés confundieron a los apóstoles con borrachos, y era gozo. El Pastor Rodrigo Ordóñez explica el vino como figura del Espíritu Santo, «una bebida espiritual, no espirituosa», y lo que produce en quien la recibe.",
  "items": [
   "Al hablar de embriagarse en este mensaje se refiere a la llenura del Espíritu Santo (1 Corintios 12:13; Hechos 2).",
   "El gozo como necesidad ante las dificultades.",
@@ -105,7 +105,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye con la Santa Cena y un llamado a gozarse delante del Señor."
+  "La iglesia tomó la Santa Cena y se gozó delante del Señor. En la mesa, como a Mefiboset, Dios nos sienta con Él."
  ],
  "patron": "C",
  "momentos": [
@@ -148,6 +148,7 @@
   "Al acercarte a la mesa de la Santa Cena, ¿qué parte de tu corazón quieres entregarle sinceramente al Señor?"
  ],
  "inicio": 360,
- "seo_title": "El vertiginoso efecto del vino: prédica, resumen y versículos — Pastor Rodrigo Ordóñez",
- "h2_resumen": "Resumen de la prédica «El vertiginoso efecto del vino»"
+ "seo_title": "El vino en la Biblia: símbolo del gozo del Espíritu Santo | El vertiginoso efecto del vino",
+ "h2_resumen": "Resumen de la prédica «El vertiginoso efecto del vino»",
+ "h1": "El vino en la Biblia: símbolo del gozo del Espíritu Santo"
 }

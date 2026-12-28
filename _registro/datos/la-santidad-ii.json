@@ -8,9 +8,9 @@
  "card_tag": "Santidad",
  "dur": 5252,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García continúa el tema de la santidad: el camino de santidad, la mente de Cristo y el llamado a servir a Dios con alegría, excelencia y justicia permanente. Prédica con video, resumen y versículos (Isaías 35:8, Lucas 1:73-75, Romanos 12:2). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "La Santidad II, Santidad, Profeta Hugo García, Isaías 35:8, Lucas 1:73-75, Romanos 12:2",
- "lead": "El Profeta Hugo García continúa el tema de la santidad: el camino de santidad, la mente de Cristo y el llamado a servir a Dios con alegría, excelencia y justicia permanente.",
+ "desc": "Un camino con luz donde ni el torpe tropieza. El Profeta Hugo García explica Isaías 35:8, la mente de Cristo y cómo servir a Dios en santidad y justicia todos los días. Con video y citas.",
+ "keywords": "El camino de santidad: qué significa Isaías 35:8, La Santidad II, Santidad, Profeta Hugo García, Isaías 35:8, Lucas 1:73-75, Romanos 12:2",
+ "lead": "Isaías habla de un camino por el que ni el más torpe se extravía. El Profeta Hugo García explica que ese camino lleva luz, que es Cristo, y enseña cómo se anda en él con una mente renovada y servicio de todos los días.",
  "items": [
   "<b>El camino de santidad:</b> un sendero de luz trazado por el Señor donde el creyente avanza sin tropezar (Isaías 35:8).",
   "Servir en santidad y justicia todos los días de la vida, sin temor (Lucas 1:73-75).",
@@ -70,7 +70,7 @@
   ]
  ],
  "closing": [
-  "El mensaje cierra con una exhortación a mantener una conducta recta y a comprometerse con este estilo de vida diario."
+  "«Hay un camino, y ese camino es Cristo». La invitación del profeta es a andarlo a diario, con una conducta recta."
  ],
  "patron": "C",
  "momentos": [
@@ -113,6 +113,7 @@
   "Cada mañana son nuevas sus bendiciones: ¿cómo puedes responderle a Dios con gratitud antes de abrir los ojos al día?"
  ],
  "inicio": 1070,
- "seo_title": "La Santidad II: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «La Santidad II»"
+ "seo_title": "El camino de santidad: qué significa Isaías 35:8 | La Santidad II",
+ "h2_resumen": "Resumen de la prédica «La Santidad II»",
+ "h1": "El camino de santidad: qué significa Isaías 35:8"
 }

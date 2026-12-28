@@ -8,9 +8,9 @@
  "card_tag": "Yo Soy",
  "dur": 1423,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García predica sobre la importancia de reconocer a Jesucristo como el camino, la verdad y la vida, y la necesidad de la guianza del Espíritu Santo. Prédica con video, resumen y versículos (Lucas 11:20, Romanos 14:17). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Las Facetas del Yo Soy VII, Yo Soy, Profeta Hugo García, Lucas 11:20, Romanos 14:17",
- "lead": "El Profeta Hugo García predica sobre la importancia de reconocer a Jesucristo como el camino, la verdad y la vida, y la necesidad de la guianza del Espíritu Santo.",
+ "desc": "El camino al Padre no es fácil y los atajos engañan. El Profeta Hugo García enseña sobre Jesús como camino, la guía del Espíritu Santo y el discipulado. Con video y versículos.",
+ "keywords": "«Yo soy el camino, la verdad y la vida»: por qué el camino es angosto, Las Facetas del Yo Soy VII, Yo Soy, Profeta Hugo García, Lucas 11:20, Romanos 14:17",
+ "lead": "En un sendero siempre aparece un atajo que se ve más fácil. El Profeta Hugo García advierte que algunos terminan en muerte, y enseña a reconocer a Jesucristo como el camino, con el Espíritu Santo como guía.",
  "items": [
   "Aun con conocimiento bíblico, se necesita la guía del Espíritu Santo para recorrer el camino.",
   "El camino cristiano no siempre es fácil, pero conduce al Padre; hay que evitar los atajos.",
@@ -59,7 +59,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye definiendo el reino de Dios según Romanos 14:17."
+  "El reino de Dios, según Romanos 14:17, es justicia, paz y gozo en el Espíritu Santo. A ese reino lleva el camino, aunque no sea fácil."
  ],
  "patron": "A",
  "momentos": [
@@ -102,6 +102,7 @@
   "¿De qué necesitas ser liberado esta semana para seguir en el camino que Jesús marcó?"
  ],
  "inicio": 553,
- "seo_title": "Las Facetas del Yo Soy VII: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy VII»"
+ "seo_title": "«Yo soy el camino, la verdad y la vida»: por qué el camino es angosto | Las Facetas del Yo Soy VII",
+ "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy VII»",
+ "h1": "«Yo soy el camino, la verdad y la vida»: por qué el camino es angosto"
 }

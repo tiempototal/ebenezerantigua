@@ -8,9 +8,9 @@
  "card_tag": "Honra",
  "dur": 4889,
  "cat": "ensenanza",
- "desc": "La Pastora Débora de García explica la importancia bíblica de recibir y otorgar honra, y advierte sobre el equilibrio necesario para no caer en la ambición humana. Prédica con video, resumen y versículos (Apocalipsis 22:12, Éxodo 2:24-25, Romanos 2:5-8). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "El Reconocimiento, Honra, Pastora Débora de García, Apocalipsis 22:12, Éxodo 2:24-25, Romanos 2:5-8",
- "lead": "La Pastora Débora de García explica la importancia bíblica de recibir y otorgar honra, y advierte sobre el equilibrio necesario para no caer en la ambición humana.",
+ "desc": "José, Mardoqueo, Amán y Absalón: la Pastora Débora de García enseña de dónde viene la honra verdadera, cómo darla a otros y el peligro de buscar aplausos. Con video y versículos.",
+ "keywords": "Qué dice la Biblia sobre la honra y el reconocimiento, El Reconocimiento, Honra, Pastora Débora de García, Apocalipsis 22:12, Éxodo 2:24-25, Romanos 2:5-8",
+ "lead": "Todos necesitamos sentirnos valorados, y Dios nos hizo así. La Pastora Débora de García enseña a esperar la honra que viene del Señor, a dársela a quien corresponde y a no caer en la ambición de Amán o de Absalón.",
  "items": [
   "<b>Naturaleza del reconocimiento:</b> Dios diseñó al ser humano con la necesidad de sentirse valorado; el reconocimiento conlleva honra y recompensa.",
   "<b>El equilibrio espiritual:</b> no buscar la aprobación de los hombres ni la autoglorificación (2 Corintios 10:17-18).",
@@ -140,7 +140,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye recordando que el reconocimiento verdadero viene de Dios y que hay que honrar a quien corresponde."
+  "La honra que se busca, dice la pastora, es la que viene del Señor, en su tiempo. Mientras tanto toca honrar a otros y vivir agradecidos."
  ],
  "patron": "B",
  "momentos": [
@@ -183,6 +183,7 @@
   "Como el hermano de la bicicleta, ¿qué situación que hoy te molesta puedes mirar con gratitud?"
  ],
  "inicio": 228,
- "seo_title": "El Reconocimiento: prédica, resumen y versículos — Pastora Débora de García",
- "h2_resumen": "Resumen de la prédica «El Reconocimiento»"
+ "seo_title": "Qué dice la Biblia sobre la honra y el reconocimiento | El Reconocimiento",
+ "h2_resumen": "Resumen de la prédica «El Reconocimiento»",
+ "h1": "Qué dice la Biblia sobre la honra y el reconocimiento"
 }

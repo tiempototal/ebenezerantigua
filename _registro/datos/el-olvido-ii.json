@@ -8,9 +8,9 @@
  "card_tag": "Gratitud",
  "dur": 4384,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García ofrece un mensaje de liberación y renovación espiritual: Dios desea que sus hijos sean libres de las ataduras del pasado y del menosprecio. Prédica con video, resumen y versículos (Jeremías 23:26, Salmo 103:2, Hebreos 13:2). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "El Olvido II, Gratitud, Profeta Hugo García, Jeremías 23:26, Salmo 103:2, Hebreos 13:2",
- "lead": "El Profeta Hugo García ofrece un mensaje de liberación y renovación espiritual: Dios desea que sus hijos sean libres de las ataduras del pasado y del menosprecio.",
+ "desc": "Qué conviene olvidar y qué no: el Profeta Hugo García enseña con el Salmo 103 a soltar el menosprecio, romper cadenas de carácter y recordar lo que Dios ha hecho. Con video y citas.",
+ "keywords": "«No olvides ninguno de sus beneficios»: qué enseña el Salmo 103, El Olvido II, Gratitud, Profeta Hugo García, Jeremías 23:26, Salmo 103:2, Hebreos 13:2",
+ "lead": "Hay cosas que conviene olvidar, como el menosprecio y las heridas viejas, y otras que no. El Profeta Hugo García se apoya en el Salmo 103 para enseñar a recordar a Dios, sus beneficios, la hospitalidad y la enseñanza recibida.",
  "items": [
   "Dejar atrás las experiencias dolorosas y el menosprecio; Dios escribe una nueva historia.",
   "No olvidar a Dios (Jeremías 23:26).",
@@ -81,7 +81,7 @@
   ]
  ],
  "closing": [
-  "El servicio concluye con ministración para entregar las cargas y desatar bendición y sanidad."
+  "Dios solo tiene cosas buenas para sus hijos, dice el profeta, y ha venido a que olviden el pasado. Con eso se pasó a ministrar y a entregar las cargas."
  ],
  "patron": "B",
  "momentos": [
@@ -124,6 +124,7 @@
   "¿Cómo puedes mostrar hospitalidad esta semana a quien llega nuevo o a quien es difícil de tratar?"
  ],
  "inicio": 236,
- "seo_title": "El Olvido II: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «El Olvido II»"
+ "seo_title": "«No olvides ninguno de sus beneficios»: qué enseña el Salmo 103 | El Olvido II",
+ "h2_resumen": "Resumen de la prédica «El Olvido II»",
+ "h1": "«No olvides ninguno de sus beneficios»: qué enseña el Salmo 103"
 }

@@ -8,9 +8,9 @@
  "card_tag": "Paz",
  "dur": 4568,
  "cat": "ensenanza",
- "desc": "El Anciano José Carlos Méndez enseña, a partir de Cantares 1:2, que pedirle al Señor “bésame” es pedirle “gobiérname”, y que quien se deja gobernar por la paz de Dios da frutos de santidad, misericordia y gozo. Prédica con video, resumen y versículos (Cantares 1:2, Efesios, Colosenses 3:15). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "paz, gobernados por la paz, hijos de paz, Colosenses 3:15, José Carlos Méndez",
- "lead": "El Anciano José Carlos Méndez enseña, a partir de Cantares 1:2, que pedirle al Señor “bésame” es pedirle “gobiérname”, y que quien se deja gobernar por la paz de Dios da frutos de santidad, misericordia y gozo.",
+ "desc": "La paz se pierde por un rayón en el carro o una comida tarde. El Anciano José Carlos Méndez enseña cómo dejar que Dios gobierne, desde Cantares 1:2 hasta Colosenses 3:15. Con video.",
+ "keywords": "«La paz de Dios gobierne en vuestros corazones»: Colosenses 3:15, paz, gobernados por la paz, hijos de paz, Colosenses 3:15, José Carlos Méndez",
+ "lead": "El Señor no es el copiloto, es el piloto. El Anciano José Carlos Méndez parte de Cantares 1:2, donde «bésame» también puede significar «gobiérname», y enseña qué cambia cuando la paz de Dios gobierna el corazón.",
  "items": [
   "<b>Cantares 1:2:</b> la petición de la novia, “bésame”, tiene en el diccionario Strong (5401) varios significados: besar, equipar con armas y gobernar.",
   "<b>Pedir “Señor, bésame” es decirle “Señor, gobiérname”:</b> entregarle la autoridad de la propia vida.",
@@ -66,13 +66,13 @@
    "Hijos de paz y su fruto",
    [
     "Explica el proceso de llegar a ser “hijo” y menciona diez facetas positivas y diez negativas. Define a los hijos de paz como aquellos que son fruto de la paz. Después de la paz, los frutos son la santidad e irreprensibilidad (2 Pedro 3:14), la misericordia (Gálatas 6:16) y el gozo (Romanos 14:17: el reino de Dios es justicia, paz y gozo).",
-    "Añade que los enemigos de la paz son tema para otro día."
+    "Los enemigos de la paz son tema para otro día."
    ]
   ],
   [
    "Conclusión y ministración",
    [
-    "Cita Juan 16:33: “En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo”. Asegura que, para el creyente, no hay malos pronósticos, sino paz, porque Cristo venció al mundo. Invita a la congregación a entregar sus preocupaciones y aflicciones al Señor, permitiendo que Su paz gobierne sobre cualquier escenario negativo o pensamiento turbulento."
+    "Cita Juan 16:33: “En el mundo tendréis aflicción; pero confiad, yo he vencido al mundo”. Asegura que, para el creyente, no hay malos pronósticos, sino paz, porque Cristo venció al mundo. Invita a la congregación a entregar sus preocupaciones y aflicciones al Señor y dejar que Su paz gobierne sobre cualquier escenario negativo o pensamiento turbulento."
    ]
   ]
  ],
@@ -111,8 +111,8 @@
   ]
  ],
  "closing": [
-  "En la última parte, el predicador invita a quienes se han sentido turbados, afligidos o preocupados por escenarios futuros, como el trabajo, la salud o el dinero, a pasar al altar. Los exhorta a entregar su aflicción al Señor y a confiar como una mujer virtuosa que mira el futuro y sonríe. Ministra paz sobre la congregación para quitar pensamientos negativos y la falta de sueño.",
-  "Hace un llamado a quienes quieran entregar su vida a Cristo o reconciliarse y volver a la casa del Padre. Ora agradeciendo el sacrificio de Cristo y la Palabra compartida, bendice a los pastores, a los presentes y a quienes observan por medios digitales, y pide al Señor que los guarde en paz y santidad."
+  "Al altar pasan los que están turbados por el trabajo, la salud o el dinero. El anciano los anima a mirar el futuro y sonreír, como la mujer virtuosa, y ora para que se vayan los pensamientos negativos y la falta de sueño.",
+  "Hay también un llamado para quien quiera entregar su vida a Cristo o volver a la casa del Padre."
  ],
  "patron": "B",
  "momentos": [
@@ -159,6 +159,7 @@
   "¿Qué puedes agradecerle hoy a Dios, aun en medio de lo que todavía no ves resuelto?"
  ],
  "inicio": 333,
- "seo_title": "Gobernados por la Paz: prédica, resumen y versículos — Anciano José Carlos Méndez",
- "h2_resumen": "Resumen de la prédica «Gobernados por la Paz»"
+ "seo_title": "«La paz de Dios gobierne en vuestros corazones»: Colosenses 3:15 | Gobernados por la Paz",
+ "h2_resumen": "Resumen de la prédica «Gobernados por la Paz»",
+ "h1": "«La paz de Dios gobierne en vuestros corazones»: Colosenses 3:15"
 }

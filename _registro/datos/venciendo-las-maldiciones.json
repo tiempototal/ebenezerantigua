@@ -8,9 +8,9 @@
  "card_tag": "Maldiciones",
  "dur": 7066,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García predica sobre cómo vencer las maldiciones, destacando la Santa Cena tomada dignamente como una de las formas clave de lograr esa victoria. Prédica con video, resumen y versículos (Isaías 53:1, Marcos 9:23-24, Lucas 22:31). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Venciendo las Maldiciones, Maldiciones, Profeta Hugo García, Isaías 53:1, Marcos 9:23-24, Lucas 22:31",
- "lead": "El Profeta Hugo García predica sobre cómo vencer las maldiciones, destacando la Santa Cena tomada dignamente como una de las formas clave de lograr esa victoria.",
+ "desc": "Hay muchas formas de vencer las maldiciones, y una es la Santa Cena tomada dignamente. El Profeta Hugo García habla de fe, patrones de familia y el zarandeo de Pedro. Con video.",
+ "keywords": "Cómo vencer las maldiciones según la Biblia, Venciendo las Maldiciones, Maldiciones, Profeta Hugo García, Isaías 53:1, Marcos 9:23-24, Lucas 22:31",
+ "lead": "Si crees, ¿por qué sigues en las mismas? El Profeta Hugo García hace esa pregunta antes de la Santa Cena y enseña cómo se vence una maldición: con fe, con un cambio de costumbres y con Jesús, que intercede.",
  "items": [
   "<b>La fe como motor de cambio:</b> la Santa Cena debe ser un punto de quiebre donde el creyente sale transformado (Isaías 53:1).",
   "<b>Patrones aprendidos:</b> romper con conductas negativas heredadas de la familia, guiados por el Espíritu Santo.",
@@ -25,33 +25,33 @@
  ],
  "sections": [
   [
-   "La fe como motor de cambio",
+   "Una fe que cambia",
    [
-    "Con Isaías 53:1 cuestiona la falta de creencia de los cristianos. Explica que la Santa Cena debe ser un punto de quiebre donde el creyente sale transformado, y que Dios fortalece sus debilidades."
+    "«¿Quién ha creído a nuestro anuncio?», pregunta Isaías 53:1. La Santa Cena, dice el profeta, puede ser un punto de quiebre del que uno sale diferente y fortalecido."
    ]
   ],
   [
-   "Transformación de patrones aprendidos",
+   "Las «mañas» que se aprenden en casa",
    [
-    "Insta a la audiencia a romper con las «mañas» o conductas negativas heredadas de sus familias, como la forma de hablar o de tratar a los hijos, permitiendo que el Espíritu Santo guíe las nuevas acciones."
+    "Hay formas de hablar y de tratar a los hijos que se heredan de la familia. Con la guía del Espíritu Santo se pueden romper."
    ]
   ],
   [
-   "Creer para vencer",
+   "«Creo, ayúdame a mi incredulidad»",
    [
-    "Con Marcos 9:23-24 resalta la respuesta del padre del muchacho, «Creo, ayúdame a mi incredulidad», y enfatiza que el grito de fe debe acompañarse de un cambio profundo en la manera de pensar y hablar para vencer maldiciones."
+    "Así gritó el padre del muchacho en Marcos 9:23-24. A ese grito le debe seguir un cambio en la manera de pensar y de hablar."
    ]
   ],
   [
-   "Autoridad espiritual frente a las pruebas",
+   "El zarandeo de Simón",
    [
-    "Analiza Lucas 22:31 sobre el zarandeo de Simón. Explica que representa un derecho legal que el enemigo busca cuando hay faltas en la vida del creyente, pero destaca que Jesús ruega para que la fe de su pueblo no falte."
+    "En Lucas 22:31 Satanás pide zarandear a Simón. El profeta lo explica como un derecho legal que el enemigo busca cuando hay faltas, y recuerda que Jesús ruega para que la fe de los suyos no falte."
    ]
   ],
   [
-   "El propósito del proceso y la revelación personal",
+   "Volver para fortalecer a otros",
    [
-    "Enfatiza que, tras superar los tiempos de prueba y zarandeo, el creyente debe regresar con el propósito de fortalecer a sus hermanos. Explica que cuando Cristo se revela a la vida de alguien, su comportamiento cambia radicalmente y comienza a dar testimonio de Él."
+    "Quien pasa la prueba regresa a fortalecer a sus hermanos. Cuando Cristo se revela a una persona, su comportamiento cambia y empieza a dar testimonio."
    ]
   ]
  ],
@@ -70,7 +70,7 @@
   ]
  ],
  "closing": [
-  "El mensaje destaca que la Santa Cena tomada dignamente es una de las formas clave de vencer las maldiciones, y que el creyente, transformado, debe dar testimonio de Cristo."
+  "La palabra de Dios no regresa vacía. Con eso anima el profeta a levantarse, restaurarse y dar testimonio de Cristo."
  ],
  "patron": "B",
  "momentos": [
@@ -113,6 +113,7 @@
   "¿Qué tan estable eres cuando las cosas no salen como esperas, y qué te ayudaría a permanecer firme?"
  ],
  "inicio": 1963,
- "seo_title": "Venciendo las Maldiciones: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Venciendo las Maldiciones»"
+ "seo_title": "Cómo vencer las maldiciones según la Biblia | Venciendo las Maldiciones",
+ "h2_resumen": "Resumen de la prédica «Venciendo las Maldiciones»",
+ "h1": "Cómo vencer las maldiciones según la Biblia"
 }

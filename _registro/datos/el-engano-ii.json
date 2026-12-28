@@ -8,15 +8,14 @@
  "tag": "El Engaño",
  "card_tag": "El Engaño",
  "dur": 4612,
- "desc": "El Profeta Hugo García enseña sobre el engaño del pecado y la importancia de mantener un corazón sensible ante la Palabra de Dios. Prédica con video, resumen y versículos (Hebreos 3:13, Mateo 13:22, Efesios 4:17-20). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "engaño del pecado, Hebreos 3:13, parábola del sembrador, renovación de la mente, Hugo García",
- "lead": "El Profeta Hugo García enseña sobre el engaño del pecado y la importancia de mantener un corazón sensible ante la Palabra de Dios.",
+ "desc": "Orgullo, insensibilidad y falta de temor de Dios: así describe el Profeta Hugo García un corazón endurecido por el engaño del pecado. Qué hacer, según Hebreos 3:13 y Efesios 4. Con video.",
+ "keywords": "El corazón endurecido en la Biblia: señales y cómo evitarlo, engaño del pecado, Hebreos 3:13, parábola del sembrador, renovación de la mente, Hugo García",
+ "lead": "¿Cómo es una persona endurecida? Orgullosa, insensible y sin temor de Dios. El Profeta Hugo García explica con Hebreos 3:13 cómo el engaño del pecado lleva hasta ahí, y qué mantiene sensible el corazón.",
  "items": [
-  "<b>El peligro del endurecimiento:</b> cuidarse de que el corazón no se endurezca por el engaño del pecado, con exhortación mutua diaria (Hebreos 3:13).",
-  "<b>La persona endurecida:</b> orgullosa, insensible o sin temor a Dios; el engaño puede llevar a creer mentiras propias o ajenas.",
-  "<b>Ser hacedores de la Palabra:</b> las preocupaciones del mundo y el engaño de las riquezas ahogan la fe (Mateo 13:22).",
-  "<b>Renovación de la mente:</b> despojarse del viejo hombre y ser renovados en el espíritu de la mente (Efesios 4:17-20).",
-  "<b>Oración de liberación</b> frente al engaño, y por la bendición de las familias y los trabajos."
+  "<b><b>El peligro:</b></b> el engaño del pecado endurece, y por eso hay que exhortarse cada día (Hebreos 3:13).",
+  "<b><b>Las señales:</b></b> orgullo, insensibilidad y falta de temor de Dios.",
+  "<b><b>Dar fruto:</b></b> los afanes y las riquezas ahogan la Palabra (Mateo 13:22).",
+  "<b><b>Renovar la mente:</b></b> dejar el viejo hombre (Efesios 4:17-20)."
  ],
  "chips": [
   "Hebreos 3:13",
@@ -25,27 +24,27 @@
  ],
  "sections": [
   [
-   "El peligro del endurecimiento",
+   "Que el corazón no se endurezca",
    [
-    "Basado en Hebreos 3:13, el predicador exhorta a la congregación a cuidarse de que el corazón no se endurezca por el engaño del pecado, y subraya la importancia de la exhortación mutua cada día."
+    "Hebreos 3:13 manda exhortarse unos a otros cada día para que nadie se endurezca por el engaño del pecado."
    ]
   ],
   [
-   "La inestabilidad y el engaño",
+   "Cómo es una persona endurecida",
    [
-    "Explora qué significa una persona endurecida: orgullosa, insensible o sin temor a Dios, y cómo el engaño puede llevar a las personas a creer mentiras propias o ajenas. Comparte anécdotas personales sobre errores de su juventud y cómo el Señor corrigió su vida."
+    "Es orgullosa, no siente y perdió el temor de Dios. El engaño la lleva a creerse mentiras, propias o ajenas. El profeta cuenta errores de su juventud y cómo el Señor le corrigió la vida."
    ]
   ],
   [
-   "La importancia de ser hacedores de la Palabra",
+   "Hacedores de la Palabra",
    [
-    "Con la parábola del sembrador (Mateo 13:22) señala cómo las preocupaciones del mundo y el engaño de las riquezas ahogan la Palabra e impiden dar fruto. Llama a la audiencia a ser tierra fértil que produce fruto al treinta, sesenta y cien por uno."
+    "En la parábola del sembrador las preocupaciones del mundo y el engaño de las riquezas ahogan la Palabra (Mateo 13:22). La tierra fértil da fruto a treinta, sesenta y cien por uno."
    ]
   ],
   [
-   "Renovación de la mente",
+   "Renovar la mente",
    [
-    "Con Efesios 4:17-20 destaca la necesidad de despojarse del viejo hombre, que se corrompe por deseos engañosos, y ser renovado en el espíritu de la mente mediante la verdad que está en Jesús."
+    "El viejo hombre se corrompe por deseos engañosos. Efesios 4:17-20 llama a despojarse de él y a renovar el espíritu de la mente con la verdad que está en Jesús."
    ]
   ]
  ],
@@ -68,7 +67,7 @@
   ]
  ],
  "closing": [
-  "El servicio concluye con un momento de ministración donde el profeta ora por la libertad de la congregación frente al engaño y por la bendición de sus familias y trabajos."
+  "El profeta ora para que la iglesia sea libre del engaño y bendice familias y trabajos."
  ],
  "patron": "B",
  "momentos": [
@@ -112,6 +111,7 @@
  ],
  "inicio": 646,
  "cat": "ensenanza",
- "seo_title": "El Engaño II: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «El Engaño II»"
+ "seo_title": "El corazón endurecido en la Biblia: señales y cómo evitarlo | El Engaño II",
+ "h2_resumen": "Resumen de la prédica «El Engaño II»",
+ "h1": "El corazón endurecido en la Biblia: señales y cómo evitarlo"
 }

@@ -8,15 +8,15 @@
  "card_tag": "Alma",
  "dur": 5035,
  "cat": "ensenanza",
- "desc": "El Pastor Rodrigo Ordóñez aborda el concepto de amortizar el alma: someter los deseos y la voluntad a Dios para que el Espíritu Santo gobierne la vida del creyente. Prédica con video, resumen y versículos (Marcos 6:52, Salmo 24:7, Génesis 4:7). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Amortizando el alma, Alma, Pastor Rodrigo Ordóñez, Marcos 6:52, Salmo 24:7, Génesis 4:7",
- "lead": "El Pastor Rodrigo Ordóñez aborda el concepto de amortizar el alma: someter los deseos y la voluntad a Dios para que el Espíritu Santo gobierne la vida del creyente.",
+ "desc": "Morir al yo se parece a pagar una deuda: se va abonando. El Pastor Rodrigo Ordóñez explica cómo se amortiza el alma con el bautismo, la Santa Cena, la ofrenda y el servicio. Con video.",
+ "keywords": "Qué significa morir al yo según la Biblia, Amortizando el alma, Alma, Pastor Rodrigo Ordóñez, Marcos 6:52, Salmo 24:7, Génesis 4:7",
+ "lead": "Una deuda se amortiza abono por abono. El Pastor Rodrigo Ordóñez usa esa idea para explicar qué es morir al yo: cada día se le entrega algo más al Señor, hasta que gobierna él y no el alma.",
  "items": [
-  "<b>El reino y el arrepentimiento:</b> el tema central de la Biblia es el reino de Dios; el arrepentimiento es un cambio radical en la manera de pensar.",
-  "<b>La mente como puerta:</b> puede estar abierta al pecado (Génesis 4:7) o al Rey de gloria (Salmo 24:7).",
-  "<b>Amortizar el alma:</b> morir al «yo» es un proceso continuo, como amortizar una deuda.",
-  "<b>Cómo hacerlo:</b> el bautismo, la Santa Cena, la ofrenda y el servicio.",
-  "<b>Unidad y gobierno de Dios:</b> si el alma muere, el Rey de gloria gobierna."
+  "<b><b>Arrepentirse:</b></b> es cambiar de raíz la manera de pensar.",
+  "<b><b>La mente es una puerta:</b></b> se abre al pecado (Génesis 4:7) o al Rey de gloria (Salmo 24:7).",
+  "<b><b>Amortizar:</b></b> morir al yo es un proceso, como pagar una deuda.",
+  "<b><b>Los abonos:</b></b> el bautismo, la Santa Cena, la ofrenda y el servicio.",
+  "<b><b>El resultado:</b></b> gobierna Dios y hay unidad."
  ],
  "chips": [
   "Marcos 6:52",
@@ -36,33 +36,33 @@
  ],
  "sections": [
   [
-   "La importancia del reino y el arrepentimiento",
+   "El reino y la llave para entrar",
    [
-    "El pastor enfatiza que el tema central de la Biblia es el reino de Dios y que la llave para acceder a él es el arrepentimiento, definido no solo como sentir mal, sino como un cambio radical en la manera de pensar. Con Marcos 6:52 señala la dificultad de los apóstoles para renovar su mente."
+    "El tema central de la Biblia es el reino de Dios, y a él se entra por el arrepentimiento. Sentirse mal no alcanza: hay que cambiar de raíz la manera de pensar. A los apóstoles también les costó (Marcos 6:52)."
    ]
   ],
   [
    "La mente como puerta",
    [
-    "Describe la mente como una puerta espiritual que puede estar abierta al pecado (Génesis 4:7) o al Rey de gloria (Salmo 24:7), según los pensamientos y la dirección espiritual. Con Efesios 4:22-23 explica que la vida cristiana requiere despojarse del viejo hombre y ser renovados en el espíritu de la mente."
+    "Esa puerta puede abrirse al pecado (Génesis 4:7) o al Rey de gloria (Salmo 24:7), según los pensamientos. Efesios 4:22-23 pide despojarse del viejo hombre y renovar el espíritu de la mente."
    ]
   ],
   [
-   "El concepto de amortizar el alma",
+   "Qué es amortizar el alma",
    [
-    "Usando la metáfora financiera de amortizar una deuda, explica que morir al «yo» es un proceso continuo. Con 1 Corintios 15:31 y Filipenses 3:8-9 sostiene que hay que frenar las pasiones, costumbres y deseos del alma para que no sigan reinando."
+    "Morir al yo no se hace de una vez. «Cada día muero», escribe Pablo en 1 Corintios 15:31, y en Filipenses 3:8-9 cuenta lo que dejó. Las pasiones, costumbres y deseos del alma se frenan para que no sigan reinando."
    ]
   ],
   [
-   "Cómo amortizar el alma",
+   "Cómo se va abonando",
    [
-    "Detalla varias prácticas espirituales para este proceso. El bautismo representa la muerte y sepultura del viejo hombre (Romanos 6:3-5). La Santa Cena anuncia la muerte del Señor y aplica esa muerte al alma (1 Corintios 11:26). La ofrenda y el servicio son acciones donde el alma suele resistirse, pero el creyente elige seguir al espíritu (Juan 12:24-25; 1 Corintios 9:27)."
+    "El bautismo es la muerte y sepultura del viejo hombre (Romanos 6:3-5). La Santa Cena anuncia la muerte del Señor y aplica esa muerte al alma (1 Corintios 11:26). En la ofrenda y el servicio el alma suele resistirse, y ahí se elige seguir al espíritu (Juan 12:24-25; 1 Corintios 9:27)."
    ]
   ],
   [
-   "La unidad y el gobierno de Dios",
+   "Saúl, David y el gobierno de Dios",
    [
-    "Concluye que quienes logran amortizar su alma buscan la unidad con otros creyentes. Si el alma, representada por Saúl, muere, el Rey de gloria, representado por David, puede gobernar en prosperidad y victoria. Con Ezequiel 37:7 aplica la visión de los huesos secos a la unidad del cuerpo de Cristo."
+    "Saúl representa al alma y David al Rey de gloria. Cuando el primero muere, el segundo puede gobernar. De ahí sale también la unidad entre los creyentes, como los huesos secos que se juntaron en Ezequiel 37:7."
    ]
   ]
  ],
@@ -125,7 +125,7 @@
   ]
  ],
  "closing": [
-  "El predicador concluye que, si el alma muere, el Rey de gloria puede gobernar con prosperidad y victoria, y que ello lleva a la unidad entre los creyentes."
+  "Queda entregar al «Saulito» que cada uno lleva dentro, con sus ideas, sus sueños y sus decisiones, para que gobierne el Rey de gloria."
  ],
  "patron": "A",
  "momentos": [
@@ -168,6 +168,7 @@
   "¿Qué «Saúl» llevas dentro (enojo, depresión, capricho) y qué ayuda concreta le pedirías al Señor esta semana?"
  ],
  "inicio": 132,
- "seo_title": "Amortizando el alma: prédica, resumen y versículos — Pastor Rodrigo Ordóñez",
- "h2_resumen": "Resumen de la prédica «Amortizando el alma»"
+ "seo_title": "Qué significa morir al yo según la Biblia | Amortizando el alma",
+ "h2_resumen": "Resumen de la prédica «Amortizando el alma»",
+ "h1": "Qué significa morir al yo según la Biblia"
 }

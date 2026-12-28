@@ -8,16 +8,16 @@
  "card_tag": "Provisión",
  "dur": 4685,
  "cat": "ensenanza",
- "desc": "El Pastor Rodrigo Ordóñez aborda cómo vivir bajo la provisión y el plan de Dios en tiempos de crisis económica y global. Prédica con video, resumen y versículos (3 Juan 1:2, Eclesiastés 11:2, Proverbios 23:4-5). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "De la Escasez a la Sobreabundancia, Provisión, Pastor Rodrigo Ordóñez, 3 Juan 1:2, Eclesiastés 11:2, Proverbios 23:4-5",
- "lead": "El Pastor Rodrigo Ordóñez aborda cómo vivir bajo la provisión y el plan de Dios en tiempos de crisis económica y global.",
+ "desc": "A la viuda le quedaba lo último, y se lo dio primero a Elías. El Pastor Rodrigo Ordóñez enseña con 1 Reyes 17 qué hacer en tiempos de crisis económica. Con video y versículos.",
+ "keywords": "La viuda de Sarepta y Elías: cómo salir de la escasez, De la Escasez a la Sobreabundancia, Provisión, Pastor Rodrigo Ordóñez, 3 Juan 1:2, Eclesiastés 11:2, Proverbios 23:4-5",
+ "lead": "A la viuda de Sarepta le quedaba lo último y se lo dio primero al profeta. El Pastor Rodrigo Ordóñez parte de una crisis que hoy todos sienten y busca en la Biblia cómo se pasa de la escasez a la sobreabundancia.",
  "items": [
-  "<b>Conciencia de los tiempos:</b> advierte que se viven tiempos peligrosos y finales.",
-  "<b>La postura del cristiano:</b> aunque el mundo camina hacia la destrucción, los creyentes tienen un plan de rescate divino; conviene conocer los tiempos, como la tribu de Isacar.",
-  "<b>Prosperar el alma primero:</b> la prosperidad sigue a la del alma (3 Juan 1:2).",
-  "<b>Repartir la porción:</b> la abundancia es para compartir y bendecir (Eclesiastés 11:2).",
-  "No fatigarse por las riquezas (Proverbios 23:4-5) y refrenar la lengua (1 Pedro 3:10-11).",
-  "<b>Dar a Dios primero:</b> la viuda y Elías (1 Reyes 17:10-16)."
+  "<b><b>Conocer los tiempos:</b></b> como la tribu de Isacar, para saber qué hacer.",
+  "<b><b>El alma primero:</b></b> la prosperidad va detrás (3 Juan 1:2).",
+  "<b><b>Repartir:</b></b> la abundancia es para compartir (Eclesiastés 11:2).",
+  "<b><b>Sin afán:</b></b> las riquezas se hacen alas (Proverbios 23:4-5).",
+  "<b><b>La lengua:</b></b> refrenarla para ver días buenos (1 Pedro 3:10-11).",
+  "<b><b>Dar a Dios primero:</b></b> la viuda y Elías (1 Reyes 17:10-16)."
  ],
  "chips": [
   "3 Juan 1:2",
@@ -28,33 +28,34 @@
  ],
  "sections": [
   [
-   "Conciencia de los tiempos actuales",
+   "Tiempos de crisis",
    [
-    "El pastor advierte que se viven tiempos peligrosos y finales, y menciona señales de crisis económica y global."
+    "El pastor habla de tiempos peligrosos y finales, y señala la crisis económica y global como una de las señales."
    ]
   ],
   [
-   "La postura del cristiano ante la crisis",
+   "Qué hace el cristiano",
    [
-    "Afirma que, aunque el mundo camina hacia la destrucción, los creyentes tienen un plan de rescate divino. Enfatiza la importancia de conocer los tiempos, al estilo de la tribu de Isacar, para saber cómo actuar."
+    "El mundo camina hacia la destrucción y los creyentes tienen un plan de rescate. Conviene conocer los tiempos, como la tribu de Isacar, para saber cómo actuar."
    ]
   ],
   [
    "La receta de la sobreabundancia",
    [
-    "Comparte principios bíblicos para atraer la bendición. Primero, prosperar el alma, con 3 Juan 1:2, porque la prosperidad sigue a la del alma. Segundo, repartir la porción, con Eclesiastés 11:2, porque la abundancia que Dios da es para compartir y bendecir a otros. Tercero, sembrar abundantemente, pues quien siembra abundantemente cosechará abundantemente."
+    "Lo primero es prosperar el alma, porque la otra prosperidad la sigue (3 Juan 1:2). Lo segundo es repartir la porción: lo que Dios da es para compartir (Eclesiastés 11:2). Lo tercero, sembrar en abundancia para cosechar igual."
    ]
   ],
   [
    "No fatigarse por las riquezas",
    [
-    "Advierte sobre el peligro de obsesionarse con el dinero, con Proverbios 23:4-5: las riquezas se hacen alas y se van si se pone la mirada solo en ellas."
+    "Proverbios 23:4-5 dice que las riquezas se hacen alas y se van cuando uno solo tiene ojos para ellas."
    ]
   ],
   [
-   "Refrenar la lengua y dar a Dios primero",
+   "La lengua, y Dios primero",
    [
-    "Con 1 Pedro 3:10-11 enseña que, para amar la vida y ver días buenos, hay que refrenar la lengua del mal, apartarse del mal y buscar la paz. Con el relato de la viuda de Sarepta y el profeta Elías (1 Reyes 17:10-16) enseña que, al dar primero a Dios, Él suple la necesidad, aun en medio de la crisis."
+    "Para ver días buenos hay que refrenar la lengua, apartarse del mal y buscar la paz (1 Pedro 3:10-11).",
+    "La viuda de Sarepta dio primero lo que tenía para Elías, y no le faltó en medio de la crisis (1 Reyes 17:10-16)."
    ]
   ]
  ],
@@ -81,7 +82,7 @@
   ]
  ],
  "closing": [
-  "El mensaje cierra con el relato de la viuda y el profeta Elías: al dar a Dios primero, Él suple toda necesidad."
+  "Lo que la Biblia dice es la medicina, y hay que tomársela. La viuda lo hizo: dio primero a Dios y él suplió lo demás."
  ],
  "patron": "A",
  "momentos": [
@@ -124,6 +125,7 @@
   "¿En qué área de tu economía podrías pedirle hoy al Señor, de manera específica, su intervención sobrenatural?"
  ],
  "inicio": 116,
- "seo_title": "De la Escasez a la Sobreabundancia: prédica, resumen y versículos — Pastor Rodrigo Ordóñez",
- "h2_resumen": "Resumen de la prédica «De la Escasez a la Sobreabundancia»"
+ "seo_title": "La viuda de Sarepta y Elías: cómo salir de la escasez | De la Escasez a la Sobreabundancia",
+ "h2_resumen": "Resumen de la prédica «De la Escasez a la Sobreabundancia»",
+ "h1": "La viuda de Sarepta y Elías: cómo salir de la escasez"
 }

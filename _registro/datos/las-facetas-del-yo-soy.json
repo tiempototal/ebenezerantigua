@@ -8,9 +8,9 @@
  "card_tag": "Yo Soy",
  "dur": 5222,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García introduce las nueve facetas del «Yo Soy» de Jesucristo, la sanidad divina y la importancia de permanecer en la Palabra, en el marco de la Santa Cena. Prédica con video, resumen y versículos (Juan 14:6, Juan 10, Juan 11:25). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Las Facetas del Yo Soy, Yo Soy, Profeta Hugo García, Juan 14:6, Juan 10, Juan 11:25",
- "lead": "El Profeta Hugo García introduce las nueve facetas del «Yo Soy» de Jesucristo, la sanidad divina y la importancia de permanecer en la Palabra, en el marco de la Santa Cena.",
+ "desc": "El pan, la luz, la puerta, el camino, la resurrección: el Profeta Hugo García presenta nueve «Yo soy» de Jesús y explica qué es permanecer en su Palabra (Juan 8). Con video y citas.",
+ "keywords": "Los «Yo soy» de Jesús: lista de sus nombres y versículos, Las Facetas del Yo Soy, Yo Soy, Profeta Hugo García, Juan 14:6, Juan 10, Juan 11:25",
+ "lead": "Jesús dijo «Yo soy» y a cada vez le puso un nombre distinto: el pan, la luz, la puerta, el camino. El Profeta Hugo García presenta nueve de esas facetas y abre la serie con una condición para conocerlas: permanecer en la Palabra.",
  "items": [
   "Oración por sanidad, creyendo en la Santa Cena y en la fe en Jesús.",
   "<b>Nueve facetas del «Yo Soy»:</b> la verdad, la puerta de las ovejas, la vida, el viviente, el Alfa y la Omega, el pan de vida, la luz del mundo, el camino y la resurrección.",
@@ -96,7 +96,7 @@
   ]
  ],
  "closing": [
-  "La enseñanza concluye con la participación de la Santa Cena."
+  "Después de pedir perdón, la iglesia participó de la Santa Cena. Las demás partes de la serie toman estos nombres uno por uno."
  ],
  "patron": "C",
  "momentos": [
@@ -139,6 +139,7 @@
   "Antes de tomar la Santa Cena, ¿qué necesitas confesar y dejar en la sangre de Jesús para recibirla dignamente?"
  ],
  "inicio": 931,
- "seo_title": "Las Facetas del Yo Soy: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy»"
+ "seo_title": "Los «Yo soy» de Jesús: lista de sus nombres y versículos | Las Facetas del Yo Soy",
+ "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy»",
+ "h1": "Los «Yo soy» de Jesús: lista de sus nombres y versículos"
 }

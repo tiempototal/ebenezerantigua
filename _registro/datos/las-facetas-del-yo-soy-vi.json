@@ -8,9 +8,9 @@
  "card_tag": "Yo Soy",
  "dur": 4321,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García enseña sobre las facetas de Dios y cómo los creyentes pueden experimentar una vida plena a través de Cristo. Prédica con video, resumen y versículos (Mateo 6:5-8, Mateo 26:26, Hebreos 9:2-4). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Las Facetas del Yo Soy VI, Yo Soy, Profeta Hugo García, Mateo 6:5-8, Mateo 26:26, Hebreos 9:2-4",
- "lead": "El Profeta Hugo García enseña sobre las facetas de Dios y cómo los creyentes pueden experimentar una vida plena a través de Cristo.",
+ "desc": "Jesús se llamó a sí mismo el pan vivo que bajó del cielo. El Profeta Hugo García lo explica con Juan 6, la oración en el aposento y el lugar santísimo del tabernáculo. Con video.",
+ "keywords": "«Yo soy el pan vivo»: qué significa Juan 6:51, Las Facetas del Yo Soy VI, Yo Soy, Profeta Hugo García, Mateo 6:5-8, Mateo 26:26, Hebreos 9:2-4",
+ "lead": "Jesús tomó el pan, lo bendijo y dijo que su carne es verdadera comida. El Profeta Hugo García explica qué es comer de ese pan vivo, y lo une con la mesa del lugar santo y con el aposento donde se ora a puerta cerrada.",
  "items": [
   "Dios desea consolar y libertar a su pueblo.",
   "«Yo soy el pan vivo» (Juan 6).",
@@ -75,7 +75,7 @@
   ]
  ],
  "closing": [
-  "El servicio concluye con un tiempo de oración intercesora por las necesidades de los demás."
+  "El servicio terminó con la iglesia orando por las necesidades de otros."
  ],
  "patron": "C",
  "momentos": [
@@ -118,6 +118,7 @@
   "Cuando terminas de alabar, ¿te quedas en la puerta o entras al lugar santísimo? ¿Qué cambiaría si hablaras con Dios desde lo profundo del corazón?"
  ],
  "inicio": 1691,
- "seo_title": "Las Facetas del Yo Soy VI: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy VI»"
+ "seo_title": "«Yo soy el pan vivo»: qué significa Juan 6:51 | Las Facetas del Yo Soy VI",
+ "h2_resumen": "Resumen de la prédica «Las Facetas del Yo Soy VI»",
+ "h1": "«Yo soy el pan vivo»: qué significa Juan 6:51"
 }

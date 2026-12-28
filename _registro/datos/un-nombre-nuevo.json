@@ -8,9 +8,9 @@
  "card_tag": "Identidad",
  "dur": 5121,
  "cat": "ensenanza",
- "desc": "La Pastora Débora de García expone el tema «Un nombre nuevo», a partir de la promesa de Apocalipsis 2:17 sobre la piedrecita blanca y el nombre nuevo que el Señor dará a los que venzan. Prédica con video, resumen y versículos (Apocalipsis 2:17, Lucas 1:5-6, 59-63, Éxodo 2:10). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Un nombre nuevo, Identidad, Pastora Débora de García, Apocalipsis 2:17, Lucas 1:5-6, 59-63, Éxodo 2:10",
- "lead": "La Pastora Débora de García expone el tema «Un nombre nuevo», a partir de la promesa de Apocalipsis 2:17 sobre la piedrecita blanca y el nombre nuevo que el Señor dará a los que venzan.",
+ "desc": "Al que venza, el Señor le dará una piedrecita blanca con un nombre nuevo. La Pastora Débora de García explica qué dice un nombre de la identidad y cómo soltar el pasado. Con video y versículos.",
+ "keywords": "La piedrecita blanca y el nombre nuevo: qué significa Apocalipsis 2:17, Un nombre nuevo, Identidad, Pastora Débora de García, Apocalipsis 2:17, Lucas 1:5-6, 59-63, Éxodo 2:10",
+ "lead": "En Apocalipsis 2:17 el Señor promete al que venza una piedrecita blanca con un nombre nuevo. La Pastora Débora de García enseña qué tiene que ver ese nombre con la identidad, con el propósito y con los cambios de actitud que lo acompañan.",
  "items": [
   "<b>El significado de la identidad:</b> un nombre da identidad, y los nombres bíblicos a menudo señalan el propósito asignado por Dios.",
   "<b>Evolución espiritual:</b> seguir creciendo y no decrecer.",
@@ -48,7 +48,7 @@
   [
    "Superando el pasado y la amargura",
    [
-    "Advierte que la depresión suele ser un exceso de pasado. Enfatiza que hay que dejar atrás las cargas (Filipenses 3:12-14), pues Dios puede restaurar los años perdidos y posicionar a la persona donde debe estar. Con Rut 1:20 y Hebreos 12:14-15 advierte sobre el peligro de dejar que la amargura enraíce."
+    "Advierte que la depresión suele ser un exceso de pasado. Hay que dejar atrás las cargas (Filipenses 3:12-14), pues Dios puede restaurar los años perdidos y posicionar a la persona donde debe estar. Con Rut 1:20 y Hebreos 12:14-15 advierte sobre el peligro de dejar que la amargura enraíce."
    ]
   ],
   [
@@ -117,7 +117,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye llamando a seguir creciendo en Dios, dejar atrás el pasado y perseverar hasta el fin."
+  "Ester creció hasta su propósito y Saúl lo perdió. La pastora llama a seguir creciendo, soltar lo que quedó atrás y perseverar hasta el fin."
  ],
  "patron": "C",
  "momentos": [
@@ -160,6 +160,7 @@
   "¿Qué llamado crees que el Señor te dio desde antes de nacer, y qué te distrae de vivirlo?"
  ],
  "inicio": 276,
- "seo_title": "Un nombre nuevo: prédica, resumen y versículos — Pastora Débora de García",
- "h2_resumen": "Resumen de la prédica «Un nombre nuevo»"
+ "seo_title": "La piedrecita blanca y el nombre nuevo: qué significa Apocalipsis 2:17 | Un nombre nuevo",
+ "h2_resumen": "Resumen de la prédica «Un nombre nuevo»",
+ "h1": "La piedrecita blanca y el nombre nuevo: qué significa Apocalipsis 2:17"
 }

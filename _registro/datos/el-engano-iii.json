@@ -8,9 +8,9 @@
  "card_tag": "El Engaño",
  "dur": 5604,
  "cat": "ensenanza",
- "desc": "En la tercera parte de la serie «El Engaño», el Profeta Hugo García enseña sobre las espinas que ahogan la Palabra, la vanidad de la mente, la ignorancia, la tradición y el arrepentimiento, y termina con un llamado al altar. Prédica con video, resumen y versículos (Mateo 13:22, Efesios 4:17-18, Efesios 4:20-22). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "el engaño, arrepentimiento, mente, Mateo 13:22, Hugo García",
- "lead": "En la tercera parte de la serie «El Engaño», el Profeta Hugo García enseña sobre las espinas que ahogan la Palabra, la vanidad de la mente, la ignorancia, la tradición y el arrepentimiento, y termina con un llamado al altar.",
+ "desc": "El dinero es bueno en la billetera y malo en el corazón. El Profeta Hugo García explica la semilla entre espinos, la dureza del corazón y qué es la metanoia. Con video y versículos.",
+ "keywords": "El engaño de las riquezas: qué enseña Mateo 13:22, el engaño, arrepentimiento, mente, Mateo 13:22, Hugo García",
+ "lead": "El dinero es bueno en la billetera y malo en el corazón. El Profeta Hugo García lo dice al explicar la semilla que cayó entre espinos, y sigue con otras cosas que ahogan la Palabra: la vanidad de la mente, la ignorancia y la tradición.",
  "items": [
   "<b>Mateo 13:22:</b> la semilla entre espinos es quien oye la Palabra, pero las preocupaciones del mundo y el engaño de las riquezas la ahogan.",
   "<b>El dinero no es malo:</b> es bueno en la billetera y malo en el corazón.",
@@ -71,7 +71,7 @@
   [
    "La ignorancia, el bautismo y la dureza del corazón",
    [
-    "Dice que no se puede alegar ignorancia en las cosas de Dios. Menciona que el bautismo en agua es para quien tiene conciencia, tomando como ejemplo a Jesús a los treinta años. Indica que la causa de la ignorancia es la dureza del corazón, un corazón “de madera”, que el Señor desea cambiar por uno de carne."
+    "Dice que no se puede alegar ignorancia en las cosas de Dios. El bautismo en agua es para quien tiene conciencia; el ejemplo es Jesús, que se bautizó a los treinta años. Indica que la causa de la ignorancia es la dureza del corazón, un corazón “de madera”, que el Señor desea cambiar por uno de carne."
    ]
   ],
   [
@@ -134,8 +134,7 @@
   ]
  ],
  "closing": [
-  "En la última parte, el predicador exhorta a la iglesia a ser valiente y a dejar de esconderse en el pecado. Insiste en que Dios perdona pero exige ver acción y un cambio real, y dice que no solo vino a redimir, sino a consolar a quienes no sabían cómo salir de su pecado.",
-  "Declara que la sangre del cordero es suficiente, ora por la sanidad del cuerpo y decreta la anulación de toda palabra de maldición recibida, de la iniquidad familiar, de los miedos y de los temores. Pide a los asistentes que, al volver a sus hogares, pongan una “bandera de paz”, bendice sus medios de transporte y cierra con un aplauso al Señor mientras se entonan cánticos."
+  "Dios perdona, y también espera ver un cambio. El profeta pide a la iglesia dejar de esconderse en el pecado, ora por sanidad y manda a cada uno a poner en su casa una «bandera de paz»."
  ],
  "patron": "B",
  "momentos": [
@@ -178,6 +177,7 @@
   "Arrepentirse es cambiar la manera de pensar, de actuar y de caminar: ¿en cuál de las tres necesitas dar un paso concreto?"
  ],
  "inicio": 894,
- "seo_title": "El Engaño III: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «El Engaño III»"
+ "seo_title": "El engaño de las riquezas: qué enseña Mateo 13:22 | El Engaño III",
+ "h2_resumen": "Resumen de la prédica «El Engaño III»",
+ "h1": "El engaño de las riquezas: qué enseña Mateo 13:22"
 }

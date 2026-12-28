@@ -8,15 +8,15 @@
  "tag": "Profetas Menores",
  "card_tag": "Miqueas",
  "dur": 4734,
- "desc": "El Profeta Hugo García ofrece una enseñanza sobre el libro de Miqueas, destacando temas de restauración, obediencia y justicia divina dentro del contexto de los profetas menores. Prédica con video, resumen y versículos (Proverbios 28:19, Lucas 22:31, Rut 3:15). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "Miqueas, Profetas Menores, unción, rebeldía, obediencia, Hugo García",
- "lead": "El Profeta Hugo García ofrece una enseñanza sobre el libro de Miqueas, destacando temas de restauración, obediencia y justicia divina dentro del contexto de los profetas menores.",
+ "desc": "Siete capítulos, un nombre que es una pregunta y un campo lleno de figuras. El Profeta Hugo García introduce el libro de Miqueas: el trigo, la cebada, la unción y la obediencia. Con video.",
+ "keywords": "El libro de Miqueas: quién fue y qué enseña este profeta menor, Miqueas, Profetas Menores, unción, rebeldía, obediencia, Hugo García",
+ "lead": "El nombre Miqueas es una pregunta: «¿Quién es como Jehová?». El Profeta Hugo García presenta a este profeta menor, explica qué ve en sus siete capítulos y en el campo donde vivió.",
  "items": [
-  "<b>Introducción a Miqueas:</b> su nombre significa «¿Quién es como Jehová?» y sus siete capítulos representan la perfección y el perfeccionamiento del pueblo de Dios.",
-  "<b>Contexto profético y social:</b> el trigo, la cebada y los viñedos como figuras espirituales.",
-  "<b>La unción y la victoria:</b> la unción del Espíritu Santo rompe los yugos de esclavitud (Isaías 10:27).",
-  "<b>Rebeldía y falsas doctrinas:</b> los destructores serán destruidos (Isaías 33:1).",
-  "<b>Obediencia y bendición:</b> quienes temen al Señor recibirán su defensa y verán milagros."
+  "<b><b>El nombre:</b></b> «¿Quién es como Jehová?».",
+  "<b><b>Siete capítulos:</b></b> hablan de perfección.",
+  "<b><b>El campo:</b></b> trigo, cebada y viñas como figuras espirituales.",
+  "<b><b>La unción:</b></b> rompe los yugos (Isaías 10:27).",
+  "<b><b>La rebeldía:</b></b> los destructores serán destruidos (Isaías 33:1)."
  ],
  "chips": [
   "Proverbios 28:19",
@@ -31,27 +31,27 @@
  ],
  "sections": [
   [
-   "Introducción a Miqueas",
+   "Quién fue Miqueas",
    [
-    "El predicador explica que el nombre Miqueas significa «¿Quién es como Jehová?» y señala que sus siete capítulos representan la perfección y el perfeccionamiento del pueblo de Dios a través de la profecía."
+    "Su nombre significa «¿Quién es como Jehová?». Los siete capítulos del libro representan para el profeta la perfección, y cómo Dios va perfeccionando a su pueblo por medio de la profecía."
    ]
   ],
   [
-   "Contexto profético y social",
+   "El campo de Miqueas y sus figuras",
    [
-    "Describe el territorio de Miqueas como una zona rural con desafíos sociales y analiza como figuras espirituales la actividad agropecuaria (provisión), el trigo (zaranda, Lucas 22:31), la cebada (Rut 3:15) y los viñedos (gozo, Cantares 7:11-12). Con Proverbios 28:19 relaciona el trabajo con la provisión."
+    "Miqueas vivió en una zona rural con problemas sociales. El trabajo del campo habla de provisión (Proverbios 28:19); el trigo, de la zaranda (Lucas 22:31); la cebada aparece en Rut 3:15, y los viñedos son gozo (Cantares 7:11-12)."
    ]
   ],
   [
-   "La unción y la victoria",
+   "La unción que rompe el yugo",
    [
-    "Enfatiza que la unción del Espíritu Santo es necesaria para romper los yugos de esclavitud y alcanzar la victoria (Isaías 10:27), e insta a los oyentes a ordenar su casa (2 Reyes 20:7) y mantener una mente alineada con Cristo."
+    "El yugo se quiebra a causa de la unción (Isaías 10:27). El profeta pide ordenar la casa (2 Reyes 20:7) y mantener la mente alineada con Cristo."
    ]
   ],
   [
-   "Destrucción de la rebeldía y falsas doctrinas",
+   "Contra la rebeldía y los profetas falsos",
    [
-    "Dedica una sección a la advertencia contra la rebeldía, la codicia y los profetas falsos, citando la relación de Miqueas con Isaías 33:1 para resaltar que los destructores serán destruidos. Con 1 Samuel 15:23 compara la rebeldía con el pecado de adivinación."
+    "Isaías 33:1 anuncia que los destructores serán destruidos. La rebeldía se compara con el pecado de adivinación (1 Samuel 15:23), y a su lado van la codicia y la falsa profecía."
    ]
   ]
  ],
@@ -94,7 +94,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye con un llamado a la obediencia total a la voz de Dios, asegurando que quienes temen al Señor recibirán su defensa y verán milagros."
+  "Quien teme al Señor y le obedece tiene su defensa y verá milagros. Con esa promesa despide el profeta esta primera parte."
  ],
  "patron": "B",
  "momentos": [
@@ -138,6 +138,7 @@
  ],
  "inicio": 461,
  "cat": "ensenanza",
- "seo_title": "Profetas Menores – Miqueas: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «Profetas Menores – Miqueas»"
+ "seo_title": "El libro de Miqueas: quién fue y qué enseña este profeta menor | Profetas Menores – Miqueas",
+ "h2_resumen": "Resumen de la prédica «Profetas Menores – Miqueas»",
+ "h1": "El libro de Miqueas: quién fue y qué enseña este profeta menor"
 }

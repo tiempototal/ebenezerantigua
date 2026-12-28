@@ -8,15 +8,15 @@
  "card_tag": "Perdón y pasado",
  "dur": 5604,
  "cat": "ensenanza",
- "desc": "El Profeta Hugo García presenta el mensaje «El Olvido», sobre la necesidad de dejar atrás el pasado y aprender a perdonar para alcanzar la bendición de Dios. Prédica con video, resumen y versículos (Génesis 40:23, Salmo 9:18, Hebreos 6:10). Iglesia Cristiana Ebenezer Antigua, Antigua Guatemala.",
- "keywords": "El Olvido, Perdón y pasado, Profeta Hugo García, Génesis 40:23, Salmo 9:18, Hebreos 6:10",
- "lead": "El Profeta Hugo García presenta el mensaje «El Olvido», sobre la necesidad de dejar atrás el pasado y aprender a perdonar para alcanzar la bendición de Dios.",
+ "desc": "¿Cómo soltar un pasado que todavía duele? El Profeta Hugo García enseña qué conviene olvidar y qué no: el dolor se entrega a Dios, pero al prójimo y a los hijos se les recuerda. Con video y Génesis 40:23.",
+ "keywords": "Cómo dejar atrás el pasado con la ayuda de Dios, El Olvido, Perdón y pasado, Profeta Hugo García, Génesis 40:23, Salmo 9:18, Hebreos 6:10",
+ "lead": "Hay un pasado que duele y conviene soltarlo, y hay personas a las que no se debe olvidar. El Profeta Hugo García separa esas dos cosas en «El Olvido»: el dolor se le entrega a Dios, y al prójimo y a los hijos se les tiene presentes.",
  "items": [
-  "Dejar atrás las experiencias dolorosas para marcar la vida con lo nuevo.",
-  "<b>No olvidar al prójimo que necesita ayuda (Génesis 40:</b>23; Hebreos 6:10).",
-  "<b>Dios no olvida al necesitado (Salmo 9:</b>18).",
-  "<b>La responsabilidad parental:</b> la analogía del avestruz (Job 39:13-15).",
-  "Sabiduría, inteligencia y orden."
+  "<b>Soltar el pasado:</b> Dios quiere marcar la vida con lo nuevo.",
+  "<b>Recordar al que ayudó:</b> el copero se olvidó de José (Génesis 40:23).",
+  "<b>Dios no olvida:</b> ni al necesitado (Salmo 9:18) ni el amor mostrado a los santos (Hebreos 6:10).",
+  "<b>Cuidar a los hijos:</b> el avestruz descuida sus huevos (Job 39:13-15).",
+  "<b>Vivir con orden:</b> la falta de sabiduría destruye, y el orden protege a la familia."
  ],
  "chips": [
   "Génesis 40:23",
@@ -28,25 +28,27 @@
   [
    "La superación del pasado",
    [
-    "Explica que Dios desea que el creyente olvide las experiencias dolorosas o inicuas del pasado para marcar su vida con lo nuevo, y que la guerra en el alma ocurre cuando el enemigo insiste en recordar errores ya superados."
+    "Dios quiere que el creyente olvide las experiencias dolorosas o inicuas para marcar su vida con lo nuevo. La guerra en el alma, explica el profeta, llega cuando el enemigo insiste en recordar errores ya superados.",
+    "Sobre ese cambio en la manera de pensar hay más en <a href=\"../../blog/como-renovar-la-mente/\">cómo renovar la mente según la Biblia</a>."
    ]
   ],
   [
    "El deber de no olvidar al prójimo",
    [
-    "Con la historia de José y el jefe de los coperos (Génesis 40:23) destaca la importancia de no olvidar a quienes necesitan ayuda. Con el Salmo 9:18 enseña que el necesitado no será olvidado para siempre y con Hebreos 6:10 que Dios no es injusto para olvidar la obra y el amor mostrado a los santos."
+    "José interpretó el sueño del jefe de los coperos, y el copero, ya de vuelta en su puesto, se olvidó de él (Génesis 40:23). De ahí sale el llamado a tener presente a quien necesita ayuda.",
+    "El Salmo 9:18 promete que el necesitado no será olvidado para siempre, y Hebreos 6:10 dice que Dios no es injusto para olvidar la obra y el amor mostrado a los santos."
    ]
   ],
   [
-   "La responsabilidad parental",
+   "La responsabilidad de los padres",
    [
-    "Con la analogía del avestruz (Job 39:13-15) advierte sobre el descuido de los hijos e insta a los padres a proveer no solo bienes materiales, sino a sembrar la Palabra de Dios y los principios bíblicos en ellos."
+    "El avestruz de Job 39:13-15 deja sus huevos y se olvida de ellos. Con esa imagen advierte sobre el descuido de los hijos: además de darles lo material, los padres tienen que sembrar en ellos la Palabra de Dios."
    ]
   ],
   [
    "Sabiduría, inteligencia y orden",
    [
-    "Explica que la falta de sabiduría lleva a situaciones destructivas, y que un estilo de vida ordenado, enfocado en el reino de Dios y su justicia, trae bendición y protege a la familia."
+    "La falta de sabiduría lleva a situaciones destructivas. Una vida ordenada, que busca primero el reino de Dios y su justicia, trae bendición y protege a la familia."
    ]
   ]
  ],
@@ -69,7 +71,7 @@
   ]
  ],
  "closing": [
-  "El mensaje concluye con un llamado al altar para entregar el dolor a Dios y recibir una nueva vida, prosperidad y restauración."
+  "El profeta llama a pasar al altar para entregarle a Dios el dolor y recibir de él una vida nueva."
  ],
  "patron": "C",
  "momentos": [
@@ -112,6 +114,7 @@
   "¿Qué es lo mejor que puedes dejarles a tus hijos o a quienes te rodean, además de lo material?"
  ],
  "inicio": 803,
- "seo_title": "El Olvido: prédica, resumen y versículos — Profeta Hugo García",
- "h2_resumen": "Resumen de la prédica «El Olvido»"
+ "seo_title": "Cómo dejar atrás el pasado con la ayuda de Dios | El Olvido",
+ "h2_resumen": "Resumen de la prédica «El Olvido»",
+ "h1": "Cómo dejar atrás el pasado con la ayuda de Dios"
 }

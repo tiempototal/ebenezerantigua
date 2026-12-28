@@ -187,6 +187,8 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '.cx-p{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}.cx-p .pav{width:76px;height:76px;border-radius:50%;overflow:hidden;border:3px solid rgba(226,182,89,.75);background:#3b1220;display:grid;place-items:center;color:#f0cf7a;font-family:Georgia,serif;font-size:1.5rem}.cx-p .pav img{width:100%;height:100%;object-fit:cover}'
  '.cx-p b{display:block;font-size:1.15rem}.cx-p span{display:block;font-size:.84rem;color:var(--brown2)}.cx-p q{display:block;margin:.6rem 0;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--wine)}.cx-p .st{font-size:.85rem;margin:.4rem 0}.cx-p a{font-weight:700;font-size:.88rem}'
  '@media(max-width:700px){.mq{padding:1.2rem 1.1rem 1rem 1.2rem}.mq blockquote p{font-size:1.12rem}.pq p{font-size:1.22rem}}</style>')
+H1_CSS = ('<style id="h1s">.hero .ot{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,5.4vw,3.8rem);line-height:1.08;letter-spacing:-.01em;margin:0}'
+          'article>.h1s{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.18;color:var(--wine);margin:0 0 1rem;text-wrap:balance}@media(max-width:900px){article>.h1s{margin-top:.9rem}}</style>')
 PAT = {'A': dict(mh='Lo mejor de la prédica, palabra por palabra', mi='Estos fragmentos son transcripción literal de lo que se dijo; la puntuación se añadió para leerlos mejor.', rh='Para pensar esta semana'),
        'B': dict(mh='Momentos para escuchar con calma', mi='Palabras textuales del predicador, tomadas de los subtítulos del video. Toca el minuto para oírlas en su voz.', rh='Para llevar a casa'),
        'C': dict(mh='Lo que se dijo desde el púlpito', mi='Fragmentos tal como se pronunciaron (con puntuación añadida) y el minuto exacto del video.', rh='Para conversar en tu casa')}
@@ -203,7 +205,9 @@ def build_page(s):
     old_d = 'Resumen y artículo de la enseñanza «La Luz» del Pastor Rodrigo Ordóñez: ser luz en medio de la oscuridad de los tiempos finales. Ebenezer Antigua.'
     full = s['title'] if (cat == 'blog' and s['speaker'] == 'Ebenezer Antigua') else f'{s["title"]} — {s["speaker"]}'
     if cat == 'pampanitos': full = s['title'] + ', clase bíblica para niños'
-    if s.get('seo_title') and cat in ('ensenanza', 'discipulado', 'otro'): full = s['seo_title']   # título SEO (el H1 sigue siendo s['title'])
+    if s.get('seo_title') and cat in ('ensenanza', 'discipulado', 'otro'): full = s['seo_title']   # título SEO (el H1 es s['h1'] si existe; si no, s['title'])
+    h1 = s.get('h1')   # H1 buscable al abrir el artículo; el título original queda arriba, igual a la vista
+    if h1: full = f'{h1} | {s["title"]}'
     t = t.replace(old_t, full).replace(old_d, s['desc']).replace('9Gu2oq3Za-E', s['id']).replace('ensenanzas/la-luz/', f'{art_dir(cat)}/{s["slug"]}/')
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     j = json.loads(m.group(1))
@@ -215,7 +219,8 @@ def build_page(s):
     for e in j['@graph']:
         ty = e.get('@type')
         if ty == 'Article':
-            e.update(headline=full, name=s['title'], description=s['desc'], datePublished=pub, dateModified=TODAY, keywords=s['keywords'], about=s['title'])
+            e.update(headline=h1 or full, name=s['title'], description=s['desc'], datePublished=pub, dateModified=TODAY, keywords=s['keywords'], about=s['title'])
+            if h1: e['alternativeHeadline'] = s['title']
         elif ty == 'BreadcrumbList':
             it = e['itemListElement'][:2]
             if cat == 'blog': it[1] = {'@type': 'ListItem', 'position': 2, 'name': 'Blog', 'item': BLOG_URL}
@@ -229,7 +234,7 @@ def build_page(s):
     if cat == 'pampanitos':
         k0 = T.index('<aside class="cta">'); k1 = T.index('<nav class="pn"')
         return PKM.render(s, t, dict(mmss=mmss, reg=reg, SEEK_JS=SEEK_JS, cta=T[k0:k1]))
-    pre = t[:t.index('<main>')].replace('</head>', V2_CSS + '</head>', 1); post = t[t.index('<footer'):]
+    pre = t[:t.index('<main>')].replace('</head>', V2_CSS + (H1_CSS if h1 else '') + '</head>', 1); post = t[t.index('<footer'):]
     words = sum(len(plain(x).split()) for x in s['items'] + [p for _, ps in s['sections'] for p in ps] + s['closing'] + [v[1] for v in s['verses']] + [m_['txt'] for m_ in mom])
     mins = max(3, math.ceil(words / 200))
     sl = largo(s['date'])
@@ -309,14 +314,15 @@ def build_page(s):
     bc = '<a href="../../">Inicio</a>' + ('<a href="../../blog/">Blog</a>' if cat == 'blog' else '<a href="../../ensenanzas/">Enseñanzas</a>') + (f'<a href="../../{list_dir(cat)}/">{ci["label"]}</a>' if ci else '') + f'<span>{esc(s["title"])}</span>'
     meta = f'<span>{spk_html(s["speaker"])}</span>' + (f'<span>·</span><span>{sl}</span>' if not ci else '') + f'<span>·</span><span>{mins} min de lectura</span>'
     cap = (f'Video de la enseñanza, {sl}. ' if not ci else 'Video del mensaje. ')
+    T0 = f'<p class="ot">{esc(s["title"])}</p>' if h1 else f'<h1>{esc(s["title"])}</h1>'
     hero = (f'<main><section class="hero"><div class="w wide"><div class="hw yt"><div class="ht"><nav class="bc" aria-label="Migas de pan">{bc}</nav>'
-            f'<div class="eyebrow">{esc(s["tag"])} · {ci["one"] if ci else "Enseñanza"}</div><h1>{esc(s["title"])}</h1><div class="meta">{meta}</div></div>'
+            f'<div class="eyebrow">{esc(s["tag"])} · {ci["one"] if ci else "Enseñanza"}</div>{T0}<div class="meta">{meta}</div></div>'
             f'<figure class="hf yt vid" id="video"><iframe src="https://www.youtube-nocookie.com/embed/{s["id"]}?enablejsapi=1&origin=https://ebenezerantigua.com{("&start=%d" % int(s["inicio"])) if s.get("inicio") else ""}" title="{esc(full)}" allow="accelerometer; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
             f'<figcaption>{cap}<a href="https://www.youtube.com/watch?v={s["id"]}" target="_blank" rel="noopener">Ver en YouTube</a></figcaption></figure></div></div></section>'+SEEK_JS+'\n')
     tocs = ('<div class="w art two"><aside class="tocs" aria-label="Índice de la enseñanza"><nav class="toc" aria-label="Contenido"><b>En esta página</b><ol>'
             + ''.join(f'<li><a href="#{a}">{esc(b)}</a></li>' for a, b in toc)
             + '</ol><div class="tp" aria-hidden="true"><span><i></i></span><small>Leído <em>0%</em></small></div></nav></aside>')
-    art = f'<article><p class="lead">{esc(s["lead"])}</p>' + top_h + ''.join(h_ for _, _, h_ in seq)
+    art = '<article>' + (f'<h1 class="h1s">{esc(h1)}</h1>' if h1 else '') + f'<p class="lead">{esc(s["lead"])}</p>' + top_h + ''.join(h_ for _, _, h_ in seq)
     k = T.index('<p class="nota">'); k2 = T.index('<nav class="pn"')
     art += T[k:k2]
     lst = bycat(cat)

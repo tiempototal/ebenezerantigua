@@ -1,0 +1,67 @@
+[
+ {
+  "@type": [
+   "Church",
+   "LocalBusiness"
+  ],
+  "@id": "https://ebenezerantigua.com/#church",
+  "name": "Ebenezer Antigua — Iglesia de Cristo La Vid Verdadera",
+  "alternateName": "Ministerios Ebenezer Antigua",
+  "url": "https://ebenezerantigua.com/",
+  "telephone": "+502 4028-7989",
+  "email": "oficina.lvv@gmail.com",
+  "image": "https://ebenezerantigua.com/fotos/biblia.jpg",
+  "logo": "https://ebenezerantigua.com/apple-touch-icon.png",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "El Jícaro, Callejón Tampiscal y Callejón Bolaños, Zona 4",
+   "addressLocality": "Jocotenango",
+   "addressRegion": "Sacatepéquez",
+   "addressCountry": "GT"
+  },
+  "areaServed": [
+   "La Antigua Guatemala",
+   "Jocotenango",
+   "Sacatepéquez"
+  ],
+  "openingHoursSpecification": [
+   {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Sunday",
+    "opens": "08:30",
+    "closes": "11:00"
+   },
+   {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Tuesday",
+     "Friday"
+    ],
+    "opens": "19:00",
+    "closes": "21:00"
+   },
+   {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Saturday",
+    "opens": "17:30",
+    "closes": "19:30"
+   }
+  ],
+  "sameAs": [
+   "https://www.youtube.com/@ebenezerantigua",
+   "https://t.me/EbenezerAntigua",
+   "https://www.instagram.com/ebenezerantigua/",
+   "https://www.facebook.com/ebenezerantiguagt"
+  ]
+ },
+ {
+  "@type": "WebSite",
+  "@id": "https://ebenezerantigua.com/#website",
+  "url": "https://ebenezerantigua.com/",
+  "name": "Ebenezer Antigua",
+  "inLanguage": "es-GT",
+  "publisher": {
+   "@id": "https://ebenezerantigua.com/#church"
+  }
+ }
+]

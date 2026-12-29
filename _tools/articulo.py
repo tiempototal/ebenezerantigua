@@ -6,6 +6,7 @@ Escribe blog/<slug>/index.html, corrige las tarjetas que lo anuncian en otras p�
   CITA    la frase no es literal en la prédica (no genera la página)
   FRASE   texto entre «» que no aparece en las prédicas usadas ni en sus versículos
   REDACCION  señal de texto en serie (revisar.py)
+Con RAIZ=True en la ficha es una página de la iglesia (jóvenes, horarios…): se escribe en /<slug>/, sin fecha ni «Blog».
 Volver a ejecutarlo da el mismo resultado."""
 import sys,re,json,html,glob,os
 from PIL import Image
@@ -13,13 +14,14 @@ AQUI=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(AQUI)+'/';sys.
 import articulo_dibujos as dib
 from revisar import SENALES
 U='https://ebenezerantigua.com/'
-V='3'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
+V='4'                       # subir cuando cambien blog/articulo.css o blog/articulo.js
 MES='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
 NUM='cero una dos tres cuatro cinco seis siete ocho nueve'.split()
 FOTOS={'Profeta Hugo García':('hugo-azul.jpg','50% 20%'),'Pastor Rodrigo Ordóñez':('rodrigo-hd.jpg','50% 20%'),'Pastora Débora de García':('debora-hd.jpg','50% 12%'),'Anciano José Carlos Méndez':('mendez-hd.jpg','50% 15%'),'Anciano Estuardo Soto':('cruz-hd.jpg','30% 12%')}
 AVISOS={'cena':('1','dom','Santa Cena: primer domingo de cada mes','9:00 am en Jocotenango. Ver horarios','index.html#horarios'),
  'jueves':('7','pm','Discipulados en casas, todos los jueves','7:00 a 8:00 pm, en seis zonas de Sacatepéquez. Ver zonas','discipulado-en-casas-sacatepequez/'),
  'domingo':('9','am','Servicio de los domingos','Oración 8:30 am y servicio 9:00 am, en Jocotenango. Ver horarios','index.html#horarios'),
+ 'sabado':('5:30','pm','Reunión de jóvenes, todos los sábados','5:30 pm en Jocotenango. Cómo llegar','iglesia-en-jocotenango/#como-llegar'),
  '31dic':('31','dic','Proclama Profética: 31 de diciembre','En Explanada 5. Los detalles están en nuestras redes. Ver Telegram','https://t.me/EbenezerAntigua')}
 E_=html.escape
 plano=lambda x:re.sub(r'\s+',' ',html.unescape(re.sub(r'<svg.*?</svg>|<[^>]+>',' ',x,flags=re.S))).strip()
@@ -30,7 +32,7 @@ class Articulo:
     def __init__(s,slug):
         s.slug=slug; s.D={}; s.n=0
         marca=lambda f:lambda *a:'\x01'+f(*a)+'\x02'   # marca cada pieza para revisar el hilo; se quita al armar la página
-        g={k:marca(getattr(s,k)) for k in 'cita dos compara pasos escalera versos pestanas mano guia linea libros lampara barras dibujo'.split()}
+        g={k:marca(getattr(s,k)) for k in 'cita dos compara pasos escalera versos pestanas mano guia linea libros lampara barras dibujo mapa'.split()}
         src=open(R+f'_registro/libres/{slug}.py',encoding='utf-8').read()
         m=re.search(r'^FUENTES=(\[.*?^\])',src,re.S|re.M); s.F=eval(m[1])
         for k,sl,_ in s.F: s.D[k]=json.load(open(R+f'_registro/datos/{sl}.json',encoding='utf-8'))
@@ -78,6 +80,7 @@ class Articulo:
     def lampara(s,a,b): return f'<button type="button" class="lam2" aria-pressed="false">{dib.D["lampara"]}<span class="a">{a}</span><span class="b">{b}</span></button>'
     def barras(s,*it): return '<ul class="bar3 rv">'+''.join(f'<li><b>{t}</b><span><i style="--w:{w}%"></i></span>{x}</li>' for w,t,x in it)+'</ul>'
     def dibujo(s,k,pie=''): return f'<figure class="dib rv">{dib.D[k]}'+(f'<figcaption>{pie}</figcaption>' if pie else '')+'</figure>'
+    def mapa(s): return '<div class="mapa"><iframe title="Mapa de Ebenezer Antigua en Jocotenango, Sacatepéquez" src="https://www.google.com/maps?q=Ebenezer+Antigua+Jocotenango+Sacatepequez&amp;t=h&amp;z=17&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><a class="cop" href="https://www.google.com/maps/search/?api=1&amp;query=Ebenezer+Antigua+Jocotenango" target="_blank" rel="noopener">Abrir en Google Maps</a></div>'
     # --- página ---
     def base(s):
         c=[sum(d['cat'] not in('blog','discipulado') for d in s.D.values()),sum(d['cat']=='blog' for d in s.D.values()),sum(d['cat']=='discipulado' for d in s.D.values())]
@@ -85,7 +88,7 @@ class Articulo:
         return ' y '.join([', '.join(p[:-1]),p[-1]]) if len(p)>1 else p[0]
     def cuerpo(s):
         g=s.g; S=g['SECCIONES']; FAQ=g['PREGUNTAS']
-        toc=''.join(f'<li><a href="#{i}">{c}</a></li>' for i,_,c,_ in S)+'<li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#predicas">Prédicas usadas</a></li>'
+        toc=''.join(f'<li><a href="#{i}">{c}</a></li>' for i,_,c,_ in S)+'<li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#predicas">'+("Prédicas citadas" if g.get("RAIZ") else "Prédicas usadas")+'</a></li>'
         s.hilo=[]
         for i,_,_,b in S:
             if b.strip().startswith('\x01'): s.hilo.append(f'HILO {i}: la sección abre con una pieza, falta un párrafo antes')
@@ -101,19 +104,28 @@ class Articulo:
         return f'''<aside class="tocs" aria-label="Índice del artículo"><nav class="toc" aria-label="Contenido"><b>En esta página</b><ol>{toc}</ol><div class="tp"><span><i></i></span><small><em>0%</em> leído</small></div></nav></aside>
 <article><p class="lead">{g["LEAD"]}</p>{av}{secs}
 <section id="preguntas-frecuentes"><h2>Preguntas frecuentes</h2>{faq}</section>
-<section id="predicas"><h2>De dónde sale este artículo</h2><p>{g.get("ORIGEN") or "Son enseñanzas de nuestra iglesia, y cada una tiene su video."}</p><ol class="fu">{fu}</ol></section></article>
+<section id="predicas"><h2>{"Las prédicas que citamos" if g.get("RAIZ") else "De dónde sale este artículo"}</h2><p>{g.get("ORIGEN") or "Son enseñanzas de nuestra iglesia, y cada una tiene su video."}</p><ol class="fu">{fu}</ol></section></article>
 '''
     def generar(s):
         g=s.g; t=open(AQUI+'/plantilla-articulo.html',encoding='utf-8').read(); b=s.cuerpo(); txt=plano(b); W=len(txt.split())
-        w,h=Image.open(R+g['FOTO']).size; pg=U+f'blog/{s.slug}/'; ig={'@id':U+'#church'}
+        w,h=Image.open(R+g['FOTO']).size; raiz=g.get('RAIZ'); pg=U+('' if raiz else 'blog/')+s.slug+'/'; ig={'@id':U+'#church'}
         ld=json.load(open(AQUI+'/plantilla-articulo.json',encoding='utf-8'))+[
          {'@type':'Article','@id':pg+'#page','url':pg,'headline':g['TITULO'],'name':g['TITULO'],'description':g['DESC'],'inLanguage':'es-GT','datePublished':g['PUBLICADO'],'dateModified':g['MODIFICADO'],'image':U+g['FOTO'],'isPartOf':{'@id':U+'#website'},'author':ig,'publisher':ig,'mainEntityOfPage':pg,'about':g['CLAVE'],'keywords':g['CLAVE'],'wordCount':W,'isBasedOn':[U+s.ruta(k) for k in s.D]},
          {'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i,'name':n,'item':u} for i,(n,u) in enumerate([('Inicio',U),('Blog',U+'blog/'),(g['TITULO'],pg)],1)]},
          {'@type':'FAQPage','mainEntity':[{'@type':'Question','name':plano(q),'acceptedAnswer':{'@type':'Answer','text':plano(a)}} for q,a in g['PREGUNTAS']]}]
+        if raiz:   # página de la iglesia, no artículo
+            a=ld[-3]; a['@type']='WebPage'; [a.pop(k) for k in ('wordCount','isBasedOn','keywords')]; a['about']=ig
+            ld[-2]['itemListElement']=[{'@type':'ListItem','position':i,'name':n,'item':u} for i,(n,u) in enumerate([('Inicio',U),(g['TITULO'],pg)],1)]
         r=dict(V=V,SLUG=s.slug,TITULO=E_(g['TITULO']),DESC=E_(g['DESC']),SECCION=g['SECCION'],PUBLICADO=g['PUBLICADO'],MODIFICADO=g['MODIFICADO'],FOTO=g['FOTO'],W=w,H=h,ALT=E_(g['ALT']),POS=g.get('POS','50% 50%'),MIN=max(2,round(W/200)),BASE=s.base(),CUERPO=b,SIGUE=''.join(tarjeta(u) for u in g['SIGUE']),
           LD=json.dumps({'@context':'https://schema.org','@graph':ld},ensure_ascii=False).replace('</','<\\/'))
         t=re.sub(r'@@(\w+)@@',lambda m:str(r[m[1]]),t)
-        os.makedirs(R+f'blog/{s.slug}',exist_ok=True); open(R+f'blog/{s.slug}/index.html','w',encoding='utf-8').write(t)
+        if raiz:
+            t=t.replace(U+f'blog/{s.slug}/',pg).replace('../../','../').replace('content="article"','content="website"')
+            t=re.sub(r'<meta property="article:[^>]*>','',t); t=t.replace('<a href="../blog/">Blog</a><span>','<span>',1)
+            t=re.sub(r'<div class="meta">.*?</div>','<div class="meta"><span>Ebenezer Antigua, La Vid Verdadera</span><span>·</span><span>Jocotenango, Sacatepéquez</span></div>',t,count=1,flags=re.S)
+            if g.get('PROP'): t=t.replace('style="--pos:','style="aspect-ratio:'+g['PROP']+';--pos:',1)
+            t=t.replace('Índice del artículo','Índice de la página')
+        d=R+('' if raiz else 'blog/')+s.slug; os.makedirs(d,exist_ok=True); open(d+'/index.html','w',encoding='utf-8').write(t)
         s.avisos(b,W)
     def avisos(s,b,W):
         g=s.g; av=list(s.hilo)
@@ -142,7 +154,7 @@ def ficha(u):
 def tarjeta(u):
     if u=='ensenanzas/': e,t,x='Enseñanzas','Enseñanzas y prédicas','Video, resumen y versículos de cada enseñanza de Ebenezer Antigua.'
     else:
-        p=R+'_registro/libres/'+u.split('/')[1]+'.py' if u.startswith('blog/') else ''
+        p=R+'_registro/libres/'+u.strip('/').split('/')[-1]+'.py'
         if p and os.path.exists(p):
             c=open(p,encoding='utf-8').read(); v=lambda k:eval(re.search(rf'^{k}=(.*)$',c,re.M)[1]); e,t,x=v('SECCION'),v('TITULO'),v('DESC')
         else: e,t,x=ficha(u)
@@ -153,9 +165,9 @@ def tarjetas_ajenas(slugs):
     for f in glob.glob(R+'**/index.html',recursive=True):
         t0=t=open(f,encoding='utf-8',newline='').read()
         for sl in slugs:
-            if f'blog/{sl}/' not in t and f'"{sl}/' not in t: continue
+            if f'/{sl}/"' not in t and f'"{sl}/' not in t: continue
             x=corta(re.search(r'<span>(.*)</span>',tarjeta(f'blog/{sl}/'))[1])
-            t=re.sub(rf'(<a class="rc" href="(?:[./]*blog/|\.\./|/blog/)?{sl}/"[^>]*><small>[^<]*</small><b>[^<]*</b><span>)[^<]*(</span>)',lambda m:m[1]+x+m[2],t)
+            t=re.sub(rf'(<a class="rc" href="(?:[./]*blog/|[./]*|/blog/)?{sl}/"[^>]*><small>[^<]*</small><b>[^<]*</b><span>)[^<]*(</span>)',lambda m:m[1]+x+m[2],t)
         if t!=t0: open(f,'w',encoding='utf-8',newline='').write(t); n+=1
     print('tarjetas actualizadas en',n,'páginas')
 if __name__=='__main__':

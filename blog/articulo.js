@@ -18,6 +18,7 @@ var av=d.querySelector('.prox[data-prox]');if(av){var M='enero febrero marzo abr
 if(k==='cena'){var pd=function(y,m){var f=new Date(Date.UTC(y,m,1,11));f.setUTCDate(1+(7-f.getUTCDay())%7);return f};f=pd(y,m);if(f<g)f=pd(y,m+1);t='Próxima Santa Cena: domingo '+f.getUTCDate()+' de '+M[f.getUTCMonth()]}
 if(k==='jueves'){f=new Date(Date.UTC(y,m,h,20));f.setUTCDate(h+(4-f.getUTCDay()+7)%7);if(f<g)f.setUTCDate(f.getUTCDate()+7);t=f.getUTCMonth()===11&&f.getUTCDate()===31?'':'Próximo discipulado: jueves '+f.getUTCDate()+' de '+M[f.getUTCMonth()]}
 if(k==='domingo'){f=new Date(Date.UTC(y,m,h,11));f.setUTCDate(h+(7-f.getUTCDay())%7);if(f<g)f.setUTCDate(f.getUTCDate()+7);t='Próximo servicio: domingo '+f.getUTCDate()+' de '+M[f.getUTCMonth()]}
+if(k==='sabado'){f=new Date(Date.UTC(y,m,h,20));f.setUTCDate(h+(6-f.getUTCDay()+7)%7);t='Próxima reunión: sábado '+f.getUTCDate()+' de '+M[f.getUTCMonth()]}
 if(k==='31dic'){f=new Date(Date.UTC(y,11,31));var n=Math.round((f-Date.UTC(y,m,h))/864e5);t=n===0?'La Proclama Profética es hoy, 31 de diciembre':n===1?'La Proclama Profética es mañana, 31 de diciembre':n<61?'Faltan '+n+' días para la Proclama Profética':''}
 if(f&&t){av.querySelector('.dia').innerHTML=f.getUTCDate()+'<small>'+M[f.getUTCMonth()].slice(0,3)+'</small>';av.querySelector('b').textContent=t}}
 /* el video se abre dentro de la página solo cuando lo piden */

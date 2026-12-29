@@ -39,3 +39,9 @@ def kids(slug, desc=None, keywords=None, **data):
     if desc: s['desc'] = desc
     if keywords: s['keywords'] = keywords
     json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+def seo(slug, h1, desc):
+    """H1 buscable (ver SEO, «H1 buscable»): el título original queda intacto; H1 aparte, <title> = «H1 | Título» y desc propia. Va después de enrich."""
+    p = f'_registro/datos/{slug}.json'; s = json.load(open(p, encoding='utf-8'))
+    s.update(h1=h1, desc=desc, seo_title=f'{h1} | {s["title"]}', keywords=', '.join([h1, s['title'], s['tag'], s['speaker']] + [v[0] for v in s['verses'][:3]]))
+    json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

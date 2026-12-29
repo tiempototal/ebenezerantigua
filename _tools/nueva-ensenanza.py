@@ -558,6 +558,7 @@ for n in orden_sp:
     if h is None:
         h = TPL.replace('rodrigo-ordonez', sp['slug']).replace('Pastor Rodrigo Ordóñez', n).replace('Rodrigo Ordóñez', sp['nom']).replace('el pastor ' + sp['nom'], 'el ' + sp['pre'].lower() + ' ' + sp['nom']).replace('del pastor ' + sp['nom'], 'del ' + sp['pre'].lower() + ' ' + sp['nom'])
         h = h.replace('"honorificPrefix": "Pastor"', f'"honorificPrefix": "{sp["pre"]}"')
+    h = re.sub(r'\bdel (pastora|hna\.|maestra)', r'de la \1', re.sub(r'\bel (pastora|hna\.|maestra)', r'la \1', h)).replace('del hno. ', 'del hermano ').replace('el hno. ', 'el hermano ').replace('de la hna. ', 'de la hermana ')   # género del título
     h = re.sub(r'<section class="hero sm[^"]*">.*?</section>', lambda m: hero_pf(n, sp, ps), h, count=1, flags=re.S)
     others = ''.join(f'<li><a href="../{speakers[o]["slug"]}/">{o}</a></li>' for o in orden_sp if o != n)
     h = re.sub(r'(<h2>Otros predicadores</h2><ul>).*?(</ul>)', lambda m: m.group(1) + others + m.group(2), h, count=1, flags=re.S)

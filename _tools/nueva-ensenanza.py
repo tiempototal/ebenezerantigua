@@ -488,17 +488,6 @@ for c, ci in CATS.items():
         ([('Enseñanzas', E_URL, lambda e: '../' * (e) + ('' if e == 0 else '')), (ci['label'], E_URL + ci['slug'] + '/', None)] if c != 'discipulado' else [(ci['label'], E_URL + ci['slug'] + '/', None)]), lambda e, root: '',
         f'{ci["label"]}: resúmenes y videos | Ebenezer Antigua', f'{ci["lead"]} Ebenezer Antigua, Jocotenango, Antigua Guatemala.')
 
-# ---------- /blog/: tarjeta de acceso a «Clases y mensajes» (se actualiza el conteo en cada corrida) ----------
-if bycat('blog') or bycat('pampanitos'):
-    bp = rd('blog/index.html'); nb = len(bycat('blog')); npk = len(bycat('pampanitos'))
-    bcard = (f'<section id="mensajes"><h2>Doctrina Básica</h2><div class="rg"><a class="rc" href="../blog/doctrina-basica/"><small>Video</small><b>Clases de Doctrina Básica, en orden</b>'
-             f'<span>{nb} publicado{"s" if nb != 1 else ""}: cada uno con su video, resumen, palabras textuales y los versículos citados.</span></a></div></section>') if nb else ''
-    kcard = (f'<section id="ninos"><h2>Niños</h2><div class="rg"><a class="rc" href="../blog/pampanitos/"><small>Pampanitos</small><b>Pampanitos: clases bíblicas animadas para niños</b>'
-             f'<span>{npk} publicada{"s" if npk != 1 else ""}: animación, historias, juegos y versículo para memorizar en cada clase.</span></a></div></section>') if npk else ''
-    bp = re.sub(r'<section id="(?:mensajes|ninos)">.*?</section>', '', bp, flags=re.S)
-    bp = bp.replace('<div class="w art idx"><section id="paginas">', '<div class="w art idx">' + bcard + kcard + '<section id="paginas">', 1)
-    wr('blog/index.html', bp)
-
 # ---------- índice de búsqueda (todas las categorías; sin fechas) ----------
 def _abs(t): return t if t.startswith('http') else '/' + t
 wr('ensenanzas/buscar.json', json.dumps([dict(s=p['slug'], t=p['title'], p=p['speaker'], g=p['card_tag'], e=p['ex'], i=_abs(p['thumb'])) for p in sorted(reg.values(), key=lambda p: (p['date'], p['slug']), reverse=True) if p['cat'] not in BLOGS], ensure_ascii=False, separators=(',', ':')))
@@ -616,5 +605,6 @@ for slug in SIN_VIDEO:
     wr(path, h)
 print('páginas nuevas:', len(specs), '· predicadores:', len(orden_sp), '· enseñanzas:', len(order), '· discipulados:', len(bycat('discipulado')), '· otros:', len(bycat('otro')), '· páginas de listado:', tots)
 import subprocess
+subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'portada_blog.py')], check=True)   # portada de /blog/
 subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fechas.py')], check=True)
 if sys.argv[1:]: subprocess.run([sys.executable, '-I', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'revisar.py'), *sys.argv[1:]])   # avisos de redacción; nunca detiene

@@ -7,6 +7,7 @@ Escribe blog/<slug>/index.html, corrige las tarjetas que lo anuncian en otras p�
   FRASE   texto entre «» que no aparece en las prédicas usadas ni en sus versículos
   REDACCION  señal de texto en serie (revisar.py)
 Con RAIZ=True en la ficha es una página de la iglesia (jóvenes, horarios…): se escribe en /<slug>/, sin fecha ni «Blog».
+Al final rehace la portada del blog (portada_blog.py).
 Volver a ejecutarlo da el mismo resultado."""
 import sys,re,json,html,glob,os
 from PIL import Image
@@ -181,3 +182,4 @@ if __name__=='__main__':
             c=x.frases&y.frases-comun
             if len(c)>2: print(f'REPETIDO entre {x.slug} y {y.slug}: {sorted(c)[0]!r}')
     tarjetas_ajenas(a)
+    import portada_blog; portada_blog.main()   # el artículo entra solo en la portada del blog

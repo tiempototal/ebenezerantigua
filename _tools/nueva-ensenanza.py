@@ -134,9 +134,10 @@ def ctx_html(p):
     if p['cat'] == 'blog' and p.get('serie'):
         mem = sorted([q for q in reg.values() if q['cat'] == 'blog' and q.get('serie') == p['serie']], key=lambda q: (q.get('parte', 0), q['date']))
         tot = max([p.get('serie_total', 0)] + [q.get('parte', 0) for q in mem])
+        i_ = next((i for i, q in enumerate(mem) if q['slug'] == p['slug']), 0); mem = mem[max(0, i_ - 1):i_ + 2]   # solo anterior, esta y siguiente: la lista completa repetía casi medio texto en todas las clases
         lis = ''.join((f'<li class="now"><b>Clase {q.get("parte", 0)}</b> · {esc(cut(q["ex"], 120))} <em>(estás aquí)</em></li>' if q['slug'] == p['slug'] else
                        f'<li><a href="../../blog/{q["slug"]}/"><b>Clase {q.get("parte", 0)}</b> · {esc(re.sub(r'^Clase \d+ de Doctrina Básica: ', '', q["title"]))}</a><span>{esc(cut(q["ex"], 120))}</span></li>') for q in mem)
-        out += f'<div class="cx-s"><small>El curso</small><p>Esta clase es la <b>número {p.get("parte", 0)}{f" de {tot}" if tot else ""}</b> de «{esc(p["serie"])}».</p><ul>{lis}</ul></div>'
+        out += f'<div class="cx-s"><small>El curso</small><p>Esta clase es la <b>número {p.get("parte", 0)}{f" de {tot}" if tot else ""}</b> de «{esc(p["serie"])}».</p><ul>{lis}</ul><p class="cx-all"><a href="../../blog/{slugify(re.sub(r" [0-9]+$", "", p["serie"]))}/">Ver todas las clases →</a></p></div>'
     ser = series_of(p)
     if ser:
         mem, n, tot, nombre = ser
@@ -183,7 +184,7 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '.refl .ri{color:var(--brown2);font-size:.95rem;margin:0}'
  '.cx{display:grid;gap:1.1rem;grid-template-columns:1fr}@media(min-width:900px){.cx.two{grid-template-columns:1.15fr 1fr}}'
  '.cx>div{background:#fff;border:1px solid rgba(74,47,29,.12);border-radius:20px;padding:1.2rem 1.3rem}.cx small{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--wine);margin-bottom:.4rem}'
- '.cx-s ul{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.5rem}.cx-s li{display:block;padding:.55rem .75rem;border-radius:12px;background:var(--paper);font-size:.9rem;line-height:1.45}.cx-s li span{display:block;color:var(--brown2);font-size:.84rem;margin-top:.15rem}.cx-s li.now{border:1px solid var(--gold2);background:#fff6e0}.cx-s li.now em{color:var(--wine);font-style:normal;font-weight:600}'
+ '.cx-s ul{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.5rem}.cx-s li{display:block;padding:.55rem .75rem;border-radius:12px;background:var(--paper);font-size:.9rem;line-height:1.45}.cx-s li span{display:block;color:var(--brown2);font-size:.84rem;margin-top:.15rem}.cx .cx-s ul li::before{content:none}.cx-s .cx-all{margin:.8rem 0 0}.cx-s li.now{border:1px solid var(--gold2);background:#fff6e0}.cx-s li.now em{color:var(--wine);font-style:normal;font-weight:600}'
  '.cx-p{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}.cx-p .pav{width:76px;height:76px;border-radius:50%;overflow:hidden;border:3px solid rgba(226,182,89,.75);background:#3b1220;display:grid;place-items:center;color:#f0cf7a;font-family:Georgia,serif;font-size:1.5rem}.cx-p .pav img{width:100%;height:100%;object-fit:cover}'
  '.cx-p b{display:block;font-size:1.15rem}.cx-p span{display:block;font-size:.84rem;color:var(--brown2)}.cx-p q{display:block;margin:.6rem 0;font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--wine)}.cx-p .st{font-size:.85rem;margin:.4rem 0}.cx-p a{font-weight:700;font-size:.88rem}'
  '@media(max-width:700px){.mq{padding:1.2rem 1.1rem 1rem 1.2rem}.mq blockquote p{font-size:1.12rem}.pq p{font-size:1.22rem}}</style>')

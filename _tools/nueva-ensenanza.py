@@ -163,7 +163,7 @@ def ctx_html(p):
                 + f'<p class="st">{mine_n} enseñanza{"s" if mine_n != 1 else ""} publicada{"s" if mine_n != 1 else ""} en este sitio' + (f' · También: {esc(", ".join(otras))}' if otras else '') + '.</p>'
                 f'<a href="../../predicadores/{sp["slug"]}/">Ver todas sus enseñanzas →</a></div></div>')
     return out
-V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1rem}.mom-h h2{margin:.5rem 0 .3rem}.mom-i{font-size:.95rem;color:var(--brown2);margin:0 0 .4rem}'
+V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1rem}.mom-h h2{margin:.1rem 0 .3rem}'
  '.mq{margin:2rem 0;padding:1.6rem 1.7rem 1.3rem 1.9rem;background:linear-gradient(160deg,#fffdf8,var(--paper));border:1px solid rgba(192,138,43,.35);border-left:6px solid var(--gold2);border-radius:20px;box-shadow:0 22px 44px -36px rgba(91,31,46,.55);position:relative}'
  '.mq::before{content:"“";position:absolute;right:1.1rem;top:-.35rem;font-family:var(--serif);font-size:5rem;line-height:1;color:rgba(192,138,43,.28)}'
  '.mq-n{position:absolute;left:1.6rem;top:-.75rem;background:var(--wine);color:#f6efe3;font-size:.68rem;letter-spacing:.14em;font-weight:700;padding:.22rem .7rem;border-radius:99px}'
@@ -174,7 +174,7 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '.mq figcaption a:hover{background:var(--wine2)}.mq .mt{font-weight:700;color:var(--wine);letter-spacing:.04em}'
  '.mq.m2{margin-left:clamp(0px,4vw,2.5rem);border-left-width:1px;border-right:6px solid var(--wine);background:linear-gradient(200deg,#fffdf8,#f4e8cf)}.mq.m2 .mq-n{left:auto;right:1.6rem}'
  '.mq.m3{background:linear-gradient(160deg,#4a1827,#2e0f1a);border:0;border-left:6px solid var(--gold2);color:#f6efe3}.mq.m3 blockquote p{color:#f6efe3}.mq.m3 blockquote p:first-of-type:not(.mq-elp)::first-letter,.mq.m3 .mq-ini{color:#f0cf7a}.mq.m3 figcaption{color:#e9d6a8;border-top-color:rgba(240,207,122,.3)}.mq.m3 .mt{color:#f0cf7a}.mq.m3 figcaption a{background:var(--gold2);color:#3b1220!important}.mq.m3::before{color:rgba(240,207,122,.2)}.mq.m3 .mq-n{background:var(--gold2);color:#3b1220}'
- '.mom-n{margin:3rem 0}.mom-k{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--wine);margin-bottom:.6rem}'
+ '.mom-n{margin:3rem 0}.sum-k,.mom-k{display:block;width:100%;padding:0;background:none;border-radius:0;font-size:.84rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--brown2)}.mom-k{margin-bottom:.5rem}.sum-h .sum-k{margin-bottom:-.35rem}.hl{margin:0 0 1.35rem;line-height:1.85}'
  '.pq{margin:3.2rem 0;padding:1.9rem 2rem;border-radius:24px;background:linear-gradient(135deg,var(--wine),#3b1220);color:#f6efe3;box-shadow:0 26px 50px -34px rgba(59,18,32,.8);position:relative;overflow:hidden}'
  '.pq p{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.5;margin:0 0 .8rem;color:#f6efe3;position:relative}.pq footer{font-size:.82rem;color:#f0cf7a;position:relative}.pq footer a{color:#f0cf7a!important;font-weight:700;text-decoration:underline}'
  '.pq::before{content:"“";position:absolute;left:1rem;top:-1.4rem;font-family:var(--serif);font-size:8rem;line-height:1;color:rgba(240,207,122,.14)}'
@@ -182,7 +182,7 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '.pq.b p{color:var(--wine);font-size:1.6rem}.pq.b footer{color:var(--brown2)}.pq.b footer a{color:var(--wine)!important}'
  '.pq.c{background:linear-gradient(135deg,#f3dfa6,#e6bd62);color:#3b1220;box-shadow:0 26px 50px -36px rgba(120,80,10,.7);margin-left:clamp(0px,4vw,3rem);border-left:8px solid var(--wine)}.pq.c::before{color:rgba(91,31,46,.12)}'
  '.pq.c p{color:#3b1220}.pq.c footer{color:#5b1f2e}.pq.c footer a{color:#5b1f2e!important}'
- '.pq.lead-q{margin-top:2rem}'
+ '.pq.lead-q{margin-top:2rem}.pq.lead-q{background:linear-gradient(135deg,#f8ece4,#f1ded3);border:1px solid rgba(91,31,46,.14);box-shadow:none}.pq.lead-q p{color:var(--wine)}.pq.lead-q footer{color:var(--brown2)}.pq.lead-q footer a{color:var(--wine)!important}.pq.lead-q::before{color:rgba(91,31,46,.1)}'
  'article section>p{margin:0 0 1.35rem;line-height:1.85}article section>h2{margin-top:.2rem}article>section:not(.sum):not(.mom):not(.refl):not(.cx){margin:2.6rem 0}'
  '.refl{padding:1.4rem 1.5rem;background:var(--cream2);border-radius:22px;border:1px dashed rgba(74,47,29,.3)}.refl h2{margin-top:0}.refl ol{margin:.6rem 0 0;padding-left:1.3rem}.refl li{margin:.6rem 0;font-size:1.04rem;line-height:1.6}'
  '.refl .ri{color:var(--brown2);font-size:.95rem;margin:0}'
@@ -194,9 +194,9 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '@media(max-width:700px){.mq{padding:1.2rem 1.1rem 1rem 1.2rem}.mq blockquote p{font-size:1.12rem}.pq p{font-size:1.22rem}}</style>')
 H1_CSS = ('<style id="h1s">.hero .ot{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,5.4vw,3.8rem);line-height:1.08;letter-spacing:-.01em;margin:0}'
           'article>.h1s{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.18;color:var(--wine);margin:0 0 1rem;text-wrap:balance}@media(max-width:900px){article>.h1s{margin-top:.9rem}}</style>')
-PAT = {'A': dict(mh='Lo mejor de la prédica, palabra por palabra', mi='Estos fragmentos son transcripción literal de lo que se dijo; la puntuación se añadió para leerlos mejor.', rh='Para pensar esta semana'),
-       'B': dict(mh='Momentos para escuchar con calma', mi='Palabras textuales del predicador, tomadas de los subtítulos del video. Toca el minuto para oírlas en su voz.', rh='Para llevar a casa'),
-       'C': dict(mh='Lo que se dijo desde el púlpito', mi='Fragmentos tal como se pronunciaron (con puntuación añadida) y el minuto exacto del video.', rh='Para conversar en tu casa')}
+PAT = {'A': dict(mh='Lo mejor de la prédica, palabra por palabra', rh='Para pensar esta semana'),
+       'B': dict(mh='Momentos para escuchar con calma', rh='Para llevar a casa'),
+       'C': dict(mh='Lo que se dijo desde el púlpito', rh='Para conversar en tu casa')}
 def pat_of(s):
     if s.get('patron') in PAT: return s['patron']
     return 'ABC'[sum(map(ord, s['slug'])) % 3]
@@ -256,14 +256,16 @@ def build_page(s):
             if w >= goal and len(out) < n - 1: out.append(' '.join(cur)); cur = []; w = 0
         if cur: out.append(' '.join(cur))
         return out
+    hilo = s.get('hilo') or {}   # textos cortos que unen los bloques (ver ENSENANZAS, «El hilo»)
+    hl = lambda k: ''.join(f'<p class="hl">{esc(x)}</p>' for x in ([hilo[k]] if isinstance(hilo.get(k), str) else hilo.get(k) or []))
     def b_mom_i(i):
         if i >= len(mom): return ''
         m_ = mom[i]; v = ['m1', 'm2', 'm3'][i % 3]; secs_ = max(1, int(m_['e']) - int(m_['t']))
         fig = (f'<figure class="mq {v}"><blockquote>' + capital(''.join(f'<p>{esc(x)}</p>' for x in paras(m_['txt']))) + f'</blockquote><figcaption><a href="{yt(m_["t"])}" data-t="{int(m_["t"])}" target="_blank" rel="noopener">▶ Escúchalo desde el minuto {mmss(m_["t"])}</a>'
                + (f'<span class="mt">{esc(m_["titulo"])}</span>' if m_.get('titulo') else '') + f'<span>{esc(s["speaker"])} · ≈ {max(1, round(secs_/60))} min</span></figcaption></figure>')
         if i == 0:
-            return f'<section id="momentos" class="mom"><div class="mom-h"><span class="sum-k">Palabra por palabra</span><h2>{PT["mh"]}</h2><p class="mom-i">{PT["mi"]}</p></div>{fig}</section>'
-        return f'<section id="momento-{i+1}" class="mom mom-n"><span class="mom-k">Palabra por palabra</span>{fig}</section>'
+            return f'<section id="momentos" class="mom"><div class="mom-h"><span class="sum-k">Palabra por palabra</span><h2>{PT["mh"]}</h2></div>{hl("momento1")}{fig}</section>'
+        return f'<section id="momento-{i+1}" class="mom mom-n">{hl(f"momento{i+1}")}<span class="mom-k">Palabra por palabra</span>{fig}</section>'
     HM = '<span style="display:inline-block;margin:0 0 .5rem;font:600 .68rem/1 inherit;letter-spacing:.16em;text-transform:uppercase;color:#a07a2c">Con buen humor</span>'
     def pq(c, v=''):
         hm = (v == 'hm' or c.get('humor')); v = 'b' if v == 'hm' else v
@@ -272,7 +274,7 @@ def build_page(s):
         chips = s['chips']; shown = chips[:6]
         sumv = '<div class="sum-v"><small>Pasajes citados</small>' + ''.join(f'<a href="#versiculos">{esc(c)}</a>' for c in shown) + (f'<a class="mas" href="#versiculos">+{len(chips)-6} más</a>' if len(chips) > 6 else '') + '</div>'
         lis = ''.join(f'<li style="--i:{i}"><span class="n">{i+1:02d}</span><p>{x}</p></li>' for i, x in enumerate(s['items']))
-        return f'<section id="en-resumen" class="sum"><div class="sum-h"><span class="sum-k">Lectura rápida</span><h2>{esc(s.get("h2_resumen") or "En resumen")}</h2><div class="sum-m"><span>{len(s["items"])} ideas clave</span><span>{mins} min de lectura</span><span>{len(chips)} pasajes citados</span></div></div><ol class="sum-l">{lis}</ol>{sumv}</section>'
+        return hl('resumen') + f'<section id="en-resumen" class="sum"><div class="sum-h"><span class="sum-k">Lectura rápida</span><h2>{esc(s.get("h2_resumen") or "En resumen")}</h2><div class="sum-m"><span>{len(s["items"])} ideas clave</span><span>{mins} min de lectura</span><span>{len(chips)} pasajes citados</span></div></div><ol class="sum-l">{lis}</ol>{sumv}</section>'
     ns = len(s['sections']); place = {}; placeM = {}
     cit_top = cit_end = None; mids = []
     if cit:
@@ -297,15 +299,15 @@ def build_page(s):
     secs = []
     for i, (n, ps) in enumerate(s['sections']):
         h_ = (f'<section id="{slugify(n)}"><h2>{esc(n)}</h2>' + ''.join((p if p.lstrip().startswith('<') else f'<p>{p}</p>') for p in ps) + '</section>'
-              + ''.join(pq(c, v) for c, v in place.get(i, [])) + ''.join(placeM.get(i, [])))
+              + ''.join((hl('cita2') if c is (mids or [None])[0] else '') + pq(c, v) for c, v in place.get(i, [])) + ''.join(placeM.get(i, [])))
         secs.append((slugify(n), n, h_))
-    b_ver = '<section id="versiculos"><h2>Versículos citados</h2><ul class="vs">' + ''.join(f'<li><b>{esc(r)}</b> {x}</li>' for r, x in s['verses']) + '</ul></section>'
-    b_ref = (f'<section id="reflexion" class="refl"><h2>{PT["rh"]}</h2><p class="ri">Preguntas para pensar a solas o conversar en familia, a partir de lo que se enseñó.</p><ol>' + ''.join(f'<li>{esc(x)}</li>' for x in refl) + '</ol></section>') if refl else ''
+    b_ver = '<section id="versiculos"><h2>Versículos citados</h2>' + hl('versiculos') + '<ul class="vs">' + ''.join(f'<li><b>{esc(r)}</b> {x}</li>' for r, x in s['verses']) + '</ul></section>'
+    b_ref = (f'<section id="reflexion" class="refl"><h2>{PT["rh"]}</h2>' + (hl('preguntas') or '<p class="ri">Preguntas para pensar a solas o conversar en familia, a partir de lo que se enseñó.</p>') + '<ol>' + ''.join(f'<li>{esc(x)}</li>' for x in refl) + '</ol></section>') if refl else ''
     CIH = 'Para cerrar' if cat == 'blog' else 'Cierre de la reunión'
     b_cie = f'<section id="cierre"><h2>{CIH}</h2>' + ''.join(f'<p>{p}</p>' for p in s['closing']) + '</section>'
     b_ser = f'<section id="serie" class="cx{" two" if ctx.count("<div class=") >= 2 else ""}" aria-label="Contexto de la serie y del predicador">{ctx}</section>' if ctx else ''
     top_h = pq(cit_top, '') .replace('class="pq "','class="pq lead-q"') if cit_top else ''
-    ENDQ = ('citafinal', None, pq(cit_end, 'c')) if cit_end else None
+    ENDQ = ('citafinal', None, hl('cita3') + pq(cit_end, 'c')) if cit_end else None
     # orden según patrón: (id, etiqueta del índice, html)
     sec_blocks = [(a, b, h_) for a, b, h_ in secs]
     M = ('momentos', 'Palabra por palabra', b_mom_i(0)); S = ('en-resumen', 'En resumen', b_sum())
@@ -315,6 +317,8 @@ def build_page(s):
     elif pt == 'B': seq = [S, M] + sec_blocks + [RF, V] + EQ + [CI, SE]
     else: seq = [S] + sec_blocks[:1] + [M] + sec_blocks[1:] + [V] + EQ + [CI, RF, SE]
     seq = [x for x in seq if x[2]]
+    falta = [k for k, si in [('resumen', True), ('momento1', len(mom) > 0), ('momento2', len(mom) > 1), ('momento3', len(mom) > 2), ('cita2', bool(mids)), ('cita3', bool(cit_end)), ('versiculos', True), ('preguntas', bool(refl))] if si and not hilo.get(k)]
+    if falta and cat in ('ensenanza', 'discipulado', 'otro', 'blog'): print(f'HILO {s["slug"]}: falta texto de unión en {", ".join(falta)} (obligatorio en páginas nuevas; las publicadas antes del 29-dic-2026 no lo llevan)')
     toc = [(a, b) for a, b, _ in seq if b]
     bc = '<a href="../../">Inicio</a>' + ('<a href="../../blog/">Blog</a>' if cat == 'blog' else '<a href="../../ensenanzas/">Enseñanzas</a>') + (f'<a href="../../{list_dir(cat)}/">{ci["label"]}</a>' if ci else '') + f'<span>{esc(s["title"])}</span>'
     meta = f'<span>{spk_html(s["speaker"])}</span>' + (f'<span>·</span><span>{sl}</span>' if not ci else '') + f'<span>·</span><span>{mins} min de lectura</span>'

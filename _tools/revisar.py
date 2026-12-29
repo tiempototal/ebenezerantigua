@@ -26,6 +26,7 @@ def prosa(s):
     out = [s.get('lead', '')] + list(s.get('items') or [])
     for sec in s.get('sections') or []:
         out += [sec[0]] + (list(sec[1]) if isinstance(sec[1], list) else [sec[1]])
+    for x in (s.get('hilo') or {}).values(): out += [x] if isinstance(x, str) else list(x)
     return [t for t in map(limpio, out + list(s.get('closing') or []) + list(s.get('reflexion') or [])) if t]
 
 def grupos(textos, n=9):

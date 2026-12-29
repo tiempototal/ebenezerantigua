@@ -25,11 +25,12 @@ def mk(slug, title, id, date, speaker, tag, dur, lead, items, sections, verses, 
     if serie: s.update(serie=serie, parte=parte, serie_total=serie_total)  # solo cat 'blog': curso/serie con número de clase
     json.dump(s, open(f'_registro/datos/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-def enrich(slug, patron, momentos, citas, reflexion, inicio=None, humor=None):
+def enrich(slug, patron, momentos, citas, reflexion, inicio=None, humor=None, hilo=None):
     """Añade a un spec existente: momentos [{t,e,titulo,txt}] (transcripción literal), citas [{t,txt}] (2-5), reflexion [preguntas], patron 'A'|'B'|'C'."""
     p = f'_registro/datos/{slug}.json'; s = json.load(open(p, encoding='utf-8'))
     s.update(patron=patron, momentos=momentos, citas=citas, reflexion=reflexion)
     if humor: s['humor'] = humor  # bloque aparte, opcional: [{t, txt}] (no cuenta como cita)
+    if hilo: s['hilo'] = hilo  # textos cortos que unen los bloques: {resumen, momento1, momento2, momento3, cita2, cita3, versiculos, preguntas} (ENSENANZAS, «El hilo»)
     if inicio: s['inicio'] = int(inicio)  # segundo donde empieza la prédica (salta alabanza/oración); el embed usa &start=
     json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 

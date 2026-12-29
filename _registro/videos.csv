@@ -1,6 +1,6 @@
 n,id,titulo,dur,grupo,tipo,estado,slug,commit,detalle
-1,3JSgCgp0GWw,¿Por qué me Persigues? | Pastora Débora de García | Viernes 09  de octubre de 2026 | Año del Deleite,1:12:36,predica,blog,pendiente,,,
-2,27opO90nFe0,Las Actitudes en la Santa Cena | Profeta Hugo García | Domingo 14 de diciembre de 2025,1:36:49,predica,blog,pendiente,,,
+1,3JSgCgp0GWw,¿Por qué me Persigues? | Pastora Débora de García | Viernes 09  de octubre de 2026 | Año del Deleite,1:12:36,predica,blog,hecha,por-que-me-persigues,b4c8133,
+2,27opO90nFe0,Las Actitudes en la Santa Cena | Profeta Hugo García | Domingo 14 de diciembre de 2025,1:36:49,predica,blog,hecha,las-actitudes-en-la-santa-cena,b4c8133,
 3,gITrIDjlE1s,Los Entendidos Resplandecerán | Pastora Débora de García | Domingo 23 de noviembre de 2025,1:15:14,predica,blog,pendiente,,,
 4,c9LhmoybeNA,La Fiesta de los Panes sin Levadura | Profeta Hugo García | Domingo 10 de noviembre de 2024,1:35:27,predica,blog,pendiente,,,
 5,Qfs7qOm0wO8,Pastor Rodrigo Ordóñez | Martes 10 de septiembre 2024 | Año de la Recompensa,1:05:11,predica,blog,pendiente,,,
@@ -993,3 +993,6 @@ n,id,titulo,dur,grupo,tipo,estado,slug,commit,detalle
 992,j5_qeU1yvXg,Sacrificio familiar - Anciano Rodrigo Ordoñez,41:52,predica,blog,pendiente,,,
 993,WjtamB5Dgcc,La Visión del joven - Anciano Rodrigo Ordoñez,26:00,predica,blog,pendiente,,,
 994,WFtCsS18_E0,Actitudes durante la fiesta - Anciano Rodrigo Ordoñez,1:07:28,predica,blog,pendiente,,,
+995,kYOpJlCYG6E,Escogiendo Mi Pareja | Profeta Hugo García | METANOIA 2026 | Cena de Gala,1:12:21,predica,enseñanza,hecha,escogiendo-mi-pareja,b4c8133,
+996,yW-_Fn4eRx8,Fuerza Para Morir | Hno. Pablo Arana | METANOIA 2026,52:00,predica,enseñanza,hecha,fuerza-para-morir,b4c8133,
+997,uPleVkDwUYQ,Creyendo en el diseño de mi identidad | Pastora Jimena de Enríquez | METANOIA 2026,1:26:03,predica,enseñanza,hecha,creyendo-en-el-diseno-de-mi-identidad,b4c8133,

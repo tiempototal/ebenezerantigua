@@ -23,6 +23,10 @@ def d_of(s): return datetime.date.fromisoformat(s)
 def largo(s): d = d_of(s); return f'{DIAS[d.weekday()]} {d.day} de {MES[d.month-1]} de {d.year}'
 def corto(s): d = d_of(s); return f'{d.day} {MES3[d.month-1]}'
 def esc(t): return html.escape(t, quote=False)
+def capital(ps):
+    """Letra inicial de «Palabra por palabra»: grande y en la misma línea del texto (CSS `.mq … ::first-letter`).
+    Si la cita empieza con «[…]», los corchetes quedan normales y se destaca la primera letra real."""
+    return re.sub(r'^<p>(«?\[…\]\s*)([¿¡«"“(]*\w)', r'<p class="mq-elp">\1<span class="mq-ini">\2</span>', ps)
 def slugify(t):
     import unicodedata
     t = unicodedata.normalize('NFD', t.lower()); t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
@@ -164,12 +168,12 @@ V2_CSS = ('<style id="v2">.mom,.refl,.cx{margin:2.4rem 0}.mom-h{margin-bottom:1r
  '.mq::before{content:"“";position:absolute;right:1.1rem;top:-.35rem;font-family:var(--serif);font-size:5rem;line-height:1;color:rgba(192,138,43,.28)}'
  '.mq-n{position:absolute;left:1.6rem;top:-.75rem;background:var(--wine);color:#f6efe3;font-size:.68rem;letter-spacing:.14em;font-weight:700;padding:.22rem .7rem;border-radius:99px}'
  '.mq blockquote{margin:.4rem 0 0}.mq blockquote p{font-family:var(--serif);font-size:1.26rem;line-height:1.72;color:var(--ink);margin:0 0 1.15rem}'
- '.mq blockquote p:first-of-type::first-letter{float:left;font-size:3.5rem;line-height:.82;padding:.28rem .5rem 0 0;color:var(--wine);font-weight:700}'
+ '.mq blockquote p:first-of-type:not(.mq-elp)::first-letter,.mq .mq-ini{font-size:2.3em;line-height:0;padding-right:.02em;color:var(--wine);font-weight:700}'
  '.mq blockquote p:first-of-type::first-line{font-weight:600}'
  '.mq figcaption{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;font-size:.8rem;color:var(--brown2);border-top:1px solid rgba(192,138,43,.3);padding-top:.8rem}.mq figcaption a{display:inline-flex;align-items:center;gap:.4rem;background:var(--wine);color:#fff!important;padding:.32rem .8rem;border-radius:99px;font-weight:600;text-decoration:none}'
  '.mq figcaption a:hover{background:var(--wine2)}.mq .mt{font-weight:700;color:var(--wine);letter-spacing:.04em}'
  '.mq.m2{margin-left:clamp(0px,4vw,2.5rem);border-left-width:1px;border-right:6px solid var(--wine);background:linear-gradient(200deg,#fffdf8,#f4e8cf)}.mq.m2 .mq-n{left:auto;right:1.6rem}'
- '.mq.m3{background:linear-gradient(160deg,#4a1827,#2e0f1a);border:0;border-left:6px solid var(--gold2);color:#f6efe3}.mq.m3 blockquote p{color:#f6efe3}.mq.m3 blockquote p:first-of-type::first-letter{color:#f0cf7a}.mq.m3 figcaption{color:#e9d6a8;border-top-color:rgba(240,207,122,.3)}.mq.m3 .mt{color:#f0cf7a}.mq.m3 figcaption a{background:var(--gold2);color:#3b1220!important}.mq.m3::before{color:rgba(240,207,122,.2)}.mq.m3 .mq-n{background:var(--gold2);color:#3b1220}'
+ '.mq.m3{background:linear-gradient(160deg,#4a1827,#2e0f1a);border:0;border-left:6px solid var(--gold2);color:#f6efe3}.mq.m3 blockquote p{color:#f6efe3}.mq.m3 blockquote p:first-of-type:not(.mq-elp)::first-letter,.mq.m3 .mq-ini{color:#f0cf7a}.mq.m3 figcaption{color:#e9d6a8;border-top-color:rgba(240,207,122,.3)}.mq.m3 .mt{color:#f0cf7a}.mq.m3 figcaption a{background:var(--gold2);color:#3b1220!important}.mq.m3::before{color:rgba(240,207,122,.2)}.mq.m3 .mq-n{background:var(--gold2);color:#3b1220}'
  '.mom-n{margin:3rem 0}.mom-k{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--wine);margin-bottom:.6rem}'
  '.pq{margin:3.2rem 0;padding:1.9rem 2rem;border-radius:24px;background:linear-gradient(135deg,var(--wine),#3b1220);color:#f6efe3;box-shadow:0 26px 50px -34px rgba(59,18,32,.8);position:relative;overflow:hidden}'
  '.pq p{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.5;margin:0 0 .8rem;color:#f6efe3;position:relative}.pq footer{font-size:.82rem;color:#f0cf7a;position:relative}.pq footer a{color:#f0cf7a!important;font-weight:700;text-decoration:underline}'
@@ -255,7 +259,7 @@ def build_page(s):
     def b_mom_i(i):
         if i >= len(mom): return ''
         m_ = mom[i]; v = ['m1', 'm2', 'm3'][i % 3]; secs_ = max(1, int(m_['e']) - int(m_['t']))
-        fig = (f'<figure class="mq {v}"><blockquote>' + ''.join(f'<p>{esc(x)}</p>' for x in paras(m_['txt'])) + f'</blockquote><figcaption><a href="{yt(m_["t"])}" data-t="{int(m_["t"])}" target="_blank" rel="noopener">▶ Escúchalo desde el minuto {mmss(m_["t"])}</a>'
+        fig = (f'<figure class="mq {v}"><blockquote>' + capital(''.join(f'<p>{esc(x)}</p>' for x in paras(m_['txt']))) + f'</blockquote><figcaption><a href="{yt(m_["t"])}" data-t="{int(m_["t"])}" target="_blank" rel="noopener">▶ Escúchalo desde el minuto {mmss(m_["t"])}</a>'
                + (f'<span class="mt">{esc(m_["titulo"])}</span>' if m_.get('titulo') else '') + f'<span>{esc(s["speaker"])} · ≈ {max(1, round(secs_/60))} min</span></figcaption></figure>')
         if i == 0:
             return f'<section id="momentos" class="mom"><div class="mom-h"><span class="sum-k">Palabra por palabra</span><h2>{PT["mh"]}</h2><p class="mom-i">{PT["mi"]}</p></div>{fig}</section>'

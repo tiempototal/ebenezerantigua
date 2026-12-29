@@ -48,7 +48,7 @@ mk(S, 'Los ungimientos de David', '55qCmSYG1gU', '2026-12-18', 'Profeta Hugo Gar
   ['Joel 1:10', 'El campo asolado y el aceite virgen que se pierde.'],
   ['Nehemías 5:11', 'Devolver campos, viñas, olivares y casas.'],
   ['Salmo 36:8', 'Se sacian de la abundancia de la casa de Dios.']],
- ['Lo que siguió ya no fue explicación. Se puso de pie la congregación, pasaron adelante y les ministraron los cinco aceites, con canto y oración por sanidad. La reunión terminó pidiendo la cobertura de Dios para todos, también para los que volvían a su casa en moto o en carro.'])
+ ['Lo que siguió ya no fue explicación. Se puso de pie la congregación, pasaron adelante y les ministraron los cinco aceites, con canto y oración por sanidad. La reunión terminó pidiendo la cobertura de Dios para todos, también para los que salían de viaje.'])
 enrich(S, 'A', [], [],
  ['A David lo ungieron en su casa antes que en público. ¿Qué está trabajando Dios en ti que todavía nadie ve?',
   'La copa se llena orando. ¿A qué hora de tu día podrías apartar ese tiempo?',

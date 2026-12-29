@@ -3,17 +3,19 @@
 Uso:  python3 _tools/portada_blog.py      (articulo.py y nueva-ensenanza.py la ejecutan solos)
 Toma los artículos de _registro/libres/, las clases de _registro/paginas.json y las escenas de Pampanitos.
 Un artículo nuevo entra solo en su tema, de primero. Aquí se decide lo demás:
-  CATEGORIAS  las fichas con imagen de arriba (fotos/blog/categorias/<id>.jpg) y las SECCION que junta cada una.
+  DESTACADOS  las tres fotos de la entrada (no se repiten abajo); la primera es la principal
+  HASTA       último día en que un destacado va de principal; después pasa solo al final
+  CATEGORIAS  la fila pequeña debajo de la entrada (fotos/blog/categorias/<id>.jpg) y las SECCION que junta cada una.
               Son pocas a propósito: una sección nueva se suma a una de estas, no se abre otra
+  BLOQUES     los dos grupos de artículos de la página y las categorías que lleva cada uno
   ORDEN       en qué orden salen los artículos; el que no esté aquí sale de primero
-  HASTA       último día en que un artículo de fecha va arriba; después pasa solo al final
 Todas las tarjetas son iguales: foto arriba y debajo la categoría y el título.
 Diseño en blog/portada.css y blog/portada.js: si cambian, subir V."""
 import re,json,html,glob,os,sys
 from PIL import Image
 AQUI=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(AQUI)+'/';sys.path.insert(0,AQUI)
 from pk_escenas import ESCENAS
-U='https://ebenezerantigua.com/';V='2'
+U='https://ebenezerantigua.com/';V='3'
 CATEGORIAS=[      # id, nombre, secciones (None: lleva a su propia parte de la página), alt de la imagen
 ('oracion','Oración',['Oración'],'Manos abiertas junto a una ventana al amanecer'),
 ('santa-cena','Santa Cena',['Santa Cena'],'Pan partido, dos copas de jugo de uva y un racimo sobre un mantel blanco'),
@@ -22,7 +24,9 @@ CATEGORIAS=[      # id, nombre, secciones (None: lleva a su propia parte de la p
 ('doctrina-basica','Doctrina Básica',None,'Una maestra explica una clase a cuatro adultos que toman notas'),
 ('ninos','Niños',None,'Un libro ilustrado del arca de Noé abierto, con juguetes de madera'),
 ]
-ORDEN='proclama-profetica como-orar que-es-la-santa-cena versiculos-de-animo los-yo-soy-de-jesus que-es-el-arrepentimiento la-vid-verdadera-juan-15 oracion-de-la-manana los-desiertos-espirituales que-es-el-bautismo como-se-celebra-la-santa-cena la-venida-del-senor que-es-el-discipulado los-cinco-ministerios que-es-la-santidad tipos-de-oracion tiempos-dificiles-segun-la-biblia ano-del-deleite-deleitarse-en-dios versiculos-de-la-santa-cena como-renovar-la-mente estudio-biblico-como-hacerlo maldiciones-generacionales el-engano-segun-la-biblia'.split()
+DESTACADOS=['proclama-profetica','que-es-el-discipulado','ano-del-deleite-deleitarse-en-dios']
+BLOQUES=[('articulos','Para la vida diaria',['oracion','santa-cena','vida-cristiana']),('estudio-biblico','Estudio bíblico',['estudio-biblico'])]
+ORDEN='como-orar que-es-la-santa-cena versiculos-de-animo que-es-el-arrepentimiento oracion-de-la-manana que-es-el-bautismo como-se-celebra-la-santa-cena que-es-la-santidad tipos-de-oracion como-renovar-la-mente versiculos-de-la-santa-cena maldiciones-generacionales los-yo-soy-de-jesus la-vid-verdadera-juan-15 los-desiertos-espirituales la-venida-del-senor los-cinco-ministerios tiempos-dificiles-segun-la-biblia el-engano-segun-la-biblia estudio-biblico-como-hacerlo'.split()
 HASTA={'proclama-profetica':'2026-12-31'}
 IGLESIA=['iglesia-cristiana-antigua-guatemala','iglesia-en-jocotenango','horarios-de-culto-antigua-guatemala','iglesia-para-jovenes-antigua-guatemala','discipulado-en-casas-sacatepequez','cultos-en-vivo']
 e=lambda x:html.escape(html.unescape(str(x)),quote=True)
@@ -75,14 +79,20 @@ def main():
     ch=''
     for i,n,ss,alt in CATEGORIAS:
         q=f'{cuenta.get(i,0)} artículos' if ss else f'{len(cl) if i=="doctrina-basica" else len(pk)} clases'
-        ch+=f'<a class="ca" href="#{"articulos" if ss else i}"'+(f' data-c="{i}"' if ss else '')+f'><img src="../fotos/blog/categorias/{i}.jpg" alt="{e(alt)}" width="549" height="681" decoding="async"><span><b>{n}</b><small>{q}</small></span></a>'
-    ah=''.join(tarjeta(d['u'],img(d),d['c'][1],d['t'],f' data-c="{d["c"][0]}"'+(f' data-hasta="{HASTA[d["slug"]]}"' if d['slug'] in HASTA else '')) for d in libres)
-    fh='<button type="button" data-c="" aria-pressed="true">Todos</button>'+''.join(f'<button type="button" data-c="{i}" aria-pressed="false">{n}</button>' for i,n,ss,_ in CATEGORIAS if ss)
-    arts=f'<section class="tm" id="articulos"><div class="bw"><header class="th"><h2>Artículos</h2><div class="fi" role="group" aria-label="Filtrar por categoría">{fh}</div></header><div class="rj" id="rj">{ah}</div><button type="button" class="mas" id="mas" hidden>Ver los {len(libres)} artículos</button></div></section>'
+        m,w,h=mini(f'fotos/blog/categorias/{i}.jpg',200)
+        ch+=f'<a class="ca" href="#{i if not ss else "articulos"}"'+(f' data-c="{i}"' if ss else '')+f'><img src="../{m}" alt="" width="{w}" height="{h}" decoding="async"><span><b>{n}</b><small>{q}</small></span></a>'
+    des=[F[s] for s in DESTACADOS if s in F]; dh=''
+    for d in des:
+        w,h=Image.open(R+d['foto']).size; n,mw,_=mini(d['foto'])
+        dh+=f'<a class="ds" href="../{d["u"]}"'+(f' data-hasta="{HASTA[d["slug"]]}"' if d['slug'] in HASTA else '')+f'><img src="../{n}" srcset="../{n} {mw}w, ../{d["foto"]} {w}w" sizes="(max-width:900px) 92vw, 420px" alt="{e(d["alt"])}" width="{w}" height="{h}" style="object-position:{d["pos"]}" fetchpriority="high"><h2>{e(d["t"])}</h2></a>'
+    bloque={}
+    for i,n,cs in BLOQUES:
+        L=[d for d in libres if d not in des and d['c'][0] in cs]
+        bloque[i]=f'<section class="tm" id="{i}"><div class="bw"><h2>{n}</h2><div class="rj" data-max="12">'+''.join(tarjeta(d['u'],img(d),d['c'][1],d['t']) for d in L)+'</div></div></section>'
     # --- clases, niños e iglesia ---
     lis=''.join(f'<li><a href="../blog/{p["slug"]}/"><b>{p.get("parte","")}</b><span>{e(corta_clase(p["title"]))}</span></a></li>' for p in cl)
-    curso=(f'<section class="cu" id="doctrina-basica"><span id="mensajes"></span><div class="bw"><img src="../fotos/blog/categorias/doctrina-basica.jpg" alt="" width="549" height="681" loading="lazy" decoding="async"><div class="cl"><h2>Doctrina Básica</h2><p>Son {len(cl)} clases en video y van en orden. Cada una trae su resumen, las palabras del maestro y los versículos que citó.</p>'
-           f'<div class="bt"><a class="b1" href="../blog/{cl[0]["slug"]}/">Empezar por la clase 1</a><a class="ln" href="../blog/doctrina-basica/">Ver las {len(cl)} clases</a></div><details><summary>Buscar una clase por su tema</summary><ol>{lis}</ol></details></div></div></section>') if cl else ''
+    curso=(f'<section class="cu li" id="doctrina-basica"><span id="mensajes"></span><div class="bw"><div class="cl"><h2>Doctrina Básica</h2><p>Son {len(cl)} clases en video y van en orden. Cada una trae su resumen, las palabras del maestro y los versículos que citó.</p><div class="bt"><a class="b1" href="../blog/{cl[0]["slug"]}/">Empezar por la clase 1</a><a class="ln" href="../blog/doctrina-basica/">Ver las {len(cl)} clases</a></div></div><ol>{lis}</ol></div></section>') if cl else ''
+    curso2=(f'<section class="cu fo" id="clases"><div class="bw"><img src="../fotos/blog/categorias/doctrina-basica.jpg" alt="Una maestra explica una clase a cuatro adultos que toman notas" width="549" height="681" loading="lazy" decoding="async"><div class="cl"><h2>Doctrina Básica</h2><p>Son {len(cl)} clases en video y van en orden. Cada una trae su resumen, las palabras del maestro y los versículos que citó.</p><div class="bt"><a class="b1" href="../blog/{cl[0]["slug"]}/">Empezar por la clase 1</a><a class="ln" href="../blog/doctrina-basica/">Ver las {len(cl)} clases</a></div><details><summary>Buscar una clase por su tema</summary><ol>{lis}</ol></details></div></div></section>') if cl else ''
     kh=''
     for p in pk[:2]:
         K=json.load(open(R+f'_registro/datos/{p["slug"]}.json',encoding='utf-8')); fn=ESCENAS.get(K['kids'].get('escena'))
@@ -96,16 +106,17 @@ def main():
     ig=''.join(tarjeta(F[s]['u'],img(F[s]),'',F[s]['t']) for s in IGLESIA if s in F)
     ig+=tarjeta('ensenanzas/',foto('gal-iglesia.jpg','Un predicador enseña en el culto, con micrófono en mano','36% 50%'),'',f'Enseñanzas: {nens} prédicas en video')
     ig+=tarjeta('predicadores/',foto('hugo-azul.jpg','Profeta Hugo García','50% 20%'),'','Quiénes predican en nuestra iglesia')
-    igl=f'<section class="tm" id="paginas"><div class="bw"><header class="th"><h2>Conoce la iglesia</h2></header><div class="rj">{ig}</div></div></section>'
-    orden=[arts,curso,igl,ninos]
+    igl=f'<section class="tm" id="paginas"><div class="bw"><h2>Conoce la iglesia</h2><div class="rj">{ig}</div></div></section>'
+    orden=[bloque['articulos'],curso,bloque['estudio-biblico'],igl,curso2,ninos]
     # --- buscador ---
-    B=[dict(t=d['t'],u='../'+d['u'],g=d['s'],e=d['d'],i='../'+mini(d['foto'])[0]) for d in libres+[d for d in F.values() if d['raiz']]]
+    B=[dict(t=d['t'],u='../'+d['u'],g=d['c'][1] if 'c' in d else d['s'],c=d['c'][0] if 'c' in d else '',e=d['d'],i='../'+mini(d['foto'])[0]) for d in libres+[d for d in F.values() if d['raiz']]]
     B+=[dict(t=p['title'],u=f'../blog/{p["slug"]}/',g='Clase en video',e=p.get('ex',''),n=p.get('parte','')) for p in cl]
     B+=[dict(t=p['title'],u=f'../blog/{p["slug"]}/',g='Niños',e=p.get('ex',''),n=p.get('parte','')) for p in pk]
     js=json.dumps(B,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     cuerpo=f'''<main class="bl"><section class="bh"><div class="bw"><div class="bi"><nav class="bc" aria-label="Migas de pan"><a href="../">Inicio</a><span>Blog</span></nav><h1>Blog de Ebenezer Antigua</h1><p>¿Cómo se ora? ¿Qué es la Santa Cena? ¿Por qué hay tiempos difíciles? Respondemos con lo que han predicado nuestros pastores, y cada cita te lleva al minuto del video.</p>
-<form class="bs" role="search" onsubmit="return false"><label for="bq">Busca un tema</label><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="bq" type="search" placeholder="Ayuno, bautismo, ánimo…" autocomplete="off" enterkeyhint="search"></div></form></div><nav class="cs" aria-label="Categorías del blog">{ch}</nav></div></section>
-<section class="br" id="resultados" hidden><div class="bw"><p id="bc" role="status"></p><div class="rs" id="rs"></div></div></section>
+<form class="bs" role="search" onsubmit="return false"><label for="bq">Busca un tema</label><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="bq" type="search" placeholder="Ayuno, bautismo, ánimo…" autocomplete="off" enterkeyhint="search"></div></form></div><div class="dg">{dh}</div></div></section>
+<nav class="cs" aria-label="Categorías del blog"><div class="bw">{ch}</div></nav>
+<section class="br" id="resultados" hidden><div class="bw"><div class="rh"><p id="bc" role="status"></p><button type="button" id="todo">Ver todo el blog</button></div><div id="rs"></div></div></section>
 <div id="temas">{''.join(orden)}</div>
 <script type="application/json" id="bd">{js}</script><div class="bw">'''
     p=R+'blog/index.html'; t=open(p,encoding='utf-8').read()

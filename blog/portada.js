@@ -1,15 +1,19 @@
-/* Portada del blog: tema activo, destacado con fecha y buscador (blog + enseñanzas). */
+/* Portada del blog: categorías que filtran los artículos y buscador (blog + enseñanzas). */
 (function(){
-var d=document,$=function(i){return d.getElementById(i)},nav=d.querySelector('header.nav'),bm=d.querySelector('.bm');
-function alto(){d.documentElement.style.setProperty('--navh',nav.offsetHeight+'px')}alto();addEventListener('resize',alto);
-/* un destacado con fecha deja de ser el principal al pasar su día */
-var dg=d.querySelector('.dg');dg.querySelectorAll('[data-hasta]').forEach(function(a){if(new Date()>new Date(a.dataset.hasta+'T23:59:59-06:00'))dg.appendChild(a)});
-/* tema activo */
-var ls=[].slice.call(bm.querySelectorAll('a')),fila=bm.firstElementChild;
-if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting){ls.forEach(function(a){if(a.hash==='#'+x.target.id){a.classList.remove('on');a.removeAttribute('aria-current')}});return}ls.forEach(function(a){var on=a.hash==='#'+x.target.id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');fila.scrollTo({left:a.offsetLeft-fila.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}else a.removeAttribute('aria-current')})})},{rootMargin:'-35% 0px -60% 0px'});
-ls.forEach(function(a){var s=$(a.hash.slice(1));s&&io.observe(s);a.addEventListener('click',function(){if(q.value){q.value='';ver()}})})}
+var d=document,$=function(i){return d.getElementById(i)},nav=d.querySelector('header.nav'),rj=$('rj'),mas=$('mas'),abierto=false,cual='';
+function ir(e){scrollTo({top:e.getBoundingClientRect().top+scrollY-nav.offsetHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+/* un artículo con fecha pasa al final cuando su día ya pasó */
+rj.querySelectorAll('[data-hasta]').forEach(function(a){if(new Date()>new Date(a.dataset.hasta+'T23:59:59-06:00'))rj.appendChild(a)});
+/* categorías: sin filtro se ven 12 artículos y el botón abre el resto */
+function pinta(){var n=0;rj.querySelectorAll('.pt').forEach(function(a){var si=!cual||a.dataset.c===cual;if(si)n++;a.hidden=!si||(!cual&&!abierto&&n>12)});
+d.querySelectorAll('.fi button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.c===cual)});mas.hidden=!!cual||abierto||n<=12}
+function filtra(c){cual=c;pinta()}
+d.querySelectorAll('.fi button').forEach(function(b){b.addEventListener('click',function(){filtra(b.dataset.c)})});
+d.querySelectorAll('.ca').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();limpia();if(a.dataset.c)filtra(a.dataset.c);ir($(a.hash.slice(1)))})});
+mas.addEventListener('click',function(){abierto=true;pinta();var x=rj.querySelectorAll('.pt')[12];x&&x.focus({preventScroll:true})});pinta();
 /* buscador */
 var q=$('bq'),res=$('resultados'),tem=$('temas'),rs=$('rs'),bc=$('bc'),B=JSON.parse($('bd').textContent),ens=null,pide=false,t;
+function limpia(){if(q.value){q.value='';ver()}}
 function norm(x){return(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function prep(p){p.a=norm(p.t+' '+p.g);p.h=p.a+' '+norm(p.e);return p}B.forEach(prep);
@@ -21,5 +25,5 @@ res.hidden=false;tem.hidden=true;rs.innerHTML=o.slice(0,40).map(function(x){retu
 bc.textContent=o.length?(o.length===1?'1 resultado':o.length+' resultados'+(o.length>40?', aquí van los primeros 40':'')):'No encontramos nada con esas palabras. Prueba con una sola, como oración o ayuno.'}
 q.addEventListener('focus',traer,{once:true});
 q.addEventListener('input',function(){traer();clearTimeout(t);t=setTimeout(ver,120)});
-q.addEventListener('keydown',function(e){if(e.key==='Enter'&&q.value.trim()){ver();var y=res.getBoundingClientRect().top+scrollY-nav.offsetHeight-bm.offsetHeight;scrollTo({top:y,behavior:'smooth'});q.blur()}if(e.key==='Escape'){q.value='';ver()}});
+q.addEventListener('keydown',function(e){if(e.key==='Enter'&&q.value.trim()){ver();ir(res);q.blur()}if(e.key==='Escape'){q.value='';ver()}});
 }());

@@ -3,7 +3,7 @@ TITULO='Iglesia Cristiana en Antigua Guatemala'
 SECCION='Iglesia'
 CLAVE='Iglesia Cristiana en Antigua Guatemala'
 PUBLICADO='2026-11-17'
-MODIFICADO='2026-12-28'
+MODIFICADO='2027-01-01'
 FOTO='fotos/blog/iglesia-cristiana-antigua-guatemala.jpg'
 POS='50% 50%'
 ALT='Dos parejas con su Biblia se saludan en una calle de Antigua Guatemala, con el arco amarillo al fondo'
@@ -19,7 +19,7 @@ ORIGEN='Las dos son de diciembre de 2026 y están completas en video.'
 SECCIONES=[
 ('quienes-somos','Quiénes somos','Quiénes somos',f'''
 <p>Nuestro nombre completo es Iglesia de Cristo La Vid Verdadera, y viene de <a href="../../blog/la-vid-verdadera-juan-15/">Juan 15</a>. Somos parte de Ministerios Ebenezer, bajo la cobertura del apóstol Sergio Enríquez.</p>
-<p>El pastor principal es el profeta Hugo García, junto a la pastora Débora de García. Cada año la iglesia camina con un lema. El de 2026 es <a href="../../blog/ano-del-deleite-deleitarse-en-dios/">Año del Deleite</a>.</p>'''),
+<p>El pastor principal es el profeta Hugo García, junto a la pastora Débora de García. Cada año la iglesia camina con un lema. 2027 es el Año de la Fructificación, y 2026 fue el <a href="../../blog/ano-del-deleite-deleitarse-en-dios/">Año del Deleite</a>.</p>'''),
 ('quien-predica','Quién predica y qué vas a oír','Quién predica',f'''
 <p>En una misma semana puedes oír a personas distintas. Estos son los tres a los que más vas a encontrar:</p>
 {pestanas(

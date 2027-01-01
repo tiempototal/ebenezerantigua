@@ -1,8 +1,8 @@
 TITULO='Año del Deleite 2026: qué significa deleitarse en Dios'
-SECCION='Tema del año'
+SECCION='Tema de 2026'
 CLAVE='deleitarse en Dios'
 PUBLICADO='2026-11-17'
-MODIFICADO='2026-12-28'
+MODIFICADO='2027-01-01'
 FOTO='fotos/blog/ano-del-deleite-deleitarse-en-dios.jpg'
 POS='50% 50%'
 ALT='Una mujer sonríe con los ojos cerrados y la mano en el pecho, en un jardín con buganvilias'
@@ -47,11 +47,11 @@ SECCIONES=[
 <p>¿Te pasa con el servicio, con la oración, con venir el domingo? Es señal de volver al principio.</p>
 <p>Al revés también funciona. El profeta Hugo García enseña que quien empieza a deleitarse en Dios va dejando el pecado, porque ya encontró algo mejor.</p>
 <p>Volver al principio se puede en cualquier fecha del año.</p>'''),
-('para-lo-que-sigue','Para el año que viene','Lo que sigue',f'''
-<p>El lema cambia y el deleite se queda. David lo pidió para todos los días que le faltaran.</p>
+('para-lo-que-sigue','Para lo que sigue','Lo que sigue',f'''
+<p>2027 ya es el Año de la Fructificación. El lema cambia y el deleite se queda. David lo pidió para todos los días que le faltaran.</p>
 <p>El anciano José Carlos lo tomó de los salmos y lo hizo suyo:</p>
 {cita('delicias',1544,'el resto de mi vida quiero vivirlo en la presencia de Dios')}
-<p>Para empezar no necesitas esperar a enero. Prueba con esto:</p>
+<p>Para empezar no necesitas esperar otra fecha. Prueba con esto:</p>
 {pasos(('Aparta un rato sin pedir nada','Solo para estar con él.'),('Disfruta lo que te dio','Si te dio un trabajo, deléitate en el trabajo.'),('Pregúntale qué le agrada','Y haz una de esas cosas hoy.'))}
 <p>Así el Año del Deleite se convierte en una forma de vivir.</p>'''),
 ]

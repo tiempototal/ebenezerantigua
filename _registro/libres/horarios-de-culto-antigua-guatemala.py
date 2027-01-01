@@ -3,7 +3,7 @@ TITULO='Horarios de culto en Antigua Guatemala'
 SECCION='Horarios'
 CLAVE='horarios de culto en Antigua Guatemala'
 PUBLICADO='2026-11-17'
-MODIFICADO='2026-12-28'
+MODIFICADO='2027-01-01'
 FOTO='fotos/blog/horarios-de-culto-antigua-guatemala.jpg'
 POS='50% 50%'
 ALT='Un hombre con su Biblia bajo el brazo mira el reloj en una calle empedrada de Antigua Guatemala'
@@ -38,7 +38,7 @@ SECCIONES=[
 <p>Y si un día llegas tarde, entra igual.</p>'''),
 ('fechas-especiales','Santa Cena y fechas especiales','Fechas especiales',f'''
 <p>El primer domingo de cada mes se celebra la Santa Cena, dentro del servicio de las 9:00. Si va a ser tu primera vez, lee antes <a href="../../blog/como-se-celebra-la-santa-cena/">cómo se celebra</a>.</p>
-<p>El 31 de diciembre es la <a href="../../blog/proclama-profetica/">Proclama Profética</a>. Cuando algún horario cambia lo avisamos en redes, por ejemplo en <a href="https://t.me/EbenezerAntigua" target="_blank" rel="noopener">nuestro Telegram</a>.</p>'''),
+<p>Cada 31 de diciembre es la <a href="../../blog/proclama-profetica/">Proclama Profética</a>. Cuando algún horario cambia lo avisamos en redes, por ejemplo en <a href="https://t.me/EbenezerAntigua" target="_blank" rel="noopener">nuestro Telegram</a>.</p>'''),
 ]
 PREGUNTAS=[('¿A qué hora es el culto del domingo?','A las 9:00 am. La oración empieza a las 8:30 am.'),
 ('¿Hay culto entre semana?','Sí, martes y viernes a las 7:00 pm.'),

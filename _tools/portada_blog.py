@@ -19,15 +19,15 @@ U='https://ebenezerantigua.com/';V='3'
 CATEGORIAS=[      # id, nombre, secciones (None: lleva a su propia parte de la página), alt de la imagen
 ('oracion','Oración',['Oración'],'Manos abiertas junto a una ventana al amanecer'),
 ('santa-cena','Santa Cena',['Santa Cena'],'Pan partido, dos copas de jugo de uva y un racimo sobre un mantel blanco'),
-('vida-cristiana','Vida cristiana',['Vida cristiana','Versículos','Discipulado','Tema del año','Eventos'],'Tres amigos caminan entre viñedos hacia un volcán al amanecer'),
+('vida-cristiana','Vida cristiana',['Vida cristiana','Versículos','Discipulado','Tema del año','Tema de 2026','Eventos'],'Tres amigos caminan entre viñedos hacia un volcán al amanecer'),
 ('estudio-biblico','Estudio bíblico',['Estudio bíblico'],'Una Biblia abierta sobre una mesa de piedra bajo una parra'),
 ('doctrina-basica','Doctrina Básica',None,'Una maestra explica una clase a cuatro adultos que toman notas'),
 ('ninos','Niños',None,'Un libro ilustrado del arca de Noé abierto, con juguetes de madera'),
 ]
-DESTACADOS=['proclama-profetica','que-es-el-discipulado','ano-del-deleite-deleitarse-en-dios']
+DESTACADOS=['la-vid-verdadera-juan-15','que-es-el-discipulado','ano-del-deleite-deleitarse-en-dios']
 BLOQUES=[('articulos','Para la vida diaria',['oracion','santa-cena','vida-cristiana']),('estudio-biblico','Estudio bíblico',['estudio-biblico'])]
-ORDEN='como-orar que-es-la-santa-cena versiculos-de-animo que-es-el-arrepentimiento oracion-de-la-manana que-es-el-bautismo como-se-celebra-la-santa-cena que-es-la-santidad tipos-de-oracion como-renovar-la-mente versiculos-de-la-santa-cena maldiciones-generacionales los-yo-soy-de-jesus la-vid-verdadera-juan-15 los-desiertos-espirituales la-venida-del-senor los-cinco-ministerios tiempos-dificiles-segun-la-biblia el-engano-segun-la-biblia estudio-biblico-como-hacerlo'.split()
-HASTA={'proclama-profetica':'2026-12-31'}
+ORDEN='como-orar que-es-la-santa-cena versiculos-de-animo que-es-el-arrepentimiento oracion-de-la-manana que-es-el-bautismo como-se-celebra-la-santa-cena que-es-la-santidad tipos-de-oracion como-renovar-la-mente versiculos-de-la-santa-cena maldiciones-generacionales los-yo-soy-de-jesus la-vid-verdadera-juan-15 los-desiertos-espirituales la-venida-del-senor los-cinco-ministerios tiempos-dificiles-segun-la-biblia el-engano-segun-la-biblia estudio-biblico-como-hacerlo proclama-profetica'.split()
+HASTA={}      # {'slug':'AAAA-MM-DD'}
 IGLESIA=['iglesia-cristiana-antigua-guatemala','iglesia-en-jocotenango','horarios-de-culto-antigua-guatemala','iglesia-para-jovenes-antigua-guatemala','discipulado-en-casas-sacatepequez','cultos-en-vivo']
 e=lambda x:html.escape(html.unescape(str(x)),quote=True)
 

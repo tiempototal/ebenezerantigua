@@ -10,6 +10,7 @@ Es idempotente (reconstruye listas desde el registro). El contenido de cada spec
 import json, re, sys, math, html, datetime, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pampanitos as PKM
+from anio import ANIO, LEMA
 R = '.'
 def rd(p): return open(os.path.join(R, p), encoding='utf-8').read()
 def wr(p, s):
@@ -465,7 +466,7 @@ def main_extra(e, root):
     return out + '</ul></section>'
 
 E_URL = 'https://ebenezerantigua.com/ensenanzas/'
-tot_main = write_list(order, 'ensenanzas', 0, 'Enseñanzas', 'Año del Deleite 2026',
+tot_main = write_list(order, 'ensenanzas', 0, 'Enseñanzas', f'{LEMA} {ANIO}',
     'Aquí encuentras todas nuestras enseñanzas: mira el video, lee el resumen y repasa los versículos. Cada semana subimos nuevas.',
     [('Enseñanzas', E_URL, None)], main_extra, 'Enseñanzas y prédicas: resúmenes y videos | Ebenezer Antigua',
     'Todas las enseñanzas de Ebenezer Antigua (Jocotenango, Antigua Guatemala): video de cada prédica, resumen, puntos principales y versículos citados.')

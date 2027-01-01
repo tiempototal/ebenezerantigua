@@ -3,7 +3,7 @@ TITULO='Reunión de jóvenes cristianos en Antigua Guatemala'
 SECCION='Jóvenes'
 CLAVE='iglesia para jóvenes en Antigua Guatemala'
 PUBLICADO='2026-11-17'
-MODIFICADO='2026-12-28'
+MODIFICADO='2027-01-01'
 FOTO='fotos/blog/iglesia-para-jovenes-antigua-guatemala.jpg'
 POS='50% 50%'
 ALT='Un grupo de jóvenes se ríe mientras camina por una calle empedrada de Antigua Guatemala, dos de ellos con su Biblia'
@@ -19,7 +19,7 @@ FUENTES=[
 ORIGEN='Son de METANOIA 2026. Puedes verlas completas antes de venir.'
 SECCIONES=[
 ('de-que-se-habla','De qué se habla','De qué se habla',f'''
-<p>En diciembre tuvimos METANOIA 2026, un encuentro para jóvenes. El nombre es una palabra griega y quiere decir cambiar la manera de pensar. Si quieres saber qué clase de temas se tocan aquí antes de venir, mira tres de esos días:</p>
+<p>En diciembre de 2026 tuvimos METANOIA, un encuentro para jóvenes. El nombre es una palabra griega y quiere decir cambiar la manera de pensar. Si quieres saber qué clase de temas se tocan aquí antes de venir, mira tres de esos días:</p>
 {pestanas(
 ('¿Quién soy?','Creyendo en el diseño de mi identidad','<p>La pastora Jimena de Enríquez habló de una galleta ya cortada. Uno se pasa el día en las redes viendo cómo vestirse y cómo hablar, trata de caber en ese molde y termina despedazado. <a href="../../ensenanzas/creyendo-en-el-diseno-de-mi-identidad/">Ver la prédica</a></p>'),
 ('Noviazgo','Escogiendo mi pareja','<p>El profeta Hugo García fue al grano: amistad primero, tener trabajo, y no confundir pasión con amor. También contó la historia de Rebeca y los diez camellos. <a href="../../ensenanzas/escogiendo-mi-pareja/">Ver la prédica</a></p>'),

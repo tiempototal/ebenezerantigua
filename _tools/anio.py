@@ -3,7 +3,7 @@
 Cada enero: cambiar ANIO y LEMA y ejecutar, desde la raíz del repo:
     python3 _tools/anio.py              (año del pie en todas las páginas y plantillas)
     python3 _tools/nueva-ensenanza.py   (listados de enseñanzas con el lema nuevo)
-A mano, porque llevan texto o imagen propia: en index.html la sección `#tema`, las palabras de la franja (`words`) y las
+A mano, porque llevan texto o imagen propia: en index.html la sección `#tema` (con su imagen y el versículo del año), las palabras de la franja (`words`) y las
 fechas de `#eventos`; en _registro/libres, iglesia-cristiana-antigua-guatemala.py y proclama-profetica.py (luego articulo.py).
 El lema anterior se queda en las prédicas y artículos de su año."""
 import os,re
